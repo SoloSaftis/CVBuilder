@@ -14,14 +14,14 @@ license = "MIT OR Apache-2.0"
 [workspace.dependencies]
 # wordcraft from the SoloSaftis fork: storytold/wordcraft at 661a790 plus the PDF text fix for
 # Devanagari and other left-to-right complex scripts (branch cvbuilder-pdf-text, offered upstream).
-wordcraft-doc = { git = "https://github.com/SoloSaftis/wordcraft", rev = "40efdaa261e3bcdc1ae3d56271b1f6c8b81aaaf3" }
-wordcraft-docx = { git = "https://github.com/SoloSaftis/wordcraft", rev = "40efdaa261e3bcdc1ae3d56271b1f6c8b81aaaf3" }
-wordcraft-docbin = { git = "https://github.com/SoloSaftis/wordcraft", rev = "40efdaa261e3bcdc1ae3d56271b1f6c8b81aaaf3" }
-wordcraft-formats = { git = "https://github.com/SoloSaftis/wordcraft", rev = "40efdaa261e3bcdc1ae3d56271b1f6c8b81aaaf3" }
-wordcraft-pdf = { git = "https://github.com/SoloSaftis/wordcraft", rev = "40efdaa261e3bcdc1ae3d56271b1f6c8b81aaaf3" }
-wordcraft-layout = { git = "https://github.com/SoloSaftis/wordcraft", rev = "40efdaa261e3bcdc1ae3d56271b1f6c8b81aaaf3" }
-wordcraft-render = { git = "https://github.com/SoloSaftis/wordcraft", rev = "40efdaa261e3bcdc1ae3d56271b1f6c8b81aaaf3" }
-wordcraft-fonts = { git = "https://github.com/SoloSaftis/wordcraft", rev = "40efdaa261e3bcdc1ae3d56271b1f6c8b81aaaf3" }
+wordcraft-doc = { git = "https://github.com/SoloSaftis/wordcraft", rev = "0e4b98442b1bf49abab07fbd8ef6bef1abccdf1a" }
+wordcraft-docx = { git = "https://github.com/SoloSaftis/wordcraft", rev = "0e4b98442b1bf49abab07fbd8ef6bef1abccdf1a" }
+wordcraft-docbin = { git = "https://github.com/SoloSaftis/wordcraft", rev = "0e4b98442b1bf49abab07fbd8ef6bef1abccdf1a" }
+wordcraft-formats = { git = "https://github.com/SoloSaftis/wordcraft", rev = "0e4b98442b1bf49abab07fbd8ef6bef1abccdf1a" }
+wordcraft-pdf = { git = "https://github.com/SoloSaftis/wordcraft", rev = "0e4b98442b1bf49abab07fbd8ef6bef1abccdf1a" }
+wordcraft-layout = { git = "https://github.com/SoloSaftis/wordcraft", rev = "0e4b98442b1bf49abab07fbd8ef6bef1abccdf1a" }
+wordcraft-render = { git = "https://github.com/SoloSaftis/wordcraft", rev = "0e4b98442b1bf49abab07fbd8ef6bef1abccdf1a" }
+wordcraft-fonts = { git = "https://github.com/SoloSaftis/wordcraft", rev = "0e4b98442b1bf49abab07fbd8ef6bef1abccdf1a" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"
