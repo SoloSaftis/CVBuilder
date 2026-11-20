@@ -5939,7 +5939,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-doc"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "base64 0.23.1",
  "log",
@@ -5953,7 +5953,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-docbin"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "cfb",
  "chrono",
@@ -5969,7 +5969,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-docx"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "aes 0.9.4",
  "base64 0.23.1",
@@ -5992,7 +5992,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-fonts"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "brotli-decompressor 5.0.3",
  "harfrust 0.13.3",
@@ -6007,7 +6007,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-formats"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "aes 0.9.4",
  "base64 0.23.1",
@@ -6034,7 +6034,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-geom"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "image",
  "serde",
@@ -6043,7 +6043,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-layout"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "craft-proof",
  "image",
@@ -6064,7 +6064,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-metafile"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "kurbo",
  "thiserror 2.0.21",
@@ -6073,7 +6073,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-pdf"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "chrono",
  "craft-pdf",
@@ -6092,7 +6092,7 @@ dependencies = [
 [[package]]
 name = "wordcraft-render"
 version = "0.15.1"
-source = "git+https://github.com/SoloSaftis/wordcraft?rev=88d45a55bd83b8b91430b59344798696d91e5998#88d45a55bd83b8b91430b59344798696d91e5998"
+source = "git+https://github.com/SoloSaftis/wordcraft?rev=4f0d383d6b959dd7249f890f03b5ea373ee0e49f#4f0d383d6b959dd7249f890f03b5ea373ee0e49f"
 dependencies = [
  "image",
  "log",
