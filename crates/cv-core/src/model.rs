@@ -231,6 +231,10 @@ pub struct Options {
     /// On a tailored copy: the file name of the full CV it was made from (in the same folder).
     #[serde(default, skip_serializing_if = "String::is_empty")]
     pub copy_of: String,
+    /// «Use without the agency»: the CV keeps its agency design but without the agency's logo,
+    /// contact block and lock (see `layouts::Agency`).
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub agency_off: bool,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Default)]
@@ -331,7 +335,7 @@ fn default_layout() -> String {
 
 impl Default for Options {
     fn default() -> Self {
-        Options { layout: default_layout(), photo: false, include_interests: true, interest_ids: Vec::new(), page_limit: 2, section_order: Vec::new(), palette: Palette::default(), section_colors: BTreeMap::new(), page: PageSetup::default(), checklist_ticks: Vec::new(), headings: None, hidden: Vec::new(), copy_of: String::new() }
+        Options { layout: default_layout(), photo: false, include_interests: true, interest_ids: Vec::new(), page_limit: 2, section_order: Vec::new(), palette: Palette::default(), section_colors: BTreeMap::new(), page: PageSetup::default(), checklist_ticks: Vec::new(), headings: None, hidden: Vec::new(), copy_of: String::new(), agency_off: false }
     }
 }
 

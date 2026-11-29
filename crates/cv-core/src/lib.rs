@@ -16,6 +16,7 @@ pub mod document;
 pub mod headings;
 pub mod ids;
 pub mod layouts;
+pub mod logo;
 pub mod model;
 pub mod plain;
 mod pdfread;

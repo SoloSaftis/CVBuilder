@@ -31,6 +31,8 @@ kurbo = "0.13"
 # Offline spell check (spelling.rs): Hunspell dictionaries in pure Rust, and the bundled ones gzipped.
 spellbook = "0.4.2"
 flate2 = "1"
+# Agency logos in design files (logo.rs): PNG and JPEG only, decoded with size and memory limits.
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
 
 [dev-dependencies]
 # Tests build Europass PDFs with attachments (the same version pdf-extract and WordCraft use).

@@ -14,7 +14,89 @@ use wordcraft_doc::Rgb;
 
 use crate::model::{ColumnsChoice, Palette, Project};
 
+/// The first format: typography, colours, spacing and an optional sidebar.
 pub const FORMAT: &str = "cvbuilder-design/1";
+/// Version 2 (CVBuilder 1.5) adds an agency's logo and contact block ([`Agency`]), a house
+/// section order and default sections. It is defined whole in 1.5: the reader refuses unknown
+/// fields, so later versions add nothing to it.
+pub const FORMAT_V2: &str = "cvbuilder-design/2";
+/// The largest design file CVBuilder reads (a 200 KB logo is about 270 KB as base64).
+pub const MAX_FILE: usize = 1024 * 1024;
+/// Text fields of the agency: name, label and each contact field, at most this many characters.
+pub const MAX_AGENCY_TEXT: usize = 120;
+pub const MAX_SECTION_ORDER: usize = 30;
+pub const MAX_DEFAULT_SECTIONS: usize = 12;
+
+/// Where the agency's logo stands, at the top of the page body (never in the page header, so
+/// applicant-tracking systems read the CV as usual).
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Default)]
+#[serde(rename_all = "kebab-case")]
+pub enum LogoPlace {
+    #[default]
+    TopLeft,
+    TopRight,
+    /// Directly above the candidate's name, aligned like the header.
+    AboveName,
+}
+
+/// The agency's contact person in the «Presented by» block. Every field may be empty.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize, Default)]
+#[serde(default, deny_unknown_fields)]
+pub struct AgencyContact {
+    pub person: String,
+    pub title: String,
+    pub phone: String,
+    pub email: String,
+    pub web: String,
+}
+
+/// What a CV in the agency's design keeps as the agency set it. The text and the section order
+/// stay editable. It keeps the style consistent; it is not protection (anyone can edit the file).
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Default)]
+#[serde(default, deny_unknown_fields)]
+pub struct Lock {
+    /// The design's fonts and text size.
+    pub fonts: bool,
+    /// The palette and the section colours.
+    pub colours: bool,
+    /// Columns (one column or a sidebar).
+    pub layout: bool,
+}
+
+impl Lock {
+    pub fn any(&self) -> bool {
+        self.fonts || self.colours || self.layout
+    }
+}
+
+/// A recruitment or staffing agency's branding on the CVs it sends out (format 2).
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct Agency {
+    /// Always also written as real text on the CV, so ATS and screen readers read it.
+    pub name: String,
+    /// A PNG or JPEG as base64 (see [`crate::logo`]); empty for none. Cleaned when imported.
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub logo: String,
+    #[serde(default)]
+    pub logo_place: LogoPlace,
+    #[serde(default)]
+    pub contact: AgencyContact,
+    /// The line above the block, as the agency wrote it; empty uses the CV language's own
+    /// «Presented by».
+    #[serde(default)]
+    pub label: String,
+    #[serde(default)]
+    pub lock: Lock,
+}
+
+/// An empty section the agency asks for (format 2). Empty sections never print.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct DefaultSection {
+    pub id: String,
+    pub title: String,
+}
 
 /// Fonts a design may use: on every Windows and Mac with Office, and read correctly by ATS.
 pub const FONTS: [&str; 14] =
@@ -160,6 +242,16 @@ pub struct Design {
     /// Two columns, or `None` for the single column ATS read best.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub columns: Option<Columns>,
+    /// Format 2: the agency whose logo and contact block the CV carries.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub agency: Option<Agency>,
+    /// Format 2: the house order of sections, set when the design is chosen. Sections it does not
+    /// name keep their place after the named ones; the person can still move them.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub section_order: Vec<String>,
+    /// Format 2: empty sections added when the design is chosen.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub default_sections: Vec<DefaultSection>,
     /// Set by CVBuilder, not in files: true for designs the person imported.
     #[serde(skip)]
     pub imported: bool,
@@ -199,9 +291,12 @@ impl Design {
     /// Everything wrong with the design, in plain Norwegian. Empty when it can be used.
     pub fn problems(&self) -> Vec<String> {
         let mut out = Vec::new();
-        if self.format != FORMAT {
-            out.push(format!("«format» må være «{FORMAT}»."));
+        if self.format != FORMAT && self.format != FORMAT_V2 {
+            out.push(format!("«format» må være «{FORMAT_V2}»."));
+        } else if self.format == FORMAT && self.uses_v2() {
+            out.push(V2_NEEDED.into());
         }
+        self.v2_problems(&mut out);
         if !(2..=40).contains(&self.id.len()) || !self.id.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-') {
             out.push("«id» må ha 2–40 tegn: små bokstaver a–z, tall og bindestrek.".into());
         }
@@ -301,6 +396,84 @@ impl Design {
     }
 }
 
+/// A format 1 file with format 2 fields.
+pub const V2_NEEDED: &str = "«format» må være «cvbuilder-design/2» når filen har «agency», «section_order» eller «default_sections».";
+pub const AGENCY_NAME_MISSING: &str = "«agency.name» mangler.";
+pub const DEFAULT_SECTION_TWICE: &str = "«default_sections» har to deler med samme id.";
+
+fn length_ok(s: &str, max: usize) -> bool {
+    s.chars().count() <= max && !s.chars().any(|c| c.is_control())
+}
+
+impl Design {
+    /// The design has fields only format 2 knows.
+    pub fn uses_v2(&self) -> bool {
+        self.agency.is_some() || !self.section_order.is_empty() || !self.default_sections.is_empty()
+    }
+
+    /// The agency, house order and default sections: every value in its limits. The logo itself
+    /// is checked (decoded) by [`parse`].
+    fn v2_problems(&self, out: &mut Vec<String>) {
+        let too_long = |out: &mut Vec<String>, field: &str, max: usize| out.push(format!("«{field}» må ha høyst {max} tegn, uten linjeskift."));
+        if let Some(a) = &self.agency {
+            if a.name.trim().is_empty() {
+                out.push(AGENCY_NAME_MISSING.into());
+            }
+            let c = &a.contact;
+            for (field, value) in [("agency.name", &a.name), ("agency.label", &a.label), ("agency.contact.person", &c.person), ("agency.contact.title", &c.title), ("agency.contact.phone", &c.phone), ("agency.contact.email", &c.email), ("agency.contact.web", &c.web)] {
+                if !length_ok(value, MAX_AGENCY_TEXT) {
+                    too_long(out, field, MAX_AGENCY_TEXT);
+                }
+            }
+        }
+        if self.section_order.len() > MAX_SECTION_ORDER {
+            out.push(format!("«section_order» kan ha høyst {MAX_SECTION_ORDER} deler."));
+        }
+        if self.default_sections.len() > MAX_DEFAULT_SECTIONS {
+            out.push(format!("«default_sections» kan ha høyst {MAX_DEFAULT_SECTIONS} deler."));
+        }
+        let mut seen = std::collections::HashSet::new();
+        for s in self.default_sections.iter().take(MAX_DEFAULT_SECTIONS) {
+            let id_ok = (2..=40).contains(&s.id.len()) && s.id.chars().all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-') && !crate::text::SECTION_KEYS.contains(&s.id.as_str()) && s.id != "contact";
+            if !id_ok {
+                out.push(format!("«default_sections»: «{}» må ha 2–40 tegn (a–z, 0–9 og bindestrek) og ikke være navnet på en innebygd seksjon.", s.id.chars().take(40).collect::<String>()));
+            }
+            if s.title.trim().is_empty() || !length_ok(&s.title, 60) {
+                too_long(out, "default_sections.title", 60);
+            }
+            if !seen.insert(s.id.as_str()) {
+                out.push(DEFAULT_SECTION_TWICE.into());
+            }
+        }
+        for k in self.section_order.iter().take(MAX_SECTION_ORDER) {
+            if !crate::text::SECTION_KEYS.contains(&k.as_str()) && !self.default_sections.iter().any(|s| &s.id == k) {
+                out.push(format!("«section_order»: «{}» er ikke en seksjon.", k.chars().take(40).collect::<String>()));
+            }
+        }
+    }
+
+    /// The agency's logo as a clean picture, when the design has one that can be read.
+    pub fn logo(&self) -> Option<crate::logo::Logo> {
+        let a = self.agency.as_ref()?;
+        if a.logo.is_empty() {
+            return None;
+        }
+        crate::logo::clean_base64(&a.logo).ok()
+    }
+
+    /// The logo file for the CV (already cleaned by [`parse`]): its bytes, kind and pixel size,
+    /// checked again from its header, without decoding the pixels.
+    pub fn logo_file(&self) -> Option<(Vec<u8>, crate::logo::Kind, u32, u32)> {
+        let a = self.agency.as_ref()?;
+        if a.logo.is_empty() {
+            return None;
+        }
+        let bytes = crate::logo::from_base64(&a.logo).ok()?;
+        let (kind, w, h) = crate::logo::header(&bytes)?;
+        Some((bytes, kind, w, h))
+    }
+}
+
 fn own(id: &str, name: &str, description: &str, body: &str, head: &str) -> Design {
     Design {
         format: FORMAT.into(),
@@ -334,6 +507,9 @@ fn own(id: &str, name: &str, description: &str, body: &str, head: &str) -> Desig
         section_colors: BTreeMap::new(),
         category: String::new(),
         columns: None,
+        agency: None,
+        section_order: Vec::new(),
+        default_sections: Vec::new(),
         imported: false,
     }
 }
@@ -425,12 +601,38 @@ pub fn set_imported(designs: Vec<Design>) {
 
 /// Reads a `.cvdesign.json` file. The error lists everything to fix, in plain Norwegian.
 pub fn parse(text: &str) -> Result<Design, String> {
-    let design: Design = serde_json::from_str(text).map_err(|e| crate::plain::with_details("Filen er ikke en CVBuilder-design, eller den har en feil. Sammenlign den med mal-filen.", &e.to_string()))?;
+    if text.len() > MAX_FILE {
+        return Err(FILE_TOO_LARGE.into());
+    }
+    let mut design: Design = serde_json::from_str(text).map_err(|e| crate::plain::with_details("Filen er ikke en CVBuilder-design, eller den har en feil. Sammenlign den med mal-filen.", &e.to_string()))?;
     let mut problems = design.problems();
     if BUILT_IN.iter().any(|b| b.id == design.id) {
         problems.push(format!("«id» «{}» brukes allerede av et innebygd design. Velg en annen id.", design.id));
     }
+    // The logo is decoded with every limit on and written out again (see `logo`).
+    if let Some(agency) = design.agency.as_mut().filter(|a| !a.logo.trim().is_empty()) {
+        match crate::logo::clean_base64(&agency.logo) {
+            Ok(logo) => agency.logo = logo.to_base64(),
+            Err(e) => problems.push(e.into()),
+        }
+    } else if let Some(agency) = design.agency.as_mut() {
+        agency.logo.clear();
+    }
     if problems.is_empty() { Ok(Design { imported: true, ..design }) } else { Err(problems.join("\n")) }
+}
+
+pub const FILE_TOO_LARGE: &str = "Designfilen er for stor (over 1 MB). Bruk en logo på høyst 200 KB.";
+
+/// Reads a design file from disk, never more than [`MAX_FILE`] bytes of it.
+pub fn read_file(path: &std::path::Path) -> Result<String, String> {
+    use std::io::Read as _;
+    let file = std::fs::File::open(path).map_err(|e| crate::import::unreadable(&e))?;
+    let mut bytes = Vec::new();
+    file.take(MAX_FILE as u64 + 1).read_to_end(&mut bytes).map_err(|e| crate::import::unreadable(&e))?;
+    if bytes.len() > MAX_FILE {
+        return Err(FILE_TOO_LARGE.into());
+    }
+    String::from_utf8(bytes).map_err(|_| crate::plain::with_details("Filen er ikke en CVBuilder-design, eller den har en feil. Sammenlign den med mal-filen.", "not UTF-8"))
 }
 
 /// A design as a file people can edit and import again.
@@ -480,16 +682,24 @@ fn hex_or_none(v: &str) -> bool {
 /// The design the CV uses, with the person's palette, section colours and page setup on top.
 pub fn effective(project: &Project) -> Design {
     let mut d = design(&project.options.layout);
-    apply_palette(&mut d, &project.options.palette);
+    if project.options.agency_off {
+        // «Use without the agency»: the same design without the logo, the block and the lock.
+        d.agency = None;
+    }
+    let lock = d.agency.as_ref().map(|a| a.lock).unwrap_or_default();
+    if !lock.colours {
+        apply_palette(&mut d, &project.options.palette);
+    }
     let page = &project.options.page;
-    let delta = page.text_delta.clamp(-1.5, 2.0);
+    let delta = if lock.fonts { 0.0 } else { page.text_delta.clamp(-1.5, 2.0) };
     if delta != 0.0 {
         d.size += delta;
         d.heading_size += delta;
         d.name_size += delta * 2.0;
     }
     d.gap = (d.gap * page.spacing.clamp(0.8, 1.3)).clamp(0.6, 1.6);
-    match page.columns {
+    let columns = if lock.layout { None } else { page.columns };
+    match columns {
         Some(ColumnsChoice::One) => d.columns = None,
         Some(choice) => {
             let side = if choice == ColumnsChoice::Left { Side::Left } else { Side::Right };
@@ -513,12 +723,89 @@ pub fn effective(project: &Project) -> Design {
         }
         None => {}
     }
-    for (key, value) in &project.options.section_colors {
-        if is_hex(value) {
-            d.section_colors.insert(key.clone(), value.clone());
+    if !lock.colours {
+        for (key, value) in &project.options.section_colors {
+            if is_hex(value) {
+                d.section_colors.insert(key.clone(), value.clone());
+            }
         }
     }
     d
+}
+
+/// The agency whose design the CV uses, unless the person chose «Use without the agency».
+pub fn agency_of(project: &Project) -> Option<Agency> {
+    if project.options.agency_off {
+        return None;
+    }
+    design(&project.options.layout).agency
+}
+
+/// What the agency's design locks in this CV (nothing without an agency).
+pub fn lock_of(project: &Project) -> Lock {
+    agency_of(project).map(|a| a.lock).unwrap_or_default()
+}
+
+/// The words for «Presented by» in every CV language (BCP 47 code → text).
+static PRESENTED_BY: LazyLock<BTreeMap<String, String>> = LazyLock::new(|| serde_json::from_str(include_str!("presented_by.json")).unwrap_or_default());
+
+/// The label over the agency's block: the agency's own words, or «Presented by» in the CV's
+/// language (English when the language is not known).
+pub fn presented_by(project: &Project, agency: &Agency) -> String {
+    let own = agency.label.trim();
+    if !own.is_empty() {
+        return own.to_string();
+    }
+    let code = project.language_code();
+    PRESENTED_BY.get(code).or_else(|| PRESENTED_BY.get(code.split('-').next().unwrap_or(code))).or_else(|| PRESENTED_BY.get("en")).cloned().unwrap_or_else(|| "Presented by".into())
+}
+
+/// Every language code [`presented_by`] knows (for tests).
+pub fn presented_by_codes() -> Vec<String> {
+    PRESENTED_BY.keys().cloned().collect()
+}
+
+/// Puts a design's house style into the CV when the person chooses it: the default sections
+/// it asks for (empty, so they never print until filled) and its section order. Nothing the
+/// person wrote is dropped: a section with the same title is used instead of adding another, and
+/// sections the order does not name keep their place after the named ones. Choosing a design
+/// also turns its agency back on. Returns the titles of the sections added.
+pub fn apply_house_style(project: &mut Project, d: &Design) -> Vec<String> {
+    project.options.agency_off = false;
+    let mut added = Vec::new();
+    // The agency's section id → the id it has in this CV.
+    let mut ids: BTreeMap<String, String> = BTreeMap::new();
+    for s in &d.default_sections {
+        let same_title = |t: &str| t.trim().to_lowercase() == s.title.trim().to_lowercase();
+        let existing = project.custom_sections.iter().find(|c| c.id == s.id).or_else(|| project.custom_sections.iter().find(|c| same_title(&c.title)));
+        match existing {
+            Some(c) => {
+                ids.insert(s.id.clone(), c.id.clone());
+            }
+            None => {
+                project.custom_sections.push(crate::model::CustomSection { id: s.id.clone(), title: s.title.trim().to_string(), items: Vec::new() });
+                ids.insert(s.id.clone(), s.id.clone());
+                added.push(s.title.trim().to_string());
+            }
+        }
+    }
+    if !d.section_order.is_empty() {
+        let before = crate::text::section_order(project);
+        let mut order: Vec<String> = Vec::new();
+        for k in &d.section_order {
+            let k = ids.get(k).cloned().unwrap_or_else(|| k.clone());
+            if before.contains(&k) && !order.contains(&k) {
+                order.push(k);
+            }
+        }
+        for k in before {
+            if !order.contains(&k) {
+                order.push(k);
+            }
+        }
+        project.options.section_order = order;
+    }
+    added
 }
 
 /// Puts a palette over a design. Unreadable colour values are ignored.

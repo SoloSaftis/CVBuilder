@@ -8,7 +8,7 @@ use wordcraft_doc::props::{Border, BorderStyle, Borders, LineSpacing, NumRef, Ta
 use wordcraft_doc::props::{CellProps, HeightRule, RowProps, TableProps};
 use wordcraft_doc::{Align, Block, Cell, CharProps, Document, ListKind, Paragraph, PartKind, Rgb, Row, Table, TextColor, para_block};
 
-use crate::layouts::{Align as HeaderAlign, DateStyle, Design, HeaderPlace, HeadingStyle, Side as ColumnSide, effective, rgb};
+use crate::layouts::{Agency, Align as HeaderAlign, DateStyle, Design, HeaderPlace, HeadingStyle, LogoPlace, Side as ColumnSide, effective, rgb};
 use crate::model::Project;
 use crate::text;
 
@@ -54,6 +54,20 @@ impl Geometry {
         self.page_w - self.left - self.right
     }
 }
+/// The agency's logo: at most this tall and wide on the page, points.
+pub const LOGO_MAX_H: f32 = 36.0;
+pub const LOGO_MAX_W: f32 = 170.0;
+
+/// The agency's logo as placed in the document.
+#[derive(Clone)]
+struct LogoPrint {
+    media: String,
+    w: f32,
+    h: f32,
+    place: LogoPlace,
+    alt: String,
+}
+
 /// Portrait box: 25 × 32 mm.
 pub const PHOTO_W: f32 = 70.87;
 pub const PHOTO_H: f32 = 90.71;
@@ -282,11 +296,23 @@ pub fn build(project: &Project) -> Document {
     let photo = bytes.map(|bytes| doc.add_media(bytes, "jpeg"));
     let order = text::section_order(project);
     let rtl = project.is_right_to_left();
+    // The agency's logo and «Presented by» block (format 2 designs; gone with «Use without the
+    // agency»). The logo stays in the page body, never in the page header, so ATS read it as usual.
+    let agency = l.agency.clone();
+    let logo = agency.as_ref().and_then(|a| {
+        let (bytes, kind, pw, ph) = l.logo_file()?;
+        let scale = (LOGO_MAX_H / ph as f32).min(LOGO_MAX_W / pw as f32);
+        Some(LogoPrint { media: doc.add_media(bytes, kind.ext()), w: pw as f32 * scale, h: ph as f32 * scale, place: a.logo_place, alt: a.name.trim().to_string() })
+    });
 
     let body: Vec<Block> = match l.columns.clone() {
         None => {
             let mut b = Builder { l: &l, bullets, body: Vec::new(), current: rgb(&l.accent), width: text_w, rtl };
+            write_logo(&mut b, logo.as_ref(), photo.is_some());
             write_header(&mut b, project, photo, photo_crop, true, true);
+            if let Some(a) = &agency {
+                write_agency(&mut b, project, a);
+            }
             // A break "before" a section, or "after" one (the next section that has content).
             let mut pending = false;
             for key in &order {
@@ -347,9 +373,22 @@ pub fn build(project: &Project) -> Document {
             let contact_in_side = cols.sections.iter().any(|k| k == "contact");
             let mut top = Builder { l: &l, bullets, body: Vec::new(), current: rgb(&l.accent), width: text_w, rtl };
             match cols.header {
-                HeaderPlace::Top => write_header(&mut top, project, photo, photo_crop, !contact_in_side, true),
-                HeaderPlace::Main => write_header(&mut main, project, photo, photo_crop, !contact_in_side, false),
-                HeaderPlace::Side => write_header(&mut side, project, photo, photo_crop, !contact_in_side, false),
+                HeaderPlace::Top => {
+                    write_logo(&mut top, logo.as_ref(), photo.is_some());
+                    write_header(&mut top, project, photo, photo_crop, !contact_in_side, true)
+                }
+                HeaderPlace::Main => {
+                    write_logo(&mut main, logo.as_ref(), false);
+                    write_header(&mut main, project, photo, photo_crop, !contact_in_side, false)
+                }
+                HeaderPlace::Side => {
+                    write_logo(&mut side, logo.as_ref(), false);
+                    write_header(&mut side, project, photo, photo_crop, !contact_in_side, false)
+                }
+            }
+            // The «Presented by» block at the top of the sidebar (under the name when it is there).
+            if let Some(a) = &agency {
+                write_agency(&mut side, project, a);
             }
             if contact_in_side {
                 let parts = text::contact_parts(project);
@@ -477,6 +516,64 @@ pub fn build(project: &Project) -> Document {
     }
     doc.ensure_nonempty();
     doc
+}
+
+/// The agency's logo on its own line at the top of the column, before the name. Its alt text is
+/// the agency's name (a figure in the tagged PDF, an inline picture in Word).
+fn write_logo(b: &mut Builder<'_>, logo: Option<&LogoPrint>, beside_photo: bool) {
+    let Some(logo) = logo else { return };
+    let scale = (b.width / logo.w).min(1.0);
+    let image = InlineObject::Image { media: logo.media.clone(), w: logo.w * scale, h: logo.h * scale, alt: logo.alt.clone(), float: Float::default(), crop: [0.0; 4], fx: Default::default(), ole: None };
+    let mut p = Paragraph::new();
+    let _ = p.insert_object(0, image, &CharProps::default());
+    p.props.space_before = Some(0.0);
+    p.props.space_after = Some(b.space(8.0));
+    p.props.keep_next = Some(true);
+    p.props.align = Some(match logo.place {
+        LogoPlace::TopLeft => Align::Left,
+        LogoPlace::TopRight => Align::Right,
+        LogoPlace::AboveName if b.l.header_align == HeaderAlign::Center => Align::Center,
+        LogoPlace::AboveName => Align::Left,
+    });
+    if beside_photo {
+        // The portrait floats in the top corner: the logo keeps clear of it.
+        p.props.indent_right = Some(PHOTO_W + 22.0);
+    }
+    b.body.push(Block::Para(p));
+}
+
+/// «Presented by» with the agency's name and contact person: real text, so applicant-tracking
+/// systems and screen readers read it. Under the header in one column; at the top of the sidebar.
+fn write_agency(b: &mut Builder<'_>, project: &Project, a: &Agency) {
+    let l = b.l;
+    let c = &a.contact;
+    let label = crate::layouts::presented_by(project, a);
+    let small = |bold: bool, value: Rgb| b.chars(l.size - 1.5, bold, value, &l.body_font);
+    let mut lines: Vec<Paragraph> = Vec::new();
+    lines.push(b.para(&[(&label, small(true, b.muted()))], 1.0));
+    let person = [c.person.trim(), c.title.trim()].iter().filter(|s| !s.is_empty()).copied().collect::<Vec<_>>().join(", ");
+    let name = a.name.trim();
+    if person.is_empty() {
+        lines.push(b.para(&[(name, b.chars(l.size, true, b.ink(), &l.body_font))], 1.0));
+    } else {
+        lines.push(b.para(&[(name, b.chars(l.size, true, b.ink(), &l.body_font)), (&format!("  ·  {person}"), b.chars(l.size, false, b.ink(), &l.body_font))], 1.0));
+    }
+    let reach = [c.phone.trim(), c.email.trim(), c.web.trim()].iter().filter(|s| !s.is_empty()).map(|s| if b.rtl { format!("\u{200E}{s}\u{200E}") } else { s.to_string() }).collect::<Vec<_>>();
+    if !reach.is_empty() {
+        lines.push(b.para(&[(&reach.join("  ·  "), b.chars(l.size - 1.0, false, b.muted(), &l.body_font))], 1.0));
+    }
+    let bar = Some(Border { style: BorderStyle::Single, width: 1.8, color: Some(b.accent()), space: 5.0 });
+    let count = lines.len();
+    for (i, mut p) in lines.into_iter().enumerate() {
+        p.props.borders = Some(if b.rtl { Borders { right: bar, ..Default::default() } } else { Borders { left: bar, ..Default::default() } });
+        p.props.indent_left = Some(7.0);
+        p.props.keep_next = Some(i + 1 < count);
+        p.props.keep_lines = Some(true);
+        if i + 1 == count {
+            p.props.space_after = Some(b.space(10.0));
+        }
+        b.body.push(Block::Para(p));
+    }
 }
 
 /// Name, headline and contact line (or no contact line when the sidebar lists it). A floating
