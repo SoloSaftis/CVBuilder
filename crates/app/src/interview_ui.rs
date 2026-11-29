@@ -195,7 +195,7 @@ impl CvApp {
                     practise = true;
                 }
                 let any = self.interview.notes.any(&scope);
-                if any && !self.interview.confirm_clear && ui.button(i18n::t("Slett notatene")).on_hover_text(i18n::t("Slett notatene på dette arket, for denne CV-en og denne jobben")).clicked() {
+                if any && !self.interview.confirm_clear && !self.interview.confirm_clear_all && ui.button(i18n::t("Slett notatene")).on_hover_text(i18n::t("Slett notatene på dette arket, for denne CV-en og denne jobben")).clicked() {
                     self.interview.confirm_clear = true;
                 }
                 let default = ui.button(i18n::t("Lukk")).on_hover_text(i18n::t("Lukk arket. Notatene er lagret."));
@@ -255,6 +255,7 @@ impl CvApp {
         if close || r.should_close() {
             self.interview.open = false;
             self.interview.confirm_clear = false;
+            self.interview.confirm_clear_all = false;
         }
     }
 

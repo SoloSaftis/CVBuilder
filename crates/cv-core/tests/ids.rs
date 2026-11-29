@@ -259,3 +259,14 @@ fn json_resume_export_and_ad_requirements_see_only_this_copy() {
     assert!(!checks::plain_text(&p).contains(&skill), "the hidden skill «{skill}» is printed");
     assert!(!cv_core::requirements::backing(&p, &r).missing.is_empty(), "the hidden skill still backs «{skill}»");
 }
+
+#[test]
+fn a_translation_with_one_identical_line_drops_the_hidden_flag() {
+    // ["Python", hidden «Sveising»] -> ["Python", "Welding"]: «Python» kept its exact text, so the
+    // hidden «Sveising» counts as gone and «Welding» shows (the MCP note reports it as removed).
+    let old = ["Python", "Sveising"].map(String::from).to_vec();
+    let ids = ["a", "b"].map(String::from).to_vec();
+    let new = ["Python", "Welding"].map(String::from).to_vec();
+    let hid = |id: &str| id == "b";
+    assert_eq!(carry_hiding(&old, &ids, &new, Pairing::SameCount, &hid), [Some("a".into()), None]);
+}

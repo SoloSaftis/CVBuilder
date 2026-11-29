@@ -292,7 +292,6 @@ pub const IDLE_TIMEOUT: &str = "Claude Code svarte ikke på ti minutter og ble s
 pub const ANSWER_TIMEOUT: &str = "Claude Code svarte ikke på fem minutter og ble stoppet. Prøv igjen, gjerne med en kortere tekst. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.";
 
 /// Turns Claude Code's own failure text into a next step the person can take.
-
 fn claude_code_failure(text: &str) -> String {
     let lower = text.to_lowercase();
     if lower.contains("login") || lower.contains("log in") || lower.contains("not logged") || lower.contains("auth") || lower.contains("api key") {

@@ -14,7 +14,7 @@ DM Sans font: SIL Open Font License 1.1, © 2014-2017 Indian Type Foundry, © 20
 Phosphor icons: MIT, © 2020-2021 Phosphor Icons (full text at the end of this file).
 BIZ UDPGothic (© Morisawa Inc.), Noto Sans CJK SC, Noto Sans Arabic, Hebrew, Thai, Devanagari, Georgian, Symbols, Symbols 2 and the other Noto Sans scripts listed below (© Google LLC and Adobe), NanumGothic (© NAVER Corporation): SIL Open Font License 1.1, through craft-fonts (https://github.com/storytold/craft-fonts); each licence text is at the end of this file.
 Designs marked «Reactive Resume» are remakes of templates from Reactive Resume (MIT, © 2026 Amruth Pillai); designs marked «RenderCV» are remakes of RenderCV themes (MIT, © 2023 to present Sina Atalay and individual contributors). Licence texts at the end of this file.
-Spelling dictionaries for English (US and UK; from SCOWL, MIT AND BSD, © Kevin Atkinson and others), French (MPL-2.0, Grammalecte, © Olivier R.) and Spanish (RLA-ES, used under MPL-1.1 from GPL-3.0 OR LGPL-3.0 OR MPL-1.1) come with the app, taken unchanged from wooorm/dictionaries; their licence texts are in full at the end of this file, except the Mozilla Public License 1.1, whose official text is at https://www.mozilla.org/MPL/1.1/. The French and Spanish dictionaries are covered by the Mozilla Public License; their source form, which CVBuilder uses unchanged, is at ${dicts}/fr and ${dicts}/es. Dictionaries for other languages are downloaded from ${dicts} only when the person asks, keep their own licences (named in the app) and are not part of this distribution. The spellbook crate that reads them is MPL-2.0.
+Spelling dictionaries for English (US and UK; from SCOWL, MIT AND BSD, © Kevin Atkinson and others), French (MPL-2.0, Grammalecte, © Olivier R.) and Spanish (RLA-ES, used under MPL-2.0, which its 'MPL 1.1 or later' licence allows) come with the app, taken unchanged from wooorm/dictionaries; their licence texts are in full at the end of this file. The French and Spanish dictionaries are covered by the Mozilla Public License; their source form, which CVBuilder uses unchanged, is at ${dicts}/fr and ${dicts}/es. Dictionaries for other languages are downloaded from ${dicts} only when the person asks, keep their own licences (named in the app) and are not part of this distribution. The spellbook crate that reads them is MPL-2.0.
 
 `;
 const A=__dirname+'/../assets/';
@@ -24,7 +24,7 @@ const texts=[
   ['Spelling dictionary, English (UK), from SCOWL','licenses/dictionaries/en-GB.txt'],
   ['Spelling dictionary, French (Grammalecte)','licenses/dictionaries/fr.txt'],
   ['Spelling dictionary, Spanish (RLA-ES)','licenses/dictionaries/es.txt'],
-  ['Mozilla Public License 2.0 (French dictionary; spellbook; option-ext)','licenses/MPL-2.0.txt'],
+  ['Mozilla Public License 2.0 (French dictionary; Spanish dictionary; spellbook; option-ext)','licenses/MPL-2.0.txt'],
   ['Reactive Resume','licenses/Reactive-Resume-LICENSE.txt'],
   ['RenderCV','licenses/RenderCV-LICENSE.txt'],
   ['DM Sans font','fonts/OFL-DMSans.txt'],

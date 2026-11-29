@@ -696,6 +696,18 @@ mod tests {
     }
 
     #[test]
+    fn a_language_keyword_in_the_fallback_is_not_an_employer() {
+        for kw in ["Norsk", "Norwegian"] {
+            let mut p = Project::default();
+            p.experience.push(Job { company: "Norsk Hydro".into(), title: "Developer".into(), start: "2020-01".into(), ..Default::default() });
+            p.target.keywords = vec![kw.into()];
+            let s = sheet(&p, today());
+            let gaps: Vec<&str> = s.part(Part::Gaps).map(|i| i.subject.as_str()).collect();
+            assert!(gaps.contains(&kw), "«{kw}» in «Norsk Hydro» is no proof of the language: {gaps:?}");
+        }
+    }
+
+    #[test]
     fn an_ad_without_structure_falls_back_to_the_keyword_list() {
         let mut p = project();
         p.target.description = "Vi søker en blid medarbeider. Send søknad i dag!".into();
