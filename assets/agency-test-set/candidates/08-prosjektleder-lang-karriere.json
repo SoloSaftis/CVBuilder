@@ -1,0 +1,233 @@
+{
+ "version": 3,
+ "language": "no",
+ "candidate": {
+  "name": "Arne Kvalheim",
+  "email": "arne.kvalheim@example.no",
+  "phone": "+47 400 11 008",
+  "city": "Kristiansand",
+  "headline": "Prosjektleder | Bygg og anlegg | 30 års erfaring",
+  "linkedin": "",
+  "summary": "Prosjektleder med tretti års erfaring fra bygg og anlegg, fra tømrer til prosjektdirektør. Har levert skoler, sykehus og veiprosjekter i tid og kost.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Eksempel Entreprenør AS (fiktiv)",
+   "title": "Prosjektdirektør",
+   "location": "Kristiansand",
+   "start": "2019-01",
+   "end": null,
+   "bullets": [
+    "Leder fire prosjektledere med en samlet portefølje på 1,2 mrd. kr."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Eksempel Bygg AS (fiktiv)",
+   "title": "Prosjektleder",
+   "location": "Kristiansand",
+   "start": "2014-03",
+   "end": "2018-12",
+   "bullets": [
+    "Leverte en ny ungdomsskole på 9 000 m² til avtalt tid."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_3",
+   "company": "Eksempel Anlegg AS (fiktiv)",
+   "title": "Prosjektleder",
+   "location": "Arendal",
+   "start": "2010-05",
+   "end": "2014-02",
+   "bullets": [
+    "Ledet 12 km fylkesvei med to bruer."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_4",
+   "company": "Eksempel Sykehusbygg (fiktiv)",
+   "title": "Byggeleder",
+   "location": "Kristiansand",
+   "start": "2006-01",
+   "end": "2010-04",
+   "bullets": [
+    "Fulgte opp 30 underentreprenører på et sykehusbygg."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_5",
+   "company": "Eksempel Boligbygg AS (fiktiv)",
+   "title": "Anleggsleder",
+   "location": "Grimstad",
+   "start": "2001-08",
+   "end": "2005-12",
+   "bullets": [
+    "Hadde ansvar for HMS og fremdrift på 140 boliger."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_6",
+   "company": "Eksempel Tre AS (fiktiv)",
+   "title": "Formann",
+   "location": "Lillesand",
+   "start": "1998-02",
+   "end": "2001-07",
+   "bullets": [
+    "Ledet et lag på åtte tømrere."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_7",
+   "company": "Eksempel Snekkeri (fiktiv)",
+   "title": "Tømrer",
+   "location": "Lillesand",
+   "start": "1994-08",
+   "end": "1998-01",
+   "bullets": [
+    "Bygde eneboliger og hytter fra grunnmur til tak."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_8",
+   "company": "Eksempel Byggevare (fiktiv)",
+   "title": "Lærling",
+   "location": "Lillesand",
+   "start": "1992-08",
+   "end": "1994-07",
+   "bullets": [
+    "Fagbrev som tømrer i 1994."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_9",
+   "qualification": "Teknisk fagskole, byggfag",
+   "institution": "Eksempel fagskole",
+   "start": "1999",
+   "end": "2001"
+  },
+  {
+   "id": "edu_10",
+   "qualification": "Fagbrev i tømrerfaget",
+   "institution": "Eksempel videregående skole",
+   "start": "1990",
+   "end": "1994"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_11",
+   "group": "",
+   "name": "Prosjektledelse",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_12",
+   "group": "",
+   "name": "Kontrakter (NS 8405/8407)",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_13",
+   "group": "",
+   "name": "HMS",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_14",
+   "group": "",
+   "name": "Fremdrift",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_15",
+   "group": "",
+   "name": "Kalkyle",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_16",
+   "group": "",
+   "name": "BIM",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_17",
+   "name": "Norsk",
+   "level": "morsmål"
+  },
+  {
+   "id": "lang_18",
+   "name": "Engelsk",
+   "level": "godt"
+  },
+  {
+   "id": "lang_19",
+   "name": "Tysk",
+   "level": "grunnleggende"
+  }
+ ],
+ "certifications": [
+  {
+   "id": "cert_20",
+   "name": "Prosjektledelse, videreutdanning",
+   "issuer": "Eksempel høgskole",
+   "year": "2008"
+  }
+ ],
+ "interests": [],
+ "custom_sections": [],
+ "public_context": [],
+ "options": {
+  "layout": "t1-kvartsfjell",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

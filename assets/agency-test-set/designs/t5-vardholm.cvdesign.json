@@ -1,0 +1,61 @@
+{
+ "format": "cvbuilder-design/2",
+ "credit": "",
+ "body_font": "Garamond",
+ "head_font": "Garamond",
+ "size": 11,
+ "name_size": 24,
+ "name_bold": true,
+ "name_upper": false,
+ "name_spacing": 0,
+ "muted": "#5B6270",
+ "header_align": "center",
+ "header_fill": null,
+ "header_text": null,
+ "heading_style": "double",
+ "heading_fill": null,
+ "heading_upper": true,
+ "heading_small_caps": false,
+ "heading_spacing": 0.5,
+ "heading_size": 11,
+ "date_style": "right",
+ "company_italic": false,
+ "gap": 1,
+ "category": "formell",
+ "accent": "#B5651D",
+ "name": "T5 Vardholm Rekruttering – kortliste",
+ "description": "Rekruttering: kortliste med motivasjon, lønn og oppsigelsestid først. Fiktivt testsett for CVBuilder: mønster, ikke byråets mal. Alle navn, personer, farger og logoer er oppdiktet.",
+ "ink": "#262626",
+ "rule": "#B5651D",
+ "id": "t5-vardholm",
+ "agency": {
+  "name": "Vardholm Rekruttering AS",
+  "logo": "iVBORw0KGgoAAAANSUhEUgAAAeAAAAB4CAYAAAAqliEPAAAELklEQVR42u3du03DYBSAUS/CJhSULMJKNHTswEIIiTFAaRAFDn78j3tvTqTTBWNfJ/6SWE6WpdHt+eX1CwCqW2be7AAAGBRlAwaAwTHe8g/fPz4BoLwhERZbADge5WbxNWQA2BfiU/E1VAA4HmLxBYCoERZfAGgfYfEFgEgR9tEzAEz4KFp8AWDCu2ABBoDBARZfAJgQYQEGAAEGAAEGAAQYAGoEWHwBYEKEBRgABBgABBgAKBLgt6e7VVkGeG0bjsqynj22Ics8AQRYgAVYgAEBFmABFmAAARZgARZgQIAFWIAFGECABViAAQRYgAVYgAEBFuDJ63n0/5ln3Rd6gAALsAALMIAAC4Z5CjAgwAIswAIMIMACbJ4CDAiwYAiwAAMIsACbpwADAiwYAizAgAALsACbJ4AAC4YACzAgwAIswAIMIMCCYZ4CDAiwAAuwAAMIsACbpwADAiwYeQPc4ycABRhAgAVYgAEEWIAFWIABARZgARZgAAEWYAEWYECABViABRhAgAVYgAUYEGABvpnrgAUYQIAF2HoKMCDAAixsAgwgwAJsPQUYEGABFjYBBhBgAbaeAAIswAIswIAAC7CwCTCAAAuwAAswIMACLGwCDCDAAmw9BRgQYAEWNgEGEGABtp4CDAiwAAubAAPEDvBokbahwqyrzxNAgAVDgAUYEGABFmABBhBgwRBgAQYEWIAFWIABBFiAzRNAgAVYgAUYEOBhAQYAARZgABBgABBgAECAAUCAAQABBgABBgAEGAAEGAAEWIABQIABQIABAAEGAAE+5/7h8Uer+/++z5ozfztrOdHmE22/t1qfkft9bZmt5hPtcdhjPhmXk+Xx02MbEWABFmABFmABFmABFmABFmABFmABFuCkAbacmMvZ+2Tee5/sj8NWB8Qsz6+qL+yizafVCyxBFWDBE2ABFmABFmABFmDLEWABFmABRoAtp0CAIxwIss9HgAW4x/NLgAVY8ARYgAVYgAVYgAXYcgRYgAVYgBHgFJcTRNsuAc51+dmZbY98OVy0EEbY7xEuR+yxHARYgAVYgAVYgAVYgAVYgAVYgAVYgAXYOeDy594yXmYT4RxwtJBUPadb9Rxw9nPM0Z6nAizAAizAAizAAizAAizAAizAAizAAizAEw+CIx9wGb+BSIBjfvNUhPVxDjjO/hJgARZgARZgARZgARbg0QG+3GZFWIAFWIAFWIAF+GbjOzPAVc+5Vv094Gi/V1r1crhoB9AIl9nMugwp2nHD7wELsAALsAALsAALsAALsAALsAALsAALsAADAFsDLMIAMCG+AgwAAQIswgDQPr5/Bti7YAAY/O5XhAFgYnx9FA0AAz96FmEAmBzftQgLMQDsC+/u+F6LsBADwP/hPRzfLSEWZQDEtkN490YYAG7d0vNmwAAwKLqiDADtYvsNQTt9F0GZjpMAAAAASUVORK5CYII=",
+  "logo_place": "above-name",
+  "contact": {
+   "person": "Ingeborg Viken",
+   "title": "Partner",
+   "phone": "+47 400 00 505",
+   "email": "ingeborg.viken@vardholm.example",
+   "web": ""
+  },
+  "label": "Kortliste – presentert av",
+  "lock": {
+   "fonts": false,
+   "colours": false,
+   "layout": false
+  }
+ },
+ "section_order": [
+  "sammendrag",
+  "skills",
+  "experience",
+  "education"
+ ],
+ "default_sections": [
+  {
+   "id": "sammendrag",
+   "title": "Sammendrag for kortlisten"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "version": 3,
+ "language": "en",
+ "candidate": {
+  "name": "Daniel Okafor",
+  "email": "daniel.okafor@example.com",
+  "phone": "+47 400 11 004",
+  "city": "Oslo",
+  "headline": "Senior .NET developer | Azure | Integration",
+  "linkedin": "",
+  "summary": "Senior .NET developer with eleven years in public-sector and energy projects. Builds clean integrations on Azure and leads small teams.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Example Tech AS (made up)",
+   "title": "Senior developer",
+   "location": "Oslo",
+   "start": "2019-03",
+   "end": null,
+   "bullets": [
+    "Led a team of five that moved 40 integrations to Azure Functions.",
+    "Cut nightly batch time from 6 hours to 40 minutes."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Example Energy ASA (made up)",
+   "title": "Developer",
+   "location": "Stavanger",
+   "start": "2014-08",
+   "end": "2019-02",
+   "bullets": [
+    "Built the meter-data API used by 300 000 customers."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "MSc in Computer Science",
+   "institution": "Example University",
+   "start": "2012",
+   "end": "2014"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "C#",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": ".NET 8",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "Azure Functions",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_7",
+   "group": "",
+   "name": "Service Bus",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_8",
+   "group": "",
+   "name": "SQL Server",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_9",
+   "group": "",
+   "name": "Terraform",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_10",
+   "name": "English",
+   "level": "fluent"
+  },
+  {
+   "id": "lang_11",
+   "name": "Norwegian",
+   "level": "professional"
+  }
+ ],
+ "certifications": [
+  {
+   "id": "cert_12",
+   "name": "Azure Developer Associate",
+   "issuer": "Microsoft",
+   "year": "2023"
+  }
+ ],
+ "interests": [],
+ "custom_sections": [
+  {
+   "id": "assignments",
+   "title": "Selected assignments",
+   "items": [
+    {
+     "id": "item_11",
+     "title": "Public agency (made up)",
+     "subtitle": "Lead developer",
+     "date": "2023–2025",
+     "bullets": [
+      "Case-handling integrations, .NET 8, Azure, 12 000 cases a month."
+     ],
+     "bullet_ids": []
+    }
+   ]
+  }
+ ],
+ "public_context": [],
+ "options": {
+  "layout": "t4-skarvnes",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

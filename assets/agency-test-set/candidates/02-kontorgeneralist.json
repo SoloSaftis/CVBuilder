@@ -1,0 +1,155 @@
+{
+ "version": 3,
+ "language": "no",
+ "candidate": {
+  "name": "Hanne Bergsvik",
+  "email": "hanne.bergsvik@example.no",
+  "phone": "+47 400 11 002",
+  "city": "Bergen",
+  "headline": "Kontormedarbeider | Fakturering | Kundeservice",
+  "linkedin": "",
+  "summary": "Allsidig kontormedarbeider med erfaring fra fakturering, sentralbord og kundeservice. Rask i Visma og Excel, liker orden og folk.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Havbris Eiendom AS (fiktiv)",
+   "title": "Kontormedarbeider",
+   "location": "Bergen",
+   "start": "2020-08",
+   "end": null,
+   "bullets": [
+    "Fakturerer 400 leietakere i måneden i Visma Business.",
+    "Svarer på 60 henvendelser om dagen på telefon og e-post."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Bryggen Regnskap AS (fiktiv)",
+   "title": "Resepsjonist",
+   "location": "Bergen",
+   "start": "2017-01",
+   "end": "2020-07",
+   "bullets": [
+    "Tok imot besøkende og styrte møteromsbooking for 45 ansatte."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "Fagbrev i kontor- og administrasjonsfaget",
+   "institution": "Eksempel fagskole",
+   "start": "2015",
+   "end": "2017"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "Visma Business",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": "Excel",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "Fakturering",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_7",
+   "group": "",
+   "name": "Kundeservice",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_8",
+   "group": "",
+   "name": "Arkiv",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_9",
+   "name": "Norsk",
+   "level": "morsmål"
+  },
+  {
+   "id": "lang_10",
+   "name": "Engelsk",
+   "level": "flytende"
+  }
+ ],
+ "certifications": [],
+ "interests": [],
+ "custom_sections": [
+  {
+   "id": "vurdering",
+   "title": "Konsulentens vurdering",
+   "items": [
+    {
+     "id": "item_13",
+     "title": "",
+     "subtitle": "",
+     "date": "",
+     "bullets": [
+      "Strukturert og serviceinnstilt; gode referanser fra begge arbeidsgivere."
+     ],
+     "bullet_ids": []
+    }
+   ]
+  },
+  {
+   "id": "referanser",
+   "title": "Referanser",
+   "items": [
+    {
+     "id": "item_14",
+     "title": "Oppgis på forespørsel",
+     "subtitle": "",
+     "date": "",
+     "bullets": [],
+     "bullet_ids": []
+    }
+   ]
+  }
+ ],
+ "public_context": [],
+ "options": {
+  "layout": "t1-kvartsfjell",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

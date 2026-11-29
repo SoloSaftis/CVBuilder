@@ -1,0 +1,129 @@
+{
+ "version": 3,
+ "language": "en",
+ "candidate": {
+  "name": "Nora Lindqvist",
+  "email": "nora.lindqvist@example.com",
+  "phone": "+47 400 11 009",
+  "city": "Bergen",
+  "headline": "Backend developer | .NET | PostgreSQL",
+  "linkedin": "",
+  "summary": "Backend developer with four years in fintech. Writes tested, observable services and enjoys hard data problems.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Example Pay AS (made up)",
+   "title": "Backend developer",
+   "location": "Bergen",
+   "start": "2022-01",
+   "end": null,
+   "bullets": [
+    "Built the payout service that handles 2 million transfers a month.",
+    "Raised test coverage from 40 % to 85 %."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Example Bank (made up)",
+   "title": "Graduate developer",
+   "location": "Bergen",
+   "start": "2021-01",
+   "end": "2021-12",
+   "bullets": [
+    "Rotated through payments, fraud and data teams."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "BSc in Informatics",
+   "institution": "Example University",
+   "start": "2017",
+   "end": "2020"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "C#",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": "ASP.NET Core",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "PostgreSQL",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_7",
+   "group": "",
+   "name": "Kafka",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_8",
+   "group": "",
+   "name": "OpenTelemetry",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_9",
+   "name": "Swedish",
+   "level": "native"
+  },
+  {
+   "id": "lang_10",
+   "name": "English",
+   "level": "fluent"
+  },
+  {
+   "id": "lang_11",
+   "name": "Norwegian",
+   "level": "fluent"
+  }
+ ],
+ "certifications": [],
+ "interests": [],
+ "custom_sections": [],
+ "public_context": [],
+ "options": {
+  "layout": "t4-skarvnes",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "format": "cvbuilder-design/2",
+ "credit": "",
+ "body_font": "Calibri",
+ "head_font": "Georgia",
+ "size": 10.5,
+ "name_size": 24,
+ "name_bold": true,
+ "name_upper": false,
+ "name_spacing": 0,
+ "muted": "#5B6270",
+ "header_align": "left",
+ "header_fill": null,
+ "header_text": null,
+ "heading_style": "rule",
+ "heading_fill": null,
+ "heading_upper": false,
+ "heading_small_caps": false,
+ "heading_spacing": 0.5,
+ "heading_size": 12,
+ "date_style": "right",
+ "company_italic": false,
+ "gap": 1,
+ "category": "akademisk",
+ "accent": "#5B3A6E",
+ "name": "T3 Brattli Helse – helsepersonell",
+ "description": "Helsebemanning: autorisasjon og avdelinger først. Fiktivt testsett for CVBuilder: mønster, ikke byråets mal. Alle navn, personer, farger og logoer er oppdiktet.",
+ "ink": "#221A28",
+ "rule": "#D8C3A0",
+ "id": "t3-brattli",
+ "agency": {
+  "name": "Brattli Helse AS",
+  "logo": "iVBORw0KGgoAAAANSUhEUgAAAeAAAAB4CAYAAAAqliEPAAAECUlEQVR42u3dzU3DQBCAUdeFOHCkB3qgHC7cKA0hUQYIiSPE8c/MzmyepXdMvJmYfElknGU5aXt5ffsCgNktIzdPAAAkRdmAASA5xtfs8P3jEwCmlxJhsQWA/VE+Lb6GDADbQnwovoYKAPtDLL4AUDXC4gsA50dYfAGgUoR99QwAA76KFl8AGPApWIABIDnA4gsAAyIswAAgwAAgwACAAAPAHAEWXwAYEGEBBgABBgABBgAmCfDT3fO/ugzw0mPYq8s6Ix5Dl3kCCLAAC7AAAwIswAIswAACLMACLMCAAAuwAAswgAALsAADCLAAC7AAAwIswIPXuXd/5jnvGz1AgAVYgAUYQIAFwzwFGBBgARZgAQYQYAE2TwEGBFgwBFiAAQRYgM1TgAEBFgwBFmBAgAVYgM0TQIAFQ4AFGBBgARZgAQYQYMEwTwEGBFiABViAAQRYgM1TgAEBFoy+AY74CUABBhBgARZgAAEWYAEWYECABViABRhAgAVYgAUYEGABFmABBhBgARZgAQYEWIBv5v+ABRhAgAXYOgUYEGABFjYBBhBgAbZOAQYEWICFTYABBFiArRNAgAVYgAUYEGABFjYBBhBgARZgAQYEWICFTYABBFiArVOAAQEWYGETYAABFmDrFGBAgAVY2AQYoHaAs1V6DDPMevZ5AgiwYAiwAAMCLMACLMAAAiwYAizAgAALsAALMIAAC7B5AgiwAAuwAAMCnBZgABBgAQYAAQYAAQYABBgABBgAEGAAEGAAQIABQIABQIAFGAAEGAAEGAAQYAAQ4GPuHx4PGX3/R/cXvf61/WXff7XjJ3p9W9d/9u27P7/Rf8/djx8EWIAFWIAFWIAFGAEWYAEWYAEWYARYgAVYgAVYgKFDgKNfgLrdf/Ttu6+v+v67H//dj7/uxwcCLMACLMACLMAgwAIswAIswAKMAAuwAAuwALt/EGABFmABFkgBRoAFWIAFWIAFGARYgAVYgAVSgBFgARZgARZgAUaAXYij7oUyBPi2AlztQhPV5tv9Qj0gwAIswAIswAKMAAuwAAuwAAswAizAAizAAizAAoyTsOJPQul+EpUAOwlr5pOwotcnqJQK8M+WGWEBFmABFmABRnx/NwEWYAEWYAEGARZgARZgARZgBHj2F6Dsk1AEWIAFWIARYAEWYAEWYAGGkQHOjLAAC7AAC7AAI74CLMACLMACDHUCHBnh6hcK8GMM566v2oUmur9BGD2f2S4k4sIcZMf3zwBnfQoWYAEWYAEWYHz6HRBhARZgARZgAUZ8VwIcEWEBFmABFmABxlfPgyIMAOJ7ZYSFGAC2hXdzfC9FWIgBYD28u+N7TYhFGQCxDQjv1ggDwK1bIjcDBoCk6IoyAJwX22/HA7rZxzq8KwAAAABJRU5ErkJggg==",
+  "logo_place": "top-left",
+  "contact": {
+   "person": "Siri Haugen",
+   "title": "Fagansvarlig sykepleie",
+   "phone": "+47 400 00 303",
+   "email": "siri.haugen@brattli.example",
+   "web": ""
+  },
+  "label": "Helsepersonell – presentert av",
+  "lock": {
+   "fonts": true,
+   "colours": true,
+   "layout": true
+  }
+ },
+ "section_order": [
+  "autorisasjon",
+  "avdelinger",
+  "experience",
+  "education",
+  "languages",
+  "certifications",
+  "referanser"
+ ],
+ "default_sections": [
+  {
+   "id": "autorisasjon",
+   "title": "Autorisasjon og spesialisering"
+  },
+  {
+   "id": "avdelinger",
+   "title": "Avdelinger og fagfelt"
+  },
+  {
+   "id": "referanser",
+   "title": "Referanser"
+  }
+ ]
+}

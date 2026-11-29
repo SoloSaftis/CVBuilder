@@ -1,0 +1,151 @@
+{
+ "version": 3,
+ "language": "no",
+ "candidate": {
+  "name": "Sondre Myrvang",
+  "email": "sondre.myrvang@example.no",
+  "phone": "+47 400 11 010",
+  "city": "Tromsø",
+  "headline": "Autorisert regnskapsfører | Controller",
+  "linkedin": "",
+  "summary": "Autorisert regnskapsfører med ni års erfaring fra byrå og industri. Ryddig, presis og god til å forklare tall for ledere.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Eksempel Regnskap AS (fiktiv)",
+   "title": "Autorisert regnskapsfører",
+   "location": "Tromsø",
+   "start": "2018-09",
+   "end": null,
+   "bullets": [
+    "Fører regnskap for 35 små og mellomstore bedrifter.",
+    "Innførte elektronisk fakturaflyt hos 20 kunder."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Eksempel Fisk AS (fiktiv)",
+   "title": "Controller",
+   "location": "Tromsø",
+   "start": "2015-01",
+   "end": "2018-08",
+   "bullets": [
+    "Laget månedlig rapportering til ledelse og styre."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "Bachelor i regnskap og revisjon",
+   "institution": "Eksempel universitet",
+   "start": "2011",
+   "end": "2014"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "Årsoppgjør",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": "Visma",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "Tripletex",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_7",
+   "group": "",
+   "name": "Rapportering",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_8",
+   "group": "",
+   "name": "MVA",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_9",
+   "name": "Norsk",
+   "level": "morsmål"
+  },
+  {
+   "id": "lang_10",
+   "name": "Engelsk",
+   "level": "godt"
+  }
+ ],
+ "certifications": [],
+ "interests": [],
+ "custom_sections": [
+  {
+   "id": "sammendrag",
+   "title": "Sammendrag for kortlisten",
+   "items": [
+    {
+     "id": "item_12",
+     "title": "Motivasjon",
+     "subtitle": "",
+     "date": "",
+     "bullets": [
+      "Ønsker en controllerrolle nærmere driften."
+     ],
+     "bullet_ids": []
+    },
+    {
+     "id": "item_13",
+     "title": "Oppsigelsestid",
+     "subtitle": "",
+     "date": "",
+     "bullets": [
+      "To måneder."
+     ],
+     "bullet_ids": []
+    }
+   ]
+  }
+ ],
+ "public_context": [],
+ "options": {
+  "layout": "t5-vardholm",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}
