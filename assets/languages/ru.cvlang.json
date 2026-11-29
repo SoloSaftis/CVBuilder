@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Только если сервер требует ключ. Ollama и LM Studio не требуют.",
   "Kobler til serveren og henter modellene den har": "Подключается к серверу и загружает его модели",
   "Skriv en adresse som begynner med http": "Введите адрес, начинающийся с http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Адрес не может содержать имя пользователя или пароль. Удалите имя и пароль перед @, а ключ введите в поле ключа, если сервер его требует.",
   "Slå av den lokale modellen i CVBuilder": "Отключить локальную модель в CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "ИИ читает всё резюме и заполняет все части. Текст отправляется в ИИ-сервис.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Читается на этом компьютере, ничего не отправляется. Проверьте результат; то, что не удалось разместить, будет показано в конце.",

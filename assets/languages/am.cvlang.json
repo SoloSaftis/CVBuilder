@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "አገልጋዩ ቁልፍ ከጠየቀ ብቻ። Ollama እና LM Studio አይጠይቁም።",
   "Kobler til serveren og henter modellene den har": "ከአገልጋዩ ጋር ይገናኛል፣ ያሉትን ሞዴሎችም ያመጣል",
   "Skriv en adresse som begynner med http": "በhttp የሚጀምር አድራሻ ያስገቡ",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "አድራሻው የተጠቃሚ ስም ወይም የይለፍ ቃል መያዝ አይችልም። ከ@ በፊት ያለውን ስምና የይለፍ ቃል ያስወግዱ፣ አገልጋዩ ቁልፍ ከፈለገ ቁልፉን በቁልፍ መስኩ ውስጥ ያስገቡ።",
   "Slå av den lokale modellen i CVBuilder": "በCVBuilder ውስጥ ያለውን አካባቢያዊ ሞዴል አጥፋ",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI ሙሉውን ሲቪ አንብቦ ሁሉንም ክፍሎች ይሞላል። ጽሑፉ ወደ AI አገልግሎቱ ይላካል።",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "በዚህ ኮምፒውተር ላይ ይነበባል፣ ምንም አይላክም። ውጤቱን ይፈትሹ፤ ቦታ ሊሰጠው ያልቻለው በመጨረሻ ይታያል።",

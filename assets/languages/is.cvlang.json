@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Aðeins ef þjónninn krefst lykils. Ollama og LM Studio gera það ekki.",
   "Kobler til serveren og henter modellene den har": "Tengist þjóninum og sækir líkönin sem hann hefur",
   "Skriv en adresse som begynner med http": "Sláðu inn vistfang sem byrjar á http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Vistfangið má ekki innihalda notandanafn eða lykilorð. Fjarlægðu nafnið og lykilorðið á undan @ og settu lykilinn í lykilreitinn ef þjónninn þarf lykil.",
   "Slå av den lokale modellen i CVBuilder": "Slökkva á staðbundna líkaninu í CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Gervigreindin les alla ferilskrána og fyllir út alla hluta. Textinn er sendur til gervigreindarþjónustunnar.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Lesið í þessari tölvu og ekkert er sent. Farðu yfir niðurstöðuna; það sem ekki var hægt að setja inn birtist í lokin.",

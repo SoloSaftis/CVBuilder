@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Zerbitzariak gakoa eskatzen badu bakarrik. Ollama-k eta LM Studio-k ez dute eskatzen.",
   "Kobler til serveren og henter modellene den har": "Zerbitzarira konektatzen da eta dituen ereduak ekartzen ditu",
   "Skriv en adresse som begynner med http": "Idatzi http-rekin hasten den helbide bat",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Helbideak ezin du erabiltzaile-izenik edo pasahitzik izan. Kendu @ aurreko izena eta pasahitza, eta idatzi gakoa gakoaren eremuan zerbitzariak behar badu.",
   "Slå av den lokale modellen i CVBuilder": "Desaktibatu eredu lokala CVBuilder-en",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AAk CV osoa irakurtzen du eta zati guztiak betetzen ditu. Testua AA zerbitzura bidaltzen da.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Ordenagailu honetan irakurtzen da, eta ez da ezer bidaltzen. Egiaztatu emaitza; kokatu ezin izan dena amaieran erakusten da.",

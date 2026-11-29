@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Csak ha a szerver kulcsot kér. Az Ollama és az LM Studio nem kér.",
   "Kobler til serveren og henter modellene den har": "Csatlakozik a szerverhez, és lekéri az elérhető modelleket",
   "Skriv en adresse som begynner med http": "Adjon meg http-vel kezdődő címet",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "A cím nem tartalmazhat felhasználónevet vagy jelszót. Törölje a nevet és a jelszót a @ elől, a kulcsot pedig írja a kulcs mezőbe, ha a kiszolgáló kér kulcsot.",
   "Slå av den lokale modellen i CVBuilder": "A helyi modell kikapcsolása a CVBuilderben",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Az AI elolvassa a teljes önéletrajzot, és minden részt kitölt. A szöveg az AI-szolgáltatáshoz kerül.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Beolvasás ezen a számítógépen, semmi sem kerül elküldésre. Ellenőrizze az eredményt; amit nem sikerült elhelyezni, a végén látható.",

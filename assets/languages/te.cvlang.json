@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "సర్వర్‌కు కీ అవసరమైతే మాత్రమే. Ollama మరియు LM Studioకి అవసరం లేదు.",
   "Kobler til serveren og henter modellene den har": "సర్వర్‌కు కనెక్ట్ అయి దానిలోని మోడల్‌లను తీసుకువస్తుంది",
   "Skriv en adresse som begynner med http": "http తో ప్రారంభమయ్యే చిరునామాను నమోదు చేయండి",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "చిరునామాలో వినియోగదారు పేరు లేదా పాస్‌వర్డ్ ఉండకూడదు. @ కి ముందున్న పేరు, పాస్‌వర్డ్‌ను తీసివేయండి, సర్వర్‌కు కీ అవసరమైతే దాన్ని కీ ఫీల్డ్‌లో పెట్టండి.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilderలో స్థానిక మోడల్‌ను ఆఫ్ చేయి",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI మొత్తం CVని చదివి ప్రతి భాగాన్ని నింపుతుంది. టెక్స్ట్ AI సేవకు పంపబడుతుంది.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "ఈ కంప్యూటర్‌లోనే చదవబడుతుంది, ఏదీ పంపబడదు. ఫలితాన్ని తనిఖీ చేయండి; ఉంచలేనిది చివరలో చూపబడుతుంది.",
