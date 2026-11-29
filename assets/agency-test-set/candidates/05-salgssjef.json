@@ -1,0 +1,151 @@
+{
+ "version": 3,
+ "language": "no",
+ "candidate": {
+  "name": "Kristin Holmøy",
+  "email": "kristin.holmoy@example.no",
+  "phone": "+47 400 11 005",
+  "city": "Stavanger",
+  "headline": "Salgssjef | B2B | Industri",
+  "linkedin": "",
+  "summary": "Salgssjef med femten års erfaring fra B2B-salg til industri og offshore. Har bygd opp to salgsteam fra grunnen.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Eksempel Industri AS (fiktiv)",
+   "title": "Salgssjef",
+   "location": "Stavanger",
+   "start": "2018-01",
+   "end": null,
+   "bullets": [
+    "Leder 9 selgere med samlet budsjett på 240 MNOK.",
+    "Økte ordreinngangen med 35 % på tre år."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Eksempel Offshore AS (fiktiv)",
+   "title": "Key account manager",
+   "location": "Sandnes",
+   "start": "2011-04",
+   "end": "2017-12",
+   "bullets": [
+    "Ansvar for de 12 største kundene."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "Master i økonomi og ledelse",
+   "institution": "Eksempel handelshøyskole",
+   "start": "2006",
+   "end": "2011"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "B2B-salg",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": "Salgsledelse",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "Forhandling",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_7",
+   "group": "",
+   "name": "CRM",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_8",
+   "group": "",
+   "name": "Budsjett",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_9",
+   "name": "Norsk",
+   "level": "morsmål"
+  },
+  {
+   "id": "lang_10",
+   "name": "Engelsk",
+   "level": "flytende"
+  }
+ ],
+ "certifications": [],
+ "interests": [],
+ "custom_sections": [
+  {
+   "id": "sammendrag",
+   "title": "Sammendrag for kortlisten",
+   "items": [
+    {
+     "id": "item_13",
+     "title": "Motivasjon",
+     "subtitle": "",
+     "date": "",
+     "bullets": [
+      "Vil bygge opp salg mot fornybar industri."
+     ],
+     "bullet_ids": []
+    },
+    {
+     "id": "item_14",
+     "title": "Lønnsforventning og oppsigelsestid",
+     "subtitle": "",
+     "date": "",
+     "bullets": [
+      "Etter avtale; tre måneders oppsigelse."
+     ],
+     "bullet_ids": []
+    }
+   ]
+  }
+ ],
+ "public_context": [],
+ "options": {
+  "layout": "t5-vardholm",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

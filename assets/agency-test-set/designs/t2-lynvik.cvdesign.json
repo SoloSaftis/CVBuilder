@@ -1,0 +1,62 @@
+{
+ "format": "cvbuilder-design/2",
+ "credit": "",
+ "body_font": "Calibri",
+ "head_font": "Calibri",
+ "size": 10,
+ "name_size": 21,
+ "name_bold": true,
+ "name_upper": false,
+ "name_spacing": 0,
+ "muted": "#5B6270",
+ "header_align": "left",
+ "header_fill": null,
+ "header_text": null,
+ "heading_style": "band",
+ "heading_fill": "#E4EEEB",
+ "heading_upper": true,
+ "heading_small_caps": false,
+ "heading_spacing": 0.5,
+ "heading_size": 10.5,
+ "date_style": "right",
+ "company_italic": false,
+ "gap": 0.82,
+ "category": "kompakt",
+ "accent": "#1F6F5C",
+ "name": "T2 Lynvik Personell – én side",
+ "description": "Volumbemanning: kort profil på én side. Fiktivt testsett for CVBuilder: mønster, ikke byråets mal. Alle navn, personer, farger og logoer er oppdiktet.",
+ "ink": "#1B2422",
+ "rule": "#C8CDD0",
+ "id": "t2-lynvik",
+ "agency": {
+  "name": "Lynvik Personell AS",
+  "logo": "iVBORw0KGgoAAAANSUhEUgAAAeAAAAB4CAYAAAAqliEPAAAETElEQVR42u3dPU4DMRCA0b0JF6Gg5BDcgdvQ0HE0hJRjgJBoKLJ/Xo/H9lvplWycIc5HorBZlouOt/ePbwAY3dLy8AsAgKAoGzAABMd4zw1+ft0AYHghERZbADgf5cvia8gAcCzERfE1VAA4H2LxBYCsERZfALg+wuILAJki7K1nAGjwVrT4AkCDV8ECDADBARZfAGgQYQEGAAEGAAEGAAQYAMYIsPgCQIMICzAACDAACDAAMEiAH15f7uplgGv34axe1lnjPvQyTwABFmABFmBAgAVYgAUYQIAFWIAFGBBgARZgAQYQYAEWYAABFmABFmBAgAW48TrP3p55jvuHHiDAAizAAgwgwIJhngIMCLAAC7AAAwiwAJunAAMCLBgCLMAAAizA5inAgAALhgALMCDAAizA5gkgwIIhwAIMCLAAC7AAAwiwYJinAAMCLMACLMAAAizA5inAgAALRr8BrvEVgAIMIMACLMAAAizAAizAgAALsAALMIAAC7AACzAgwAIswAIMIMACLMACDAiwAE/zf8ACDCDAAmydAgwIsAALmwADCLAAW6cAAwIswMImwAACLMDWCSDAAizAAgwIsAALmwADCLAAC7AAAwIswMImwAACLMDWKcCAAAuwsAkwgAALsHUKMCDAAixsAgyQO8DRMt2HEWY9+jwBBFgwBFiAAQEWYAEWYAABFgwBFmBAgAVYgAUYQIAF2DwBBFiABViAAQEOCzAACLAAA4AAA4AAAwACDAACDAAIMAAIMAAgwAAgwAAgwAIMAAIMAAIMAAgwAAhwmcen53+ynX/r50c7f6no9Uc/Pkvn0Xr+V68/+7yyPT9k21/Z958AC7AAC7AAC7AAC7AAC7AAC7AAC7AAC7AAC7AAC7AACzACnHGDZQ9wtp/PtuGz/4Fl/WPv396fPxFgARZgAbN+ARZgAbaBBViABdj+FWAEWIAFWMCsX4AFWIAjfsFXb5jS880e4OwbXMDmXn/r/SvAAizAAizAAibAAiyYAizAAizA1i/AAizAAizAAixgAizACPAtfaB6u5BF7QszZN8c2S/E0fr8o10oo/b+zTYfARZgARZgARZgARZgARZgARZgARZgARZgARZgARZgARZgARZgAe7vQy4+hDX3h1yyz3+2Lzvx+GQ1wL9HZIQFWIAFWIAFWIDF9+8QYAEWYAEWYAEWYAEWYAEWYAEWYAEWYAHO9SGu2vP0ZQxzPYH2fmEcARZgARZgARZgARZgAeZ4gCMjLMACLMACLMACLL4CLMACLMACLMACnCfANSNc+o/qs31hffSFMkrn3/r+9fYE19v8Xeij7nxGP7/43glw1KtgARZgARZgARZgr34bRFiABViABViABVh8NwJcI8ICLMACLMACLMDeem4UYQAQ350RFmIAOBbew/Fdi7AQA8B2eE/Hd0+IRRkAsa0Q3qMRBoDZLTUPAwaAoOiKMgBcF9sfp8pPMn2++R8AAAAASUVORK5CYII=",
+  "logo_place": "top-left",
+  "contact": {
+   "person": "Jonas Aamot",
+   "title": "Rekrutteringskonsulent",
+   "phone": "+47 400 00 202",
+   "email": "",
+   "web": ""
+  },
+  "label": "",
+  "lock": {
+   "fonts": false,
+   "colours": true,
+   "layout": true
+  }
+ },
+ "section_order": [
+  "profile",
+  "tilgjengelighet",
+  "certifications",
+  "experience",
+  "languages"
+ ],
+ "default_sections": [
+  {
+   "id": "tilgjengelighet",
+   "title": "Tilgjengelighet"
+  }
+ ]
+}

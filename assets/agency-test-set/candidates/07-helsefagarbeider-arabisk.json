@@ -1,0 +1,122 @@
+{
+ "version": 3,
+ "language": "en",
+ "candidate": {
+  "name": "ليلى حداد",
+  "email": "layla.haddad@example.com",
+  "phone": "+47 400 11 007",
+  "city": "Oslo",
+  "headline": "مساعدة تمريض | رعاية المسنين",
+  "linkedin": "",
+  "summary": "مساعدة تمريض بخبرة سبع سنوات في رعاية المسنين والرعاية المنزلية. هادئة وصبورة وتتواصل جيداً مع المرضى وأسرهم.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "دار رعاية مثال (وهمية)",
+   "title": "مساعدة تمريض",
+   "location": "أوسلو",
+   "start": "2020-03",
+   "end": null,
+   "bullets": [
+    "أقدم الرعاية اليومية لاثني عشر مقيماً.",
+    "أوثق الملاحظات في النظام الإلكتروني."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "خدمة منزلية مثال (وهمية)",
+   "title": "عاملة رعاية منزلية",
+   "location": "أوسلو",
+   "start": "2017-09",
+   "end": "2020-02",
+   "bullets": [
+    "زرت ثمانية مرضى يومياً في منازلهم."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "شهادة مساعد تمريض",
+   "institution": "مدرسة مثال المهنية",
+   "start": "2015",
+   "end": "2017"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "رعاية المسنين",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": "الإسعافات الأولية",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "التوثيق",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_7",
+   "name": "العربية",
+   "level": "اللغة الأم"
+  },
+  {
+   "id": "lang_8",
+   "name": "النرويجية",
+   "level": "B2"
+  }
+ ],
+ "certifications": [],
+ "interests": [],
+ "custom_sections": [],
+ "public_context": [],
+ "options": {
+  "layout": "t3-brattli",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2,
+  "headings": {
+   "language": "العربية",
+   "profile": "الملف الشخصي",
+   "skills": "المهارات الأساسية",
+   "experience": "الخبرة المهنية",
+   "education": "التعليم",
+   "certifications": "الدورات والشهادات",
+   "languages": "اللغات",
+   "interests": "الاهتمامات",
+   "contact": "معلومات الاتصال",
+   "present": "حتى الآن"
+  }
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

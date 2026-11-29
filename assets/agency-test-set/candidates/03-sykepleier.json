@@ -1,0 +1,183 @@
+{
+ "version": 3,
+ "language": "no",
+ "candidate": {
+  "name": "Ingvild Sæther",
+  "email": "ingvild.saether@example.no",
+  "phone": "+47 400 11 003",
+  "city": "Trondheim",
+  "headline": "Sykepleier | Medisinsk sengepost | Akuttmottak",
+  "linkedin": "",
+  "summary": "Sykepleier med åtte års erfaring fra medisinsk sengepost og akuttmottak. Trygg i akutte situasjoner og vant med vikariater.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Eksempel sykehus HF (fiktiv)",
+   "title": "Sykepleier, akuttmottak",
+   "location": "Trondheim",
+   "start": "2019-09",
+   "end": null,
+   "bullets": [
+    "Triagerer 25–40 pasienter per vakt etter RETTS.",
+    "Veileder nyansatte og studenter."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Eksempel kommune (fiktiv)",
+   "title": "Sykepleier, sykehjem",
+   "location": "Malvik",
+   "start": "2016-01",
+   "end": "2019-08",
+   "bullets": [
+    "Hadde ansvar for legemiddelhåndtering for 22 beboere."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "Bachelor i sykepleie",
+   "institution": "Eksempel universitet",
+   "start": "2012",
+   "end": "2015"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "Akuttsykepleie",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": "RETTS-triage",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "Legemiddelhåndtering",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_7",
+   "group": "",
+   "name": "DIPS",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_8",
+   "name": "Norsk",
+   "level": "morsmål (C2)"
+  },
+  {
+   "id": "lang_9",
+   "name": "Engelsk",
+   "level": "C1"
+  }
+ ],
+ "certifications": [
+  {
+   "id": "cert_10",
+   "name": "HLR for helsepersonell",
+   "issuer": "Eksempel kursleverandør",
+   "year": "2025"
+  }
+ ],
+ "interests": [],
+ "custom_sections": [
+  {
+   "id": "autorisasjon",
+   "title": "Autorisasjon og spesialisering",
+   "items": [
+    {
+     "id": "item_11",
+     "title": "Autorisert sykepleier",
+     "subtitle": "Helsedirektoratet",
+     "date": "2015",
+     "bullets": [],
+     "bullet_ids": []
+    }
+   ]
+  },
+  {
+   "id": "avdelinger",
+   "title": "Avdelinger og fagfelt",
+   "items": [
+    {
+     "id": "item_12",
+     "title": "Akuttmottak",
+     "subtitle": "",
+     "date": "6 år",
+     "bullets": [],
+     "bullet_ids": []
+    },
+    {
+     "id": "item_13",
+     "title": "Medisinsk sengepost",
+     "subtitle": "",
+     "date": "2 år",
+     "bullets": [],
+     "bullet_ids": []
+    }
+   ]
+  },
+  {
+   "id": "referanser",
+   "title": "Referanser",
+   "items": [
+    {
+     "id": "item_14",
+     "title": "Avdelingsleder, akuttmottak",
+     "subtitle": "Eksempel sykehus HF",
+     "date": "",
+     "bullets": [],
+     "bullet_ids": []
+    },
+    {
+     "id": "item_15",
+     "title": "Enhetsleder",
+     "subtitle": "Eksempel kommune",
+     "date": "",
+     "bullets": [],
+     "bullet_ids": []
+    }
+   ]
+  }
+ ],
+ "public_context": [],
+ "options": {
+  "layout": "t3-brattli",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

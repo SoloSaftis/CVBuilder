@@ -1,0 +1,64 @@
+{
+ "format": "cvbuilder-design/2",
+ "credit": "",
+ "body_font": "Calibri",
+ "head_font": "Calibri",
+ "size": 10.5,
+ "name_size": 24,
+ "name_bold": true,
+ "name_upper": false,
+ "name_spacing": 0,
+ "muted": "#5B6270",
+ "header_align": "left",
+ "header_fill": null,
+ "header_text": null,
+ "heading_style": "bar",
+ "heading_fill": null,
+ "heading_upper": true,
+ "heading_small_caps": false,
+ "heading_spacing": 0.5,
+ "heading_size": 11,
+ "date_style": "right",
+ "company_italic": false,
+ "gap": 1,
+ "category": "teknisk",
+ "accent": "#22577A",
+ "name": "T4 Skarvnes Consulting – consultant CV (English)",
+ "description": "IT consultancy: key competencies and selected assignments. Made-up test set for CVBuilder: a pattern, not any agency's template. Every name, person, colour and logo is invented.",
+ "ink": "#17222B",
+ "rule": "#80B918",
+ "id": "t4-skarvnes",
+ "agency": {
+  "name": "Skarvnes Consulting AS",
+  "logo": "iVBORw0KGgoAAAANSUhEUgAAAeAAAAB4CAYAAAAqliEPAAAEJUlEQVR42u3dMU7kMBSA4ZyFc1BQcgPuwkFo6DgaQuIYIDoKZhgnfs/Pzhfpa1a7TGwn+ZnJRrNtnbaX17cvAFjdNnKzAACQFGUTDADJMb7lBd8/PgFgeSkRFlsA2B/lbvE1yQDQFuJD8TWpALA/xOILAFUjLL4A0D/C4gsAlSLso2cAGPBRtPgCwIB3wQIMAMkBFl8AGBBhAQYAAQYAAQYABBgA1giw+ALAgAgLMAAIMAAIMACwSIDvnp4vmmUCr41hr1n2M2IMs8wngAALsAALMCDAAizAAgwgwAIswAIMCLAAC7AAAwiwAAswgAALsAALMCDAAjx4P/e+nvlc9xc9QIAFWIAFGECABcN8CjAgwAIswAIMIMACbD4FGBBgwRBgAQYQYAE2nwIMCLBgCLAAAwIswAJsPgEEWDAEWIABARZgARZgAAEWDPMpwIAAC7AACzCAAAuw+RRgQIAFY94AR3wFoAADCLAACzCAAAuwAAswIMACLMACDCDAAizAAgwIsAALsAADCLAAC7AAAwIswKd5DliAAQRYgO2nAAMCLMDCJsAAAizA9lOAAQEWYGETYAABFmD7CSDAAizAAgwIsAALmwADCLAAC7AAAwIswMImwAACLMD2U4ABARZgYRNgAAEWYPspwIAAC7CwCTBA7QBnqzSGFeZ69fkEEGDBEGABBgRYgAVYgAEEWDAEWIABARZgARZgAAEWYPMJIMACLMACDAhwWoABQIAFGAAEGAAEGAAQYAAQYABAgAFAgAEAAQYAAQYAARZgABBgABBgAECAAUCA+7l/eGxy6d+2vtaR/YkYS8S4In5OxBiP/JwKx2HE8ZN5PGceP5lrFH08V1svBFiABViABViABRgBFmABFmABFmAEOPSEjP47o4IXEc4KF9AKJ8Goca26XtH7U3kdK6wXAizAAizAAizAAowAC7AAC7AACzACnHbCRNybmT3AEX8uwNZLgOusFwIswAIswAIswAKMAAuwAAuwAAswApz22M8sjzdUuPBljqvXup/twt3rvuMsj8PNvo5Hzq/oax0CLMACLMACLMACLMACLMACLMACLMCcMMCZ91qq3ftZ9Z50tQvrSgGe8f9SnDnAldcdARZgARZgARZgARZgARZgARZgARZgBLj7PbNq9/BWei0BFmABFmAEWBQFWIAFWICZI8A/W+UIC7AAC7AAC7AALxnf7ACf4XtzK5/wR8ZV4TGtWY7JCsdzhcfGIr5Pute8+T5gBFiABViABViABViABViABViABViAWTLAACDAvzYRBoDk+AowABQIsAgDQP/4/hlg74IBIPndrwgDwMD4+igaABI/ehZhABgc30sRFmIAaAtvc3yvRViIAeD/8O6O7y0hFmUAxDYgvK0RBoCz2yI3EwwASdEVZQDoF9tvFjVkkxwIYYkAAAAASUVORK5CYII=",
+  "logo_place": "top-right",
+  "contact": {
+   "person": "Henrik Strand",
+   "title": "Account manager",
+   "phone": "+47 400 00 404",
+   "email": "henrik.strand@skarvnes.example",
+   "web": "skarvnes.example"
+  },
+  "label": "Account manager",
+  "lock": {
+   "fonts": true,
+   "colours": true,
+   "layout": true
+  }
+ },
+ "section_order": [
+  "profile",
+  "skills",
+  "assignments",
+  "experience",
+  "education",
+  "certifications",
+  "languages"
+ ],
+ "default_sections": [
+  {
+   "id": "assignments",
+   "title": "Selected assignments"
+  }
+ ]
+}

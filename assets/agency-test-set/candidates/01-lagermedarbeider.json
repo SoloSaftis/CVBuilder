@@ -1,0 +1,155 @@
+{
+ "version": 3,
+ "language": "no",
+ "candidate": {
+  "name": "Tobias Eikrem",
+  "email": "tobias.eikrem@example.no",
+  "phone": "+47 400 11 001",
+  "city": "Drammen",
+  "headline": "Lagermedarbeider | Truckfører T1–T4",
+  "linkedin": "",
+  "summary": "Lagermedarbeider med seks års erfaring fra plukk, varemottak og truckkjøring i store lagre. Stabil, punktlig og vant med skift.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Nordlager Logistikk AS (fiktiv)",
+   "title": "Lagermedarbeider",
+   "location": "Drammen",
+   "start": "2021-02",
+   "end": null,
+   "bullets": [
+    "Plukker 1 100 ordrelinjer i uka med 99,8 % treffsikkerhet.",
+    "Kjører motvektstruck og skyvemaster i høylager opptil 11 meter."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Fjordfrakt AS (fiktiv)",
+   "title": "Varemottaker",
+   "location": "Lier",
+   "start": "2018-06",
+   "end": "2021-01",
+   "bullets": [
+    "Tok imot og kontrollerte 30 bilar i uka.",
+    "Registrerte avvik i WMS og fulgte dem opp med leverandør."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "Vg2 Transport og logistikk",
+   "institution": "Eksempel videregående skole",
+   "start": "2016",
+   "end": "2018"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "Truck T1–T4",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": "Plukk med håndterminal",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "Varemottak",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_7",
+   "group": "",
+   "name": "WMS",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_8",
+   "group": "",
+   "name": "HMS",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_9",
+   "name": "Norsk",
+   "level": "morsmål"
+  },
+  {
+   "id": "lang_10",
+   "name": "Engelsk",
+   "level": "godt"
+  }
+ ],
+ "certifications": [
+  {
+   "id": "cert_11",
+   "name": "Truckførerbevis T1–T4",
+   "issuer": "Eksempel opplæringssenter",
+   "year": "2018"
+  },
+  {
+   "id": "cert_12",
+   "name": "Førerkort klasse B og C1",
+   "issuer": "Statens vegvesen",
+   "year": "2017"
+  }
+ ],
+ "interests": [],
+ "custom_sections": [
+  {
+   "id": "tilgjengelighet",
+   "title": "Tilgjengelighet",
+   "items": [
+    {
+     "id": "item_1",
+     "title": "Kan starte om to uker",
+     "subtitle": "",
+     "date": "",
+     "bullets": [
+      "Dag- og kveldsskift, også helg."
+     ],
+     "bullet_ids": []
+    }
+   ]
+  }
+ ],
+ "public_context": [],
+ "options": {
+  "layout": "t2-lynvik",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

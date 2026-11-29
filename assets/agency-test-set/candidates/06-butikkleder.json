@@ -1,0 +1,117 @@
+{
+ "version": 3,
+ "language": "no",
+ "candidate": {
+  "name": "Even Nakken",
+  "email": "even.nakken@example.no",
+  "phone": "+47 400 11 006",
+  "city": "Hamar",
+  "headline": "Butikkleder | Varehandel",
+  "linkedin": "",
+  "summary": "Butikkleder med ti års erfaring fra dagligvare og byggevare. Gode resultater på svinn, bemanning og kundetilfredshet.",
+  "photo": ""
+ },
+ "target": {
+  "role": "",
+  "company": "",
+  "url": "",
+  "description": "",
+  "keywords": []
+ },
+ "experience": [
+  {
+   "id": "job_1",
+   "company": "Eksempel Dagligvare AS (fiktiv)",
+   "title": "Butikkleder",
+   "location": "Hamar",
+   "start": "2019-05",
+   "end": null,
+   "bullets": [
+    "Leder 22 ansatte og en omsetning på 85 MNOK.",
+    "Halverte svinnet på to år."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "job_2",
+   "company": "Eksempel Byggevare AS (fiktiv)",
+   "title": "Avdelingsleder",
+   "location": "Gjøvik",
+   "start": "2015-02",
+   "end": "2019-04",
+   "bullets": [
+    "Ansvar for innkjøp og vareplassering i to avdelinger."
+   ],
+   "bullet_ids": [],
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "education": [
+  {
+   "id": "edu_3",
+   "qualification": "Fagbrev i salgsfaget",
+   "institution": "Eksempel videregående skole",
+   "start": "2011",
+   "end": "2013"
+  }
+ ],
+ "skills": [
+  {
+   "id": "skill_4",
+   "group": "",
+   "name": "Personalledelse",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_5",
+   "group": "",
+   "name": "Vaktplaner",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_6",
+   "group": "",
+   "name": "Svinnkontroll",
+   "evidence": "",
+   "confirmed": true
+  },
+  {
+   "id": "skill_7",
+   "group": "",
+   "name": "Budsjett",
+   "evidence": "",
+   "confirmed": true
+  }
+ ],
+ "languages": [
+  {
+   "id": "lang_8",
+   "name": "Norsk",
+   "level": "morsmål"
+  },
+  {
+   "id": "lang_9",
+   "name": "Engelsk",
+   "level": "godt"
+  }
+ ],
+ "certifications": [],
+ "interests": [],
+ "custom_sections": [],
+ "public_context": [],
+ "options": {
+  "layout": "t1-kvartsfjell",
+  "photo": false,
+  "include_interests": false,
+  "interest_ids": [],
+  "page_limit": 2
+ },
+ "approvals": {
+  "facts_confirmed": true
+ }
+}

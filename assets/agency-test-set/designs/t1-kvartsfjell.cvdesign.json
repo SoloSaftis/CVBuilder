@@ -1,0 +1,68 @@
+{
+ "format": "cvbuilder-design/2",
+ "credit": "",
+ "body_font": "Calibri",
+ "head_font": "Calibri",
+ "size": 10.5,
+ "name_size": 24,
+ "name_bold": true,
+ "name_upper": false,
+ "name_spacing": 0,
+ "muted": "#5B6270",
+ "header_align": "left",
+ "header_fill": null,
+ "header_text": null,
+ "heading_style": "rule",
+ "heading_fill": null,
+ "heading_upper": true,
+ "heading_small_caps": false,
+ "heading_spacing": 0.5,
+ "heading_size": 11,
+ "date_style": "right",
+ "company_italic": false,
+ "gap": 1,
+ "category": "naeringsliv",
+ "accent": "#2E3440",
+ "name": "T1 Kvartsfjell Bemanning – kandidatpresentasjon",
+ "description": "Generalist: kandidatpresentasjon med konsulentens vurdering først. Fiktivt testsett for CVBuilder: mønster, ikke byråets mal. Alle navn, personer, farger og logoer er oppdiktet.",
+ "ink": "#1F232B",
+ "rule": "#D08C2E",
+ "id": "t1-kvartsfjell",
+ "agency": {
+  "name": "Kvartsfjell Bemanning AS",
+  "logo": "iVBORw0KGgoAAAANSUhEUgAAAeAAAAB4CAYAAAAqliEPAAAESUlEQVR42u3dPU7DQBCAUZ+IipIiJSekoeNoCIljgJAQUOCA7d2Z2fWz9BoUkvXm50vibLIsjbaHx6c3AJjdkrm5AgAgKMomGACCY/yfC3x+eQWA6YVEWGwBYH+Um8XXJAPAthAfiq9JBYD9IRZfAKgaYfEFgPYRFl8AqBRhbz0DQMJb0eILAAmvggUYAIIDLL4AkBBhAQYAAQYAAQYABBgA5giw+AJAQoQFGAAEGAAEGACYJMA3t5dVo0zgtX3Ya5Rx9tiHUeYTQIAFWIAFGBBgARZgAQYQYAEWYAEGBFiABViAAQRYgAUYQIAFWIAFGBBgAU4e597LM5/zPtEDBFiABViAAQRYMMynAAMCLMACLMAAAizA5lOAAQEWDAEWYAABFmDzKcCAAAuGAAswIMACLMDmE0CABUOABRgQYAEWYAEGEGDBMJ8CDAiwAAuwAAMIsACbTwEGBFgwxg1wj58AFGAAARZgAQYQYAEWYAEGBFiABViAAQRYgAVYgAEBFmABFmAAARZgARZgQIAF+DTrgAUYQIAF2DgFGBBgARY2AQYQYAE2TgEGBFiAhU2AAQRYgI0TQIAFWIAFGBBgARY2AQYQYAEWYAEGBFiAhU2AAQRYgI1TgAEBFmBhE2AAARZg4xRgQIAFWNgEGKB2gKNV2ocZ5nr2+QQQYMEQYAEGBFiABViAAQRYMARYgAEBFmABFmAAARZg8wkgwAIswAIMCHBYgAFAgAUYAAQYAAQYABBgABBgAECAAUCAAQABBgABBgABFmAAEGAAEGAAQIABQICPubvcfzly+lbns3aaNUf+t8f59B5bj/EcmfNW49k6zla358j7V4XbYeX7aYXHn9HnudrtX4AFWIAFWIAFWIARYAEWYAEWYAEWYAHeccWPeEeKfCLSOwyRd7Ae1/tM81P5Ce7WB/Ejp+kRvKzz6XH6VvsllgIswAIswAIswAIswAIswAIswAIswEwW4KwgCbAAC3D8MfJWf8+63KzxV5tnBFiABViABViABViABViABViABViAKR7gI1d25WUAPT6y3+p/s5ZXVVsaYRlS7jwf+Xvv5TqR5xP5hLvCfiHAAizAAizAAizAAizAAizAAizAAizAjgGHHWup9kBf4ZiQY8DnOQY8+mc1Rv/MR9Z+IcACLMACLMACLMACLMACLMACLMACLMADfRNWqxtT5cuaKcBZ34AmwAIswAIswAIswAIswAIswAL8HeCPLTLCAizAAizAAizA4vu5VQuwG26/L2fPWq7TY3lGhd857v17yaMsQzpbOP0esGVIAizAAizAAizAAizAAizAAizAAizAlA0wAAjwj02EASA4vgIMAAUCLMIA0D6+vwbYq2AACH71K8IAkBhfb0UDQOBbzyIMAMnxXYuwEAPAtvBuju+1CAsxAPwd3t3x/U+IRRkAse0Q3q0RBoCzW3puJhgAgqIrygDQLrbv0PdXGWgvoZUAAAAASUVORK5CYII=",
+  "logo_place": "top-left",
+  "contact": {
+   "person": "Mari Lundeby",
+   "title": "Seniorkonsulent",
+   "phone": "+47 400 00 101",
+   "email": "mari.lundeby@kvartsfjell.example",
+   "web": "kvartsfjell.example"
+  },
+  "label": "Presentert av",
+  "lock": {
+   "fonts": true,
+   "colours": true,
+   "layout": false
+  }
+ },
+ "section_order": [
+  "vurdering",
+  "skills",
+  "experience",
+  "education",
+  "certifications",
+  "languages",
+  "referanser"
+ ],
+ "default_sections": [
+  {
+   "id": "vurdering",
+   "title": "Konsulentens vurdering"
+  },
+  {
+   "id": "referanser",
+   "title": "Referanser"
+  }
+ ]
+}
