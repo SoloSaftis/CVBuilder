@@ -12,6 +12,10 @@ Pick your computer and click **Download**. Nothing to install.
 
 Not sure which Mac you have? Click the Apple menu → **About This Mac**. If it says *Chip: Apple M…*, use the Mac download.
 
+<a href="https://buymeacoffee.com/solosaftis"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
+
+CVBuilder is free. If it helps you get the job, you can buy me a coffee.
+
 ## The first time you open it
 
 The app is not signed yet, so your computer may warn you once:
