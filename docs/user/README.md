@@ -4,7 +4,7 @@ CVBuilder is a free program that helps you write a CV that recruiters and
 applicant tracking systems (ATS) read correctly. It runs on your own computer,
 works without internet, and needs no account.
 
-CVBuilder is free. If it helps you get the job, you can [buy me a coffee](https://buymeacoffee.com/solosaftis).
+If CVBuilder helped you get the job, a small tip is a nice thank-you: [buy me a coffee](https://buymeacoffee.com/solosaftis). CVBuilder stays free either way.
 
 This guide is for job seekers. It explains every part of the program in plain
 language.

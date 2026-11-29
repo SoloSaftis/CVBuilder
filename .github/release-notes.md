@@ -14,7 +14,7 @@ Not sure which Mac you have? Click the Apple menu → **About This Mac**. If it 
 
 <a href="https://buymeacoffee.com/solosaftis"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
 
-CVBuilder is free. If it helps you get the job, you can buy me a coffee.
+If CVBuilder helped you get the job, a small tip is a nice thank-you: buy me a coffee. CVBuilder stays free either way.
 
 ## The first time you open it
 
