@@ -657,6 +657,10 @@ static RULES: LazyLock<Vec<Rule>> = LazyLock::new(|| {
         rule(r"Start med et verb: «Ledet …», «Innførte …», «Behandlet …»\. Gjelder: (.*)", |c| format!("Start with a verb: “Led …”, “Introduced …”, “Handled …”. Applies to: {}", &c[1])).t("Start med et verb: «Ledet …», «Innførte …», «Behandlet …». Gjelder: {a}", "Start with a verb: “Led …”, “Introduced …”, “Handled …”. Applies to: {a}"),
         rule(r"Varier verbene\. Gjentatt: (.*)\.", |c| format!("Vary the verbs. Repeated: {}.", &c[1])).t("Varier verbene. Gjentatt: {a}.", "Vary the verbs. Repeated: {a}."),
         rule(r"(\d+) av (\d+) jobber viser et målbart resultat", |c| format!("{} of {} jobs show a measurable result", &c[1], &c[2])).t("{a} av {b} jobber viser et målbart resultat", "{a} of {b} jobs show a measurable result"),
+        rule(r"Annonsen gjelder «(.+)», men overskriften din sier «(.+)»", |c| format!("The ad is for “{}”, but your headline says “{}”", &c[1], &c[2]))
+            .t("Annonsen gjelder «{a}», men overskriften din sier «{b}»", "The ad is for “{a}”, but your headline says “{b}”"),
+        rule(r"Annonsen gjelder «(.+)», men CV-en har ingen overskrift ennå", |c| format!("The ad is for “{}”, but the CV has no headline yet", &c[1]))
+            .t("Annonsen gjelder «{a}», men CV-en har ingen overskrift ennå", "The ad is for “{a}”, but the CV has no headline yet"),
         rule(r"Vis heller med eksempler enn å skrive: (.*)\.", |c| format!("Show it with examples instead of writing: {}.", &c[1])).t("Vis heller med eksempler enn å skrive: {a}.", "Show it with examples instead of writing: {a}."),
         rule(r"(.*)\. Forklar kort, for eksempel studier, permisjon eller omstilling\.", |c| {
             static GAP: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\d+) måneder mellom (.*) og (.*)$").expect("i18n pattern"));
@@ -2144,6 +2148,16 @@ static EN: &[(&str, &str)] = &[
     ("Tømmer listen over ord du har lagt til", "Empties the list of words you have added"),
     ("Hunspell-ordbok", "Hunspell dictionary"),
     ("rett skrivefeil", "fix spelling"),
+    // 181: the ad's job title in the headline.
+    ("bruk annonsens tittel", "use the ad's title"),
+    ("Bruk annonsens tittel", "Use the ad's title"),
+    ("Annonsen gjelder «{title}».", "The ad is for “{title}”."),
+    (
+        "Overskriften blir «{headline}». Du kan endre den etterpå, og Angre henter tilbake den gamle.",
+        "The headline becomes “{headline}”. You can still edit it, and Undo brings back the old one.",
+    ),
+    ("Tittelen gjelder jobben du søker. Skriv den aldri som en jobb du har hatt.", "The title is for the job you are applying for. Never write it as a job you have had."),
+    ("Overskriften er nå «{headline}». Angre henter tilbake den gamle.", "The headline is now “{headline}”. Undo brings back the old one."),
 ];
 
 /// Fixed text that cv-core, cv-ai and cv-mcp produce, with its English.
@@ -2244,11 +2258,11 @@ static DYN: &[(&str, &str)] = &[
         "Skriv en kort linje under navnet, gjerne med stillingens egne ord: for eksempel «Sykepleier | Akuttmottak | Legemiddelhåndtering».",
         "Write a short line under your name, ideally in the job's own words: for example “Nurse | Emergency department | Medication management”.",
     ),
-    ("Overskriften speiler stillingen", "The headline mirrors the job"),
-    ("Overskriften bruker ikke stillingens ord", "The headline does not use the job's words"),
+    // 181: the ad's job title in the headline.
+    ("Overskriften bruker annonsens tittel", "The headline uses the ad's job title"),
     (
-        "La overskriften bruke stillingens tittel eller to–tre fagord fra annonsen, uten å late som du har tittelen fra før.",
-        "Let the headline use the job title or two or three keywords from the ad, without pretending you already hold that title.",
+        "Bruk annonsens tittel som overskrift for jobben du søker, aldri som tittel på en jobb du har hatt.",
+        "Use the ad's title as the headline for the job you are applying for, never as the title of a job you have had.",
     ),
     ("Profiltekst mangler", "Profile text is missing"),
     (

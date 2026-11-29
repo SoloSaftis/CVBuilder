@@ -104,6 +104,19 @@ impl CvApp {
         self.touched();
     }
 
+    /// «Bruk annonsens tittel» (181): the ad's job title goes first in the headline, as one step
+    /// «Angre» takes back. The field stays free to edit.
+    pub(crate) fn use_ad_title(&mut self) {
+        let mut changed = self.project.clone();
+        let Some(headline) = cv_core::adtitle::apply(&mut changed) else {
+            return;
+        };
+        self.remember(crate::step::AD_TITLE);
+        self.project = changed;
+        self.touched();
+        self.status = i18n::tf("Overskriften er nå «{headline}». Angre henter tilbake den gamle.", &[("headline", &headline)]);
+    }
+
     pub(crate) fn import_poll(&mut self) {
         let Some(inbox) = &self.import.inbox else {
             return;

@@ -429,13 +429,16 @@ fn unbullet(line: &str) -> &str {
     }
 }
 
-const ROLE_LABELS: &str = r"stillingstittel|stillingsnavn|stillingsbetegnelse|jobbtittel|stilling|tittel|job\s*title|position|role|title";
+/// Labels before the job title: Norwegian and English, and the ad check's other languages
+/// (Swedish, Danish, German, Dutch, French, Spanish, Finnish).
+const ROLE_LABELS: &str = r"stillingstittel|stillingsnavn|stillingsbetegnelse|jobbtittel|stilling|tittel|job\s*title|position|role|title|tjänstetitel|tjänst|befattning|jobbtitel|jobtitel|titel|stellenbezeichnung|stellentitel|berufsbezeichnung|functietitel|functie|intitulé\s+du\s+poste|titre\s+du\s+poste|poste|puesto|cargo|título\s+del\s+puesto|tehtävänimike|nimike";
 const COMPANY_LABELS: &str = r"arbeidsgiver|arbeidsgivar|firmanavn|firma|bedrift|selskap|virksomhet|verksemd|organisasjon|employer|company\s*name|company|hiring\s+organi[sz]ation";
 /// Other «label: value» lines in ads; their labels are not key words.
 const OTHER_LABELS: &str = r"søknadsfrist|frist|arbeidssted|sted|lokasjon|location|sektor|ansettelsesform|type ansettelse|stillingsprosent|omfang|antall stillinger|arbeidsspråk|kontaktperson|kontakt|telefon|mobil|e-post|epost|referanse|ref\.?|finn-kode|finnkode|oppstart|tiltredelse|lønn|deadline|employment type|job type|start date|salary|seniority level|industry|bransje";
 
 fn labelled(labels: &str) -> Regex {
-    Regex::new(&format!(r"(?i)^(?:{labels})\s*[:：\-–—|]\s*(.{{1,150}})$")).expect("regex")
+    // A hyphen counts only with a space beside it: «Functie-eisen» is a heading, not «Functie: eisen».
+    Regex::new(&format!(r"(?i)^(?:{labels})\s*(?:[:：–—|]|\s-|-\s)\s*(.{{1,150}})$")).expect("regex")
 }
 
 fn alone(labels: &str) -> Regex {
@@ -443,9 +446,9 @@ fn alone(labels: &str) -> Regex {
 }
 
 // «Vi søker: Elektriker» names the role, but «Vi søker» alone is a heading over a list.
-static ROLE_LABELLED: LazyLock<Regex> = LazyLock::new(|| labelled(&format!("{ROLE_LABELS}|vi søker|vi ser etter|we are hiring|we're hiring|now hiring")));
+static ROLE_LABELLED: LazyLock<Regex> = LazyLock::new(|| labelled(&format!("{ROLE_LABELS}|vi søker|vi ser etter|we are hiring|we're hiring|now hiring|vi söker|vi søger|wir suchen|wij zoeken|we zoeken|nous recherchons|buscamos|haemme|etsimme")));
 // NAV's «Stillingstittel<tab>Backend utvikler», copied from a table: a label without a colon.
-static ROLE_SPACED: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?i:stillingstittel|stillingsnavn|jobbtittel|job title)\s+(\p{Lu}.{1,100})$").expect("regex"));
+static ROLE_SPACED: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?i:stillingstittel|stillingsnavn|jobbtittel|job title|tjänstetitel|stellenbezeichnung|functietitel|intitulé du poste|título del puesto|tehtävänimike)\s+(\p{Lu}.{1,100})$").expect("regex"));
 static COMPANY_SPACED: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(?i:arbeidsgiver|arbeidsgivar|employer|firmanavn)\s+(\p{Lu}.{1,100})$").expect("regex"));
 static ROLE_ALONE: LazyLock<Regex> = LazyLock::new(|| alone(ROLE_LABELS));
 static COMPANY_LABELLED: LazyLock<Regex> = LazyLock::new(|| labelled(COMPANY_LABELS));
@@ -487,6 +490,15 @@ fn field(value: &str) -> String {
     unbullet(value).split_whitespace().collect::<Vec<_>>().join(" ").trim_end_matches([',', ';', ':', '–', '-', '|', '·']).trim().to_string()
 }
 
+/// A job title without the gender marks ads add to it («(m/w/d)», «(w/m/d)», «H/F», «(f/m/x)»,
+/// «(all genders)», «(alle Geschlechter)»): they belong to the ad, not to a CV headline.
+pub fn clean_title(role: &str) -> String {
+    static MARK: LazyLock<Regex> = LazyLock::new(|| {
+        Regex::new(r"(?i)\s*(?:[(\[]\s*(?:(?:[mwfdhxk]\s*[/|,]\s*){1,3}[mwfdhxk]|all\s+genders|alle\s+geschlechter|gn|genderneutral)\s*[)\]]|\s(?:[mwfdhx]\s*/\s*){1,3}[mwfdhx]\s*$)").expect("regex")
+    });
+    field(&MARK.replace_all(role, " "))
+}
+
 fn role_ok(value: &str) -> bool {
     let n = value.chars().count();
     (2..=150).contains(&n) && value.chars().filter(|c| c.is_alphabetic()).count() >= 2 && !employment_type(value) && !value.contains("://")
@@ -515,6 +527,7 @@ fn boilerplate(line: &str) -> bool {
     const STARTS: &[&str] = &[
         "hopp til", "gå til", "skip to", "logg inn", "sign in", "log in", "lagre ", "del ", "share ", "publisert", "posted", "reposted", "søknadsfrist", "frist", "deadline",
         "sist endret", "finn-kode", "finnkode", "annonse ", "ref.", "referanse", "vis ", "show ", "see who", "se hvem", "dear ", "hei ", "hello ", "hi ", "kjære ",
+        "stellenangebot", "stellenanzeige", "ledig tjänst", "lediga jobb", "ledigt jobb", "vacature", "offre d'emploi", "oferta de empleo", "avoin työpaikka", "veröffentlicht", "publicerad", "publié",
     ];
     let l = line.trim().trim_end_matches([':', '!', '.']).to_lowercase();
     EXACT.contains(&l.as_str()) || STARTS.iter().any(|s| l.starts_with(s)) || crate::cvread::is_heading(&l)
@@ -532,7 +545,7 @@ fn company_line(line: &str) -> bool {
 fn title_like(line: &str) -> bool {
     static DATE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\d{1,2}\.\s?\d{1,2}\.\s?\d{2,4}|\d{4}-\d{2}-\d{2}").expect("regex"));
     static SLOGAN: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"(?i)^(?:vi|du|we|you|hos|er du|are you|har du|do you|ønsker du|vil du|brenner du|bli med|join|velkommen|welcome|takk|thank)\b").expect("regex")
+        Regex::new(r"(?i)^(?:vi|du|we|you|hos|er du|are you|har du|do you|ønsker du|vil du|brenner du|bli med|join|velkommen|welcome|takk|thank|wir|sie|bist du|werde|komm|wij|ben jij|word|nous|vous|rejoignez|únete|är du|vill du|ni|me|tule|liity)\b").expect("regex")
     });
     let n = line.chars().count();
     (3..=80).contains(&n)
@@ -617,10 +630,31 @@ fn company_in_body(text: &str, role: &str) -> Option<String> {
 /// The role from a sentence when the ad has no title line: «Vi søker en prosjektleder til …».
 fn role_in_body(text: &str) -> Option<String> {
     static ASK: LazyLock<Regex> = LazyLock::new(|| {
-        Regex::new(r"(?i)\b(?:(?:søker|søkjer|ser etter|trenger|looking for|seeking|hiring)\s+(?:nå\s+|now\s+)?(?:en|et|ei|ein|a|an|our|vår|ny|nye|new)|(?:stilling|jobb|vikariat|position|role|job)\s+(?:som|as(?:\s+an?)?))\s+([^.,;:!?()\n]{2,80})").expect("regex")
+        Regex::new(concat!(
+            r"(?i)\b(?:(?:søker|søkjer|ser etter|trenger|looking for|seeking|hiring)\s+(?:nå\s+|now\s+)?(?:en|et|ei|ein|a|an|our|vår|ny|nye|new)",
+            r"|(?:stilling|jobb|vikariat|position|role|job)\s+(?:som|as(?:\s+an?)?)",
+            // Swedish, Danish, German, Dutch, French and Spanish: «Vi söker en», «Wir suchen einen»,
+            // «Wij zoeken een», «Nous recherchons un(e)», «Buscamos un/una».
+            r"|(?:söker|søger|letar efter|leder efter)\s+(?:nu\s+)?(?:en|ett|et|ny|nya)",
+            r"|(?:suchen|sucht)\s+(?:wir\s+)?(?:ab\s+sofort\s+|zum\s+nächstmöglichen\s+zeitpunkt\s+)?(?:eine?n?|eine)",
+            r"|(?:zoeken|zoekt)\s+(?:wij\s+|we\s+)?(?:een|per\s+direct\s+een)",
+            r"|(?:recherchons|recherche|recrutons|recrute)\s+(?:un|une|un\(e\))",
+            r"|(?:buscamos|busca|precisamos|necesitamos)\s+(?:un|una)",
+            r")\s+([^.,;:!?()\n]{2,80})"
+        ))
+        .expect("regex")
     });
-    const STOP: &[&str] = &["til", "i", "som", "med", "for", "på", "hos", "ved", "innen", "to", "at", "in", "who", "with", "that", "og", "and", "or", "eller", "fra", "from", "der", "where", "which"];
-    const SKIP: &[&str] = &["erfaren", "dyktig", "engasjert", "motivert", "strukturert", "selvgående", "ny", "nye", "kreativ", "erfarne", "dyktige", "experienced", "skilled", "talented", "motivated", "passionate", "driven", "new", "great"];
+    const STOP: &[&str] = &[
+        "til", "i", "som", "med", "for", "på", "hos", "ved", "innen", "to", "at", "in", "who", "with", "that", "og", "and", "or", "eller", "fra", "from", "der", "where", "which",
+        // Swedish, Danish, German, Dutch, French, Spanish
+        "till", "inom", "och", "eller", "för", "som", "hos", "für", "zur", "zum", "mit", "bei", "im", "ab", "und", "oder", "die", "der", "voor", "bij", "met", "als", "en", "die", "pour",
+        "au", "à", "chez", "avec", "en", "qui", "et", "para", "con", "en", "que", "y", "m/w/d", "w/m/d", "h/f", "f/h", "m/f",
+    ];
+    const SKIP: &[&str] = &[
+        "erfaren", "dyktig", "engasjert", "motivert", "strukturert", "selvgående", "ny", "nye", "kreativ", "erfarne", "dyktige", "experienced", "skilled", "talented", "motivated",
+        "passionate", "driven", "new", "great", "erfarna", "engagerad", "driven", "erfahrenen", "erfahrene", "engagierten", "engagierte", "motivierten", "motivierte", "ervaren",
+        "gedreven", "enthousiaste",
+    ];
     const NOT_ROLES: &[&str] = &["person", "kandidat", "kollega", "candidate", "colleague", "deg", "you", "someone", "somebody", "medarbeider", "medarbeidere", "team member"];
     for c in ASK.captures_iter(text) {
         let words: Vec<&str> = c[1].split_whitespace().skip_while(|w| SKIP.contains(&w.to_lowercase().as_str())).take_while(|w| !STOP.contains(&w.to_lowercase().as_str())).take(4).collect();
@@ -692,6 +726,7 @@ pub fn read_ad(text: &str) -> AdInfo {
     if company.is_empty() {
         company = company_in_body(&clean, &role).unwrap_or_default();
     }
+    let role = clean_title(&role);
     let keywords = ad_keywords(&clean, &company, 25);
     AdInfo { role, company, keywords, description: tidy(text) }
 }
@@ -1029,7 +1064,7 @@ fn ad_with(role: &str, company: &str, body: &str) -> AdInfo {
     }
     let mut ad = read_ad(&format!("{head}\n{body}"));
     if !role.is_empty() {
-        ad.role = role.to_string();
+        ad.role = clean_title(role);
     }
     if !company.is_empty() {
         ad.company = company.to_string();

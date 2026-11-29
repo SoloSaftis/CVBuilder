@@ -423,17 +423,9 @@ pub fn audit(p: &Project, pages: usize, today_index: i32) -> (Vec<Check>, Keywor
         check(has_code, "Telefonnummeret har landskode".into(), "Telefonnummeret mangler landskode".into(), "Skriv for eksempel +47 412 34 567. Utenlandske arbeidsgivere og søknadssystemer trenger landskoden.".into(), Level::Info);
     }
     check(!blank(&c.linkedin), "LinkedIn-profil er oppgitt".into(), "LinkedIn-profil mangler".into(), "Rekrutterere sjekker nesten alltid LinkedIn. Legg inn full adresse, og hold profilen lik CV-en.".into(), Level::Info);
-    if headline.is_empty() {
+    // With a job title to apply for, the title check below says the headline is missing.
+    if headline.is_empty() && role.is_empty() {
         check(false, String::new(), "Faglig overskrift mangler".into(), "Skriv en kort linje under navnet, gjerne med stillingens egne ord: for eksempel «Sykepleier | Akuttmottak | Legemiddelhåndtering».".into(), Level::Warn);
-    } else {
-        let role_words: Vec<&str> = role.split(' ').filter(|w| w.chars().count() > 3).collect();
-        let stem_hit = role_words.iter().any(|w| {
-            let n = w.chars().count();
-            let keep = (n.saturating_sub(3)).max(4);
-            headline.contains(&w.chars().take(keep).collect::<String>())
-        });
-        let ok = role.is_empty() || stem_hit || p.target.keywords.iter().any(|k| contains(&headline, k));
-        check(ok, "Overskriften speiler stillingen".into(), "Overskriften bruker ikke stillingens ord".into(), "La overskriften bruke stillingens tittel eller to–tre fagord fra annonsen, uten å late som du har tittelen fra før.".into(), Level::Warn);
     }
     let count = summary.split_whitespace().count();
     check(
@@ -443,6 +435,22 @@ pub fn audit(p: &Project, pages: usize, today_index: i32) -> (Vec<Check>, Keywor
         "Sikt mot 30–70 ord: hvem du er faglig, hva du kan best, og hva du vil bidra med i denne jobben.".into(),
         Level::Warn,
     );
+    // The ad's job title (181), first among the ad's checks: recruiters filter on it first.
+    if !role.is_empty() {
+        let title = p.target.role.split_whitespace().collect::<Vec<_>>().join(" ");
+        let fail = if headline.is_empty() {
+            format!("Annonsen gjelder «{title}», men CV-en har ingen overskrift ennå")
+        } else {
+            format!("Annonsen gjelder «{title}», men overskriften din sier «{}»", c.headline.split_whitespace().collect::<Vec<_>>().join(" "))
+        };
+        check(
+            crate::adtitle::shows_title(&c.headline, &title),
+            "Overskriften bruker annonsens tittel".into(),
+            fail,
+            "Bruk annonsens tittel som overskrift for jobben du søker, aldri som tittel på en jobb du har hatt.".into(),
+            Level::Warn,
+        );
+    }
     let m = keyword_match(p);
     match m.coverage {
         None => check(false, String::new(), "Ingen fagord fra annonsen er lagt inn".into(), "Lim inn annonsen øverst i skjemaet og trykk «Fyll ut fra annonsen». Søknadssystemer og rekrutterere leter etter annonsens egne ord.".into(), Level::Info),
