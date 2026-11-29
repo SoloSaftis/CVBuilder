@@ -7,14 +7,13 @@
 Windows · Mac · Linux · 86 languages · works offline · free and open source
 
 [**⬇️ Windows**](https://github.com/SoloSaftis/CVBuilder/releases/latest/download/CVBuilder-windows-x64-portable.zip) &nbsp;·&nbsp;
+<a href="https://apps.microsoft.com/detail/9NCKXG5ZTL7L"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 [**⬇️ Mac**](https://github.com/SoloSaftis/CVBuilder/releases/latest/download/CVBuilder-macos-arm64.zip) &nbsp;·&nbsp;
 [**⬇️ Linux**](https://github.com/SoloSaftis/CVBuilder/releases/latest/download/CVBuilder-linux-x86_64.AppImage)
 
 <a href="https://buymeacoffee.com/solosaftis"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
 
 If CVBuilder helps you get the job, you can buy me a coffee. It stays free either way.
-
-<a href="https://apps.microsoft.com/detail/9NCKXG5ZTL7L"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get it from Microsoft" width="200"></a>
 
 <img src="assets/screenshots/cvbuilder.png" alt="CVBuilder: the form on the left, the CV exactly as it will be downloaded in the middle, and the AI assistant on the right" width="900">
 
