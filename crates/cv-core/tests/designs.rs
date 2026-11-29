@@ -2,6 +2,10 @@
 use cv_core::model::{ContactField, CustomItem, CustomSection};
 use cv_core::{Project, checks, document, layouts, text};
 
+/// Tests that change the shared list of imported designs take turns: run in parallel, one
+/// cleared the list while the other was still checking it.
+static IMPORTED_LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
+
 #[test]
 fn every_built_in_design_is_valid_and_unique_and_renders() {
     let all = layouts::all();
@@ -42,6 +46,7 @@ fn the_four_originals_keep_their_ids_for_old_project_files() {
 
 #[test]
 fn a_design_file_round_trips_and_bad_files_are_explained() {
+    let _guard = IMPORTED_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     let mut own = layouts::design("modern");
     own.id = "min-design".into();
     let file = layouts::to_file(&own);
@@ -173,6 +178,7 @@ fn a_design_file_may_bring_colours_per_section() {
 
 #[test]
 fn a_sidebar_design_renders_every_section_once_and_warns() {
+    let _guard = IMPORTED_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     use cv_core::layouts::{Columns, HeaderPlace, Side};
     let mut d = layouts::design("modern");
     d.id = "test-sidebar".into();
