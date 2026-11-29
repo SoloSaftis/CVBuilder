@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a}-qa manam kay llavepaq modelokunata tarirqanchu. Qhaway llave kay yanapaypa kasqanta, utaq huk yanapayta akllay.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a}-qa kutichiyta manaraq tukukuchkaptin sayachirqan. Yapamanta ruray.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a}-pa kutichiynin ancha hatunmi karqan, kuchusqataq karqan. Aswan pisi qillqawan yapamanta ruray, utaq huk modelota akllay.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-pa t'ikrayninqa CV-pa wakin partinkunata saqirqan. Yapamanta ruray, utaq huk modelota akllay."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-pa t'ikrayninqa CV-pa wakin partinkunata saqirqan. Yapamanta ruray, utaq huk modelota akllay.",
+  "Slett alle notater …": "Llapa willaykunata chinkachiy …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "¿Sapa CV nisqapaq, llamkaypaqpas willaykunata chinkachinkichu? Mana kutichiy atikunchu.",
+  "Slett alle": "Llapanta chinkachiy"
  }
 }

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "A(z) {a} nem talált modellt ehhez a kulcshoz. Ellenőrizze, hogy a kulcs ehhez a szolgáltatáshoz tartozik-e, vagy válasszon másik szolgáltatást.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "A(z) {a} megszakította a választ, mielőtt elkészült volna. Próbálja újra.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "A(z) {a} válasza túl hosszú lett, ezért levágtuk. Próbálja újra rövidebb szöveggel, vagy válasszon másik modellt.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "A(z) {a} fordításából kimaradtak az önéletrajz egyes részei. Próbálja újra, vagy válasszon másik modellt."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "A(z) {a} fordításából kimaradtak az önéletrajz egyes részei. Próbálja újra, vagy válasszon másik modellt.",
+  "Slett alle notater …": "Összes jegyzet törlése …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Törli az összes önéletrajz és állás jegyzeteit? Ez nem vonható vissza.",
+  "Slett alle": "Összes törlése"
  }
 }

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Walang nakitang model ang {a} para sa key na ito. Tiyaking para sa service na ito ang key, o pumili ng ibang service.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Itinigil ng {a} ang sagot bago ito natapos. Subukan ulit.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Masyadong humaba ang sagot mula sa {a} kaya pinutol ito. Subukan ulit gamit ang mas maikling teksto, o pumili ng ibang modelo.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "May mga bahagi ng CV na nawala sa pagsasalin ng {a}. Subukan ulit, o pumili ng ibang modelo."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "May mga bahagi ng CV na nawala sa pagsasalin ng {a}. Subukan ulit, o pumili ng ibang modelo.",
+  "Slett alle notater …": "Burahin ang lahat ng tala …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Burahin ang mga tala para sa bawat CV at trabaho? Hindi na ito maibabalik.",
+  "Slett alle": "Burahin lahat"
  }
 }

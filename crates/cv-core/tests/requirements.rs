@@ -221,3 +221,22 @@ fn a_long_ad_is_read_quickly() {
     assert_eq!(list.last().map(|r| r.text.as_str()), Some("Fagbrev som elektriker"), "the last line of the ad was read");
     assert!(took < std::time::Duration::from_secs(2), "a {}-line ad took {took:?}", text.lines().count());
 }
+
+#[test]
+fn a_lead_in_line_does_not_close_the_block() {
+    let list = ad_requirements("Kvalifikasjoner\n• Erfaring med SAP\nVi ønsker også at du har:\n• Fagbrev som elektriker\n• Førerkort klasse B\n");
+    let texts: Vec<&str> = list.iter().map(|r| r.text.as_str()).collect();
+    assert_eq!(texts, ["Erfaring med SAP", "Fagbrev som elektriker", "Førerkort klasse B"], "{list:#?}");
+    assert!(list.iter().all(|r| r.need == Need::Must));
+    let en = ad_requirements("Requirements\n• Python\nYou'll also need:\n• Experience with Kubernetes\n");
+    assert!(en.iter().any(|r| r.text.starts_with("Experience with Kubernetes")), "{en:#?}");
+}
+
+#[test]
+fn a_wrapped_bullet_line_does_not_close_the_block() {
+    let list = ad_requirements("Krav:\n• Erfaring med Python, Django\nog PostgreSQL\n• Fagbrev\n");
+    assert_eq!(list.len(), 2, "{list:#?}");
+    assert!(list[0].text.contains("og PostgreSQL"), "{list:#?}");
+    assert!(list[0].terms.iter().any(|t| t.contains("PostgreSQL")), "{list:#?}");
+    assert_eq!(list[1].text, "Fagbrev");
+}

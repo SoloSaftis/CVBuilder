@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} não encontrou modelos para esta chave. Verifique se a chave pertence a este serviço ou escolha outro serviço.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} interrompeu a resposta antes de terminar. Tente novamente.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "A resposta de {a} ficou demasiado longa e foi cortada. Tente novamente com um texto mais curto ou escolha outro modelo.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "A tradução de {a} deixou de fora partes do CV. Tente novamente ou escolha outro modelo."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "A tradução de {a} deixou de fora partes do CV. Tente novamente ou escolha outro modelo.",
+  "Slett alle notater …": "Eliminar todas as notas …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Eliminar as notas de cada CV e emprego? Não é possível anular.",
+  "Slett alle": "Eliminar tudo"
  }
 }

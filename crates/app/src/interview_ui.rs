@@ -85,6 +85,7 @@ pub struct InterviewState {
     loaded: bool,
     copied: Option<Instant>,
     confirm_clear: bool,
+    confirm_clear_all: bool,
     pub message: String,
 }
 
@@ -203,6 +204,26 @@ impl CvApp {
                     close = true;
                 }
             });
+            if !self.interview.notes.is_empty() && !self.interview.confirm_clear && !self.interview.confirm_clear_all {
+                let quiet = egui::Button::new(egui::RichText::new(i18n::t("Slett alle notater …")).small().weak()).frame(false);
+                if ui.add(quiet).on_hover_text(i18n::t("Slette notatene for alle CV-er og jobber? Dette kan ikke angres.")).clicked() {
+                    self.interview.confirm_clear_all = true;
+                }
+            }
+            if self.interview.confirm_clear_all {
+                ui.add_space(4.0);
+                ui.label(i18n::t("Slette notatene for alle CV-er og jobber? Dette kan ikke angres."));
+                ui.horizontal(|ui| {
+                    if ui.button(i18n::t("Slett alle")).on_hover_text(i18n::t("Slette notatene for alle CV-er og jobber? Dette kan ikke angres.")).clicked() {
+                        self.interview.notes.clear_all();
+                        self.interview.confirm_clear_all = false;
+                        changed = true;
+                    }
+                    if ui.button(i18n::t("Avbryt")).on_hover_text(i18n::t("Behold notatene")).clicked() {
+                        self.interview.confirm_clear_all = false;
+                    }
+                });
+            }
             if self.interview.confirm_clear {
                 ui.add_space(4.0);
                 ui.label(i18n::t("Slette notatene på dette arket? Notatene for andre CV-er og jobber blir liggende."));

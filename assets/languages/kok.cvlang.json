@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} क ह्या की खातीर एकूय मॉडेल मेळ्ळें ना. की ह्या सेवेची आसा हें तपासात, वा दुसरी सेवा वेंचात.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} न जाप पुराय जावचे आदींच बंद केली. परत यत्न करात.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} ची जाप चड लांब जाली आनी तुकयली. ल्हान मजकुरा वांगडा परत यत्न करात, वा दुसरें मॉडेल वेंचात.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} च्या अणकारांत CV चे कांय भाग सुटले. परत यत्न करात, वा दुसरें मॉडेल वेंचात."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} च्या अणकारांत CV चे कांय भाग सुटले. परत यत्न करात, वा दुसरें मॉडेल वेंचात.",
+  "Slett alle notater …": "सगळ्यो नोंदी काडून उडोवचो …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "दरेक सीव्ही आनी कामाच्यो नोंदी काडून उडोवची? हें परतून घेवपाक जायना.",
+  "Slett alle": "सगळें काडून उडोवचें"
  }
 }

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} không tìm thấy mô hình nào cho khóa này. Hãy kiểm tra xem khóa có thuộc dịch vụ này không, hoặc chọn dịch vụ khác.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} đã ngắt câu trả lời trước khi hoàn tất. Hãy thử lại.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Câu trả lời từ {a} quá dài và đã bị cắt. Hãy thử lại với văn bản ngắn hơn, hoặc chọn mô hình khác.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Bản dịch từ {a} thiếu một số phần của CV. Hãy thử lại, hoặc chọn mô hình khác."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Bản dịch từ {a} thiếu một số phần của CV. Hãy thử lại, hoặc chọn mô hình khác.",
+  "Slett alle notater …": "Xóa tất cả ghi chú …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Xóa ghi chú của mọi CV và công việc? Không thể hoàn tác.",
+  "Slett alle": "Xóa tất cả"
  }
 }

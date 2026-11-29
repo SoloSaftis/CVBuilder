@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ma sab l-ebda mudell għal din iċ-ċavetta. Iċċekkja li ċ-ċavetta hija ta’ dan is-servizz, jew agħżel servizz ieħor.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} waqqaf it-tweġiba qabel ma lestiet. Erġa’ pprova.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "It-tweġiba minn {a} saret twila wisq u nqatgħet. Erġa’ pprova b’test iqsar, jew agħżel mudell ieħor.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "It-traduzzjoni minn {a} ħalliet barra partijiet mis-CV. Erġa’ pprova, jew agħżel mudell ieħor."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "It-traduzzjoni minn {a} ħalliet barra partijiet mis-CV. Erġa’ pprova, jew agħżel mudell ieħor.",
+  "Slett alle notater …": "Neħħi n-noti kollha …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Tneħħi n-noti għal kull CV u xogħol? Dan ma jistax jiġi mreġġa' lura.",
+  "Slett alle": "Neħħi kollox"
  }
 }

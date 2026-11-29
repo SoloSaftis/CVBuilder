@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "В {a} не найдено моделей для этого ключа. Проверьте, что ключ относится к этому сервису, или выберите другой сервис.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Ответ от {a} оборвался до завершения. Попробуйте ещё раз.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Ответ от {a} оказался слишком длинным и был обрезан. Попробуйте ещё раз с более коротким текстом или выберите другую модель.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "В переводе от {a} не хватало частей резюме. Попробуйте ещё раз или выберите другую модель."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "В переводе от {a} не хватало частей резюме. Попробуйте ещё раз или выберите другую модель.",
+  "Slett alle notater …": "Удалить все заметки …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Удалить заметки для всех резюме и вакансий? Это нельзя отменить.",
+  "Slett alle": "Удалить все"
  }
 }

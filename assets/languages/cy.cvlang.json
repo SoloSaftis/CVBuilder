@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Ni ddaeth {a} o hyd i unrhyw fodelau ar gyfer yr allwedd hon. Gwiriwch fod yr allwedd yn perthyn i’r gwasanaeth hwn, neu dewiswch wasanaeth arall.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Torrodd {a} yr ateb cyn iddo orffen. Rhowch gynnig arall arni.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Aeth yr ateb gan {a} yn rhy hir a chafodd ei dorri. Rhowch gynnig arall arni gyda thestun byrrach, neu dewiswch fodel arall.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Gadawodd y cyfieithiad gan {a} rannau o’r CV allan. Rhowch gynnig arall arni, neu dewiswch fodel arall."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Gadawodd y cyfieithiad gan {a} rannau o’r CV allan. Rhowch gynnig arall arni, neu dewiswch fodel arall.",
+  "Slett alle notater …": "Dileu pob nodyn …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Dileu'r nodiadau ar gyfer pob CV a swydd? Ni ellir dadwneud hyn.",
+  "Slett alle": "Dileu popeth"
  }
 }

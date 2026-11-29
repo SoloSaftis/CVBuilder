@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} nerado modelių šiam raktui. Patikrinkite, ar raktas priklauso šiai paslaugai, arba pasirinkite kitą paslaugą.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} nutraukė atsakymą, kol jis dar nebuvo baigtas. Bandykite dar kartą.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} atsakymas tapo per ilgas ir buvo nukirptas. Bandykite dar kartą su trumpesniu tekstu arba pasirinkite kitą modelį.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} vertime trūko CV dalių. Bandykite dar kartą arba pasirinkite kitą modelį."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} vertime trūko CV dalių. Bandykite dar kartą arba pasirinkite kitą modelį.",
+  "Slett alle notater …": "Ištrinti visas pastabas …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Ištrinti pastabas visiems gyvenimo aprašymams ir darbams? To atšaukti negalima.",
+  "Slett alle": "Ištrinti viską"
  }
 }

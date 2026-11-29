@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ಗೆ ಈ ಕೀಗೆ ಯಾವುದೇ ಮಾದರಿಗಳು ಸಿಗಲಿಲ್ಲ. ಕೀ ಈ ಸೇವೆಗೆ ಸೇರಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ, ಅಥವಾ ಬೇರೆ ಸೇವೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} ಉತ್ತರವನ್ನು ಪೂರ್ಣಗೊಳ್ಳುವ ಮೊದಲೇ ನಿಲ್ಲಿಸಿತು. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} ನಿಂದ ಬಂದ ಉತ್ತರ ತುಂಬಾ ಉದ್ದವಾದ ಕಾರಣ ಮೊಟಕುಗೊಳಿಸಲಾಗಿದೆ. ಚಿಕ್ಕ ಪಠ್ಯದೊಂದಿಗೆ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಬೇರೆ ಮಾದರಿ ಆಯ್ಕೆಮಾಡಿ.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ನ ಅನುವಾದದಲ್ಲಿ ಸಿವಿಯ ಕೆಲವು ಭಾಗಗಳು ಬಿಟ್ಟುಹೋಗಿವೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಬೇರೆ ಮಾದರಿ ಆಯ್ಕೆಮಾಡಿ."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ನ ಅನುವಾದದಲ್ಲಿ ಸಿವಿಯ ಕೆಲವು ಭಾಗಗಳು ಬಿಟ್ಟುಹೋಗಿವೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಬೇರೆ ಮಾದರಿ ಆಯ್ಕೆಮಾಡಿ.",
+  "Slett alle notater …": "ಎಲ್ಲಾ ಟಿಪ್ಪಣಿಗಳನ್ನು ಅಳಿಸಿ …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ಪ್ರತಿ CV ಮತ್ತು ಕೆಲಸದ ಟಿಪ್ಪಣಿಗಳನ್ನು ಅಳಿಸಬೇಕೆ? ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+  "Slett alle": "ಎಲ್ಲವನ್ನೂ ಅಳಿಸಿ"
  }
 }

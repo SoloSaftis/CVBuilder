@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} fann engin líkön fyrir þennan lykil. Athugaðu hvort lykillinn tilheyri þessari þjónustu, eða veldu aðra þjónustu.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} stöðvaði svarið áður en það var tilbúið. Reyndu aftur.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Svarið frá {a} varð of langt og var stytt. Reyndu aftur með styttri texta, eða veldu annað líkan.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Í þýðinguna frá {a} vantaði hluta af ferilskránni. Reyndu aftur eða veldu annað líkan."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Í þýðinguna frá {a} vantaði hluta af ferilskránni. Reyndu aftur eða veldu annað líkan.",
+  "Slett alle notater …": "Eyða öllum minnispunktum …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Eyða minnispunktum fyrir hverja ferilskrá og starf? Ekki er hægt að afturkalla þetta.",
+  "Slett alle": "Eyða öllu"
  }
 }

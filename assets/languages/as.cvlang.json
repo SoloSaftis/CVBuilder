@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a}-এ এই কীৰ বাবে কোনো মডেল বিচাৰি নাপালে। কীটো এই সেৱাৰ নে নহয় পৰীক্ষা কৰক, বা আন এটা সেৱা বাছক।",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a}-এ উত্তৰটো সম্পূৰ্ণ হোৱাৰ আগতেই বন্ধ কৰি দিলে। পুনৰ চেষ্টা কৰক।",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a}ৰ পৰা অহা উত্তৰটো অতি দীঘল হোৱাত কাটি দিয়া হ'ল। চুটি পাঠেৰে পুনৰ চেষ্টা কৰক, বা আন এটা মডেল বাছক।",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}ৰ পৰা অহা অনুবাদত চিভিৰ কিছু অংশ বাদ পৰিল। পুনৰ চেষ্টা কৰক, বা আন এটা মডেল বাছক।"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}ৰ পৰা অহা অনুবাদত চিভিৰ কিছু অংশ বাদ পৰিল। পুনৰ চেষ্টা কৰক, বা আন এটা মডেল বাছক।",
+  "Slett alle notater …": "সকলো টোকা মচক …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "প্ৰতিটো CV আৰু চাকৰিৰ টোকাসমূহ মচিব নেকি? এইটো পূৰ্বাৱস্থালৈ ঘূৰাব নোৱাৰি।",
+  "Slett alle": "সকলো মচক"
  }
 }

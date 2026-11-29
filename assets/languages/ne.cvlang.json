@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ले यो कुञ्जीका लागि कुनै मोडेल भेटाएन। कुञ्जी यही सेवाको हो कि होइन जाँच गर्नुहोस्, वा अर्को सेवा छान्नुहोस्।",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} ले जवाफ पूरा हुनुअघि नै रोक्यो। फेरि प्रयास गर्नुहोस्।",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} को जवाफ धेरै लामो भएकाले काटियो। छोटो पाठसहित फेरि प्रयास गर्नुहोस्, वा अर्को मोडेल छान्नुहोस्।",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} को अनुवादमा CV का केही भाग छुटे। फेरि प्रयास गर्नुहोस्, वा अर्को मोडेल छान्नुहोस्।"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} को अनुवादमा CV का केही भाग छुटे। फेरि प्रयास गर्नुहोस्, वा अर्को मोडेल छान्नुहोस्।",
+  "Slett alle notater …": "सबै नोटहरू मेटाउनुहोस् …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "हरेक सीभी र जागिरका नोटहरू मेटाउने? यो फिर्ता गर्न सकिँदैन।",
+  "Slett alle": "सबै मेटाउनुहोस्"
  }
 }
