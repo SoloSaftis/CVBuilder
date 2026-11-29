@@ -14,7 +14,7 @@ Windows · Mac · Linux · 86 languages · works offline · free and open source
 
 <a href="https://buymeacoffee.com/solosaftis"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="50"></a>
 
-If CVBuilder helps you get the job, you can buy me a coffee. It stays free either way.
+If CVBuilder helped you get the job, a small tip is a nice thank-you: buy me a coffee. CVBuilder stays free either way.
 
 <img src="assets/screenshots/cvbuilder.png" alt="CVBuilder: the form on the left, the CV exactly as it will be downloaded in the middle, and the AI assistant on the right" width="900">
 
