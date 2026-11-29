@@ -291,9 +291,11 @@ fn a_hidden_bullet_deleted_one_edited_and_one_added_keeps_the_edited_one_shown()
     let j = &p.experience[0];
     assert_eq!(j.bullet_ids[1], job.bullet_ids[2], "the edited bullet keeps its own id");
     assert!(printed(&p).contains(&edited), "the edited bullet is in the CV");
-    // The new line takes the deleted hidden line's place, and the model hears about it.
-    assert!(p.is_hidden(&j.bullet_ids[2]));
-    assert!(out.text.contains("still hidden") && out.text.contains("Ledet et nytt prosjekt"), "{}", out.text);
+    // The new line is shown, not hidden: the deleted hidden line is gone, and the model hears about it.
+    assert!(!p.is_hidden(&j.bullet_ids[2]), "a new line is never hidden");
+    assert!(p.options.hidden.is_empty(), "{:?}", p.options.hidden);
+    assert!(printed(&p).contains("Ledet et nytt prosjekt"));
+    assert!(out.text.contains("1 hidden item(s) no longer exist"), "{}", out.text);
 }
 
 #[test]
