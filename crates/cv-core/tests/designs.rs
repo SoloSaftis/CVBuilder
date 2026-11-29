@@ -8,6 +8,7 @@ static IMPORTED_LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
 
 #[test]
 fn every_built_in_design_is_valid_and_unique_and_renders() {
+    let _guard = IMPORTED_LOCK.lock().unwrap_or_else(|e| e.into_inner());
     let all = layouts::all();
     assert!(all.len() >= 4);
     let mut ids = std::collections::HashSet::new();

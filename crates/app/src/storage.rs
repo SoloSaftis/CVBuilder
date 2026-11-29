@@ -82,8 +82,9 @@ pub fn load_settings() -> Settings {
 /// address is taken out, and the file is written again at once, so it is not left on disk.
 fn load_settings_from(file: &std::path::Path) -> Settings {
     let mut settings: Settings = std::fs::read_to_string(file).ok().and_then(|t| serde_json::from_str(&t).ok()).unwrap_or_default();
-    if cv_ai::has_userinfo(&settings.local_url) {
-        settings.local_url = cv_ai::without_userinfo(&settings.local_url);
+    let clean = cv_ai::without_userinfo(&settings.local_url);
+    if clean != settings.local_url {
+        settings.local_url = clean;
         save_settings_to(file, &settings);
     }
     settings
