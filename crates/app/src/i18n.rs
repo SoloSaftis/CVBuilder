@@ -2632,7 +2632,7 @@ mod tests {
             assert!(english(cv_core::plain::split(&text).0).is_some(), "{text}");
         }
         assert_eq!(tdyn(&cv_ai::AiFailure::TooLong("Claude").to_string()), "The answer from Claude got too long and was cut off. Try again with shorter text, or choose another model.");
-        for text in [cv_core::import::PAGES_BROKEN, cv_ai::chat::NOT_STARTED] {
+        for text in [cv_core::import::PAGES_BROKEN, cv_ai::chat::NOT_STARTED, cv_ai::chat::IDLE_TIMEOUT, cv_ai::chat::ANSWER_TIMEOUT] {
             assert!(english(text).is_some(), "{text}");
         }
         // A language pack translates the parts it knows.

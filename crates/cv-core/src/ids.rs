@@ -85,14 +85,23 @@ pub enum Pairing {
 /// (also when it moved), and changed texts take the ids of the replaced ones as `pairing` says.
 /// `None`: a new item, which needs a new id.
 pub fn carry(old: &[String], old_ids: &[String], new: &[String], pairing: Pairing) -> Vec<Option<String>> {
+    carry_hiding(old, old_ids, new, pairing, &|_| false)
+}
+
+/// [`carry`], where `hidden` says which old ids are hidden. In the in-order pass a hidden id is
+/// handed on only when no line of the list kept its exact text (a translation, or a full rewrite
+/// in place); otherwise the hidden item counts as gone, so a new or reworded line is never hidden.
+pub fn carry_hiding(old: &[String], old_ids: &[String], new: &[String], pairing: Pairing, hidden: &dyn Fn(&str) -> bool) -> Vec<Option<String>> {
     let key = |s: &str| s.trim().to_string();
     let mut used = vec![false; old.len()];
     let mut out: Vec<Option<String>> = vec![None; new.len()];
+    let mut exact_kept = false;
     for (n, text) in new.iter().enumerate() {
         let k = key(text);
         if let Some(o) = (0..old.len()).find(|&o| !used[o] && key(&old[o]) == k && old_ids.get(o).is_some_and(|id| !id.is_empty())) {
             used[o] = true;
             out[n] = old_ids.get(o).cloned();
+            exact_kept = true;
         }
     }
     let free = |used: &[bool], out: &[Option<String>]| -> (Vec<usize>, Vec<usize>) {
@@ -115,6 +124,9 @@ pub fn carry(old: &[String], old_ids: &[String], new: &[String], pairing: Pairin
     let (free_old, free_new) = free(&used, &out);
     if pairing == Pairing::Greedy || free_old.len() == free_new.len() {
         for (n, o) in free_new.into_iter().zip(free_old) {
+            if exact_kept && old_ids.get(o).is_some_and(|id| hidden(id)) {
+                continue;
+            }
             out[n] = old_ids.get(o).cloned();
         }
     }
@@ -288,7 +300,7 @@ impl Project {
             // Ids the change did not touch (still exactly the old ones) belong to the old texts.
             if new_ids.as_slice() == old_ids || new_ids.iter().all(String::is_empty) {
                 // Rewritten as a whole, not typed line by line: SameCount, as for every list.
-                *new_ids = carry(old_b, old_ids, new_b, Pairing::SameCount).into_iter().map(Option::unwrap_or_default).collect();
+                *new_ids = carry_hiding(old_b, old_ids, new_b, Pairing::SameCount, &|id| before.is_hidden(id)).into_iter().map(Option::unwrap_or_default).collect();
             }
         };
         for j in &mut self.experience {
@@ -298,17 +310,17 @@ impl Project {
         }
         for s in &mut self.custom_sections {
             let Some(os) = before.custom_sections.iter().find(|o| o.id == s.id) else { continue };
-            relist(&mut s.items, &os.items, |i| i.title.clone(), |i| &mut i.id, |i| &i.id);
+            relist(&mut s.items, &os.items, &|id| before.is_hidden(id), |i| i.title.clone(), |i| &mut i.id, |i| &i.id);
             for i in &mut s.items {
                 if let Some(o) = os.items.iter().find(|o| !o.id.is_empty() && o.id == i.id) {
                     bullets(&i.bullets, &mut i.bullet_ids, &o.bullets, &o.bullet_ids);
                 }
             }
         }
-        relist(&mut self.education, &before.education, |e| format!("{}\n{}", e.qualification, e.institution), |e| &mut e.id, |e| &e.id);
-        relist(&mut self.skills, &before.skills, |s| s.name.to_lowercase(), |s| &mut s.id, |s| &s.id);
-        relist(&mut self.languages, &before.languages, |l| l.name.to_lowercase(), |l| &mut l.id, |l| &l.id);
-        relist(&mut self.certifications, &before.certifications, |c| c.name.to_lowercase(), |c| &mut c.id, |c| &c.id);
+        relist(&mut self.education, &before.education, &|id| before.is_hidden(id), |e| format!("{}\n{}", e.qualification, e.institution), |e| &mut e.id, |e| &e.id);
+        relist(&mut self.skills, &before.skills, &|id| before.is_hidden(id), |s| s.name.to_lowercase(), |s| &mut s.id, |s| &s.id);
+        relist(&mut self.languages, &before.languages, &|id| before.is_hidden(id), |l| l.name.to_lowercase(), |l| &mut l.id, |l| &l.id);
+        relist(&mut self.certifications, &before.certifications, &|id| before.is_hidden(id), |c| c.name.to_lowercase(), |c| &mut c.id, |c| &c.id);
     }
 
     pub fn is_hidden(&self, id: &str) -> bool {
@@ -419,12 +431,12 @@ impl Project {
 }
 
 /// Gives items of a rewritten list that have no id the id of the item they replaced in `old`.
-fn relist<T>(new: &mut [T], old: &[T], key: impl Fn(&T) -> String, id_mut: impl Fn(&mut T) -> &mut String, id: impl Fn(&T) -> &String) {
+fn relist<T>(new: &mut [T], old: &[T], hidden: &dyn Fn(&str) -> bool, key: impl Fn(&T) -> String, id_mut: impl Fn(&mut T) -> &mut String, id: impl Fn(&T) -> &String) {
     let present: HashSet<String> = new.iter().map(|x| id(x).clone()).filter(|i| !i.is_empty()).collect();
     let (old_keys, old_ids): (Vec<String>, Vec<String>) = old.iter().filter(|o| !id(o).is_empty() && !present.contains(id(o))).map(|o| (key(o), id(o).clone())).unzip();
     let open: Vec<usize> = (0..new.len()).filter(|&n| id(&new[n]).is_empty()).collect();
     let new_keys: Vec<String> = open.iter().map(|&n| key(&new[n])).collect();
-    for (n, carried) in open.into_iter().zip(carry(&old_keys, &old_ids, &new_keys, Pairing::SameCount)) {
+    for (n, carried) in open.into_iter().zip(carry_hiding(&old_keys, &old_ids, &new_keys, Pairing::SameCount, hidden)) {
         if let Some(c) = carried {
             *id_mut(&mut new[n]) = c;
         }

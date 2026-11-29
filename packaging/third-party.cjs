@@ -24,6 +24,8 @@ const texts=[
   ['Spelling dictionary, English (UK), from SCOWL','licenses/dictionaries/en-GB.txt'],
   ['Spelling dictionary, French (Grammalecte)','licenses/dictionaries/fr.txt'],
   ['Spelling dictionary, Spanish (RLA-ES)','licenses/dictionaries/es.txt'],
+  ['Mozilla Public License 2.0 (French dictionary; spellbook; option-ext)','licenses/MPL-2.0.txt'],
+  ['Mozilla Public License 1.1 (Spanish dictionary)','licenses/MPL-1.1.txt'],
   ['Reactive Resume','licenses/Reactive-Resume-LICENSE.txt'],
   ['RenderCV','licenses/RenderCV-LICENSE.txt'],
   ['DM Sans font','fonts/OFL-DMSans.txt'],
