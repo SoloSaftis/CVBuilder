@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} бұл кілт үшін ешқандай модель таппады. Кілттің осы қызметке тиесілі екенін тексеріңіз немесе басқа қызметті таңдаңыз.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} жауапты аяқталмай тұрып үзіп тастады. Қайталап көріңіз.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} жауабы тым ұзын болып, қиылып қалды. Қысқарақ мәтінмен қайталап көріңіз немесе басқа модель таңдаңыз.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} аудармасында түйіндеменің кейбір бөліктері түсіп қалды. Қайталап көріңіз немесе басқа модель таңдаңыз."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} аудармасында түйіндеменің кейбір бөліктері түсіп қалды. Қайталап көріңіз немесе басқа модель таңдаңыз.",
+  "Slett alle notater …": "Барлық жазбаларды жою …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Әрбір түйіндеме мен жұмыс үшін жазбалар жойылсын ба? Мұны қайтару мүмкін емес.",
+  "Slett alle": "Барлығын жою"
  }
 }

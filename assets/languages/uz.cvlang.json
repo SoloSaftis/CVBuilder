@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} bu kalit uchun hech qanday model topmadi. Kalit shu xizmatga tegishli ekanini tekshiring yoki boshqa xizmatni tanlang.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} javobni tugatmasdan uzib qoʻydi. Qayta urinib koʻring.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} javobi juda uzun boʻlib ketdi va kesildi. Qisqaroq matn bilan qayta urinib koʻring yoki boshqa modelni tanlang.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} tarjimasida rezyumening baʼzi qismlari tushib qoldi. Qayta urinib koʻring yoki boshqa modelni tanlang."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} tarjimasida rezyumening baʼzi qismlari tushib qoldi. Qayta urinib koʻring yoki boshqa modelni tanlang.",
+  "Slett alle notater …": "Barcha qaydlarni oʻchirish …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Har bir rezyume va ish uchun qaydlar oʻchirilsinmi? Buni qaytarib boʻlmaydi.",
+  "Slett alle": "Hammasini oʻchirish"
  }
 }

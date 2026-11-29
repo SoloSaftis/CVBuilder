@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} کو اس کلید کے لیے کوئی ماڈل نہیں ملا۔ دیکھیں کہ کلید اسی سروس کی ہے، یا کوئی اور سروس منتخب کریں۔",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} نے جواب مکمل ہونے سے پہلے ہی روک دیا۔ دوبارہ کوشش کریں۔",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} کا جواب بہت لمبا ہو گیا اور کاٹ دیا گیا۔ چھوٹے متن کے ساتھ دوبارہ کوشش کریں، یا کوئی اور ماڈل منتخب کریں۔",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} کے ترجمے میں سی وی کے کچھ حصے غائب تھے۔ دوبارہ کوشش کریں، یا کوئی اور ماڈل منتخب کریں۔"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} کے ترجمے میں سی وی کے کچھ حصے غائب تھے۔ دوبارہ کوشش کریں، یا کوئی اور ماڈل منتخب کریں۔",
+  "Slett alle notater …": "تمام نوٹس حذف کریں …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ہر سی وی اور ملازمت کے نوٹس حذف کریں؟ اسے واپس نہیں کیا جا سکتا۔",
+  "Slett alle": "سب حذف کریں"
  }
 }

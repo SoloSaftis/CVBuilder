@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} zerbitzuak ez du eredurik aurkitu gako honetarako. Egiaztatu gakoa zerbitzu honetakoa dela, edo aukeratu beste zerbitzu bat.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} zerbitzuak erantzuna eten du amaitu aurretik. Saiatu berriro.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} zerbitzuaren erantzuna luzeegia izan da eta moztu egin da. Saiatu berriro testu laburragoarekin, edo aukeratu beste eredu bat.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} zerbitzuaren itzulpenean CVaren zatiak falta ziren. Saiatu berriro, edo aukeratu beste eredu bat."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} zerbitzuaren itzulpenean CVaren zatiak falta ziren. Saiatu berriro, edo aukeratu beste eredu bat.",
+  "Slett alle notater …": "Ezabatu ohar guztiak …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "CV eta lan guztien oharrak ezabatu nahi dituzu? Ezin da desegin.",
+  "Slett alle": "Ezabatu guztiak"
  }
 }

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ei leidnud selle võtme jaoks ühtegi mudelit. Kontrolli, et võti kuulub sellele teenusele, või vali mõni teine teenus.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} katkestas vastuse enne, kui see valmis sai. Proovi uuesti.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Teenuse {a} vastus läks liiga pikaks ja lõigati ära. Proovi uuesti lühema tekstiga või vali mõni teine mudel.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Teenuse {a} tõlkest jäid CV osad välja. Proovi uuesti või vali mõni teine mudel."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Teenuse {a} tõlkest jäid CV osad välja. Proovi uuesti või vali mõni teine mudel.",
+  "Slett alle notater …": "Kustuta kõik märkmed …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Kas kustutada märkmed kõigi CV-de ja töökohtade jaoks? Seda ei saa tagasi võtta.",
+  "Slett alle": "Kustuta kõik"
  }
 }

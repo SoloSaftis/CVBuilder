@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} এই কী-এর জন্য কোনো মডেল খুঁজে পায়নি। কী-টি এই পরিষেবার কি না দেখুন, অথবা অন্য পরিষেবা বেছে নিন।",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} উত্তরটি শেষ হওয়ার আগেই থামিয়ে দিয়েছে। আবার চেষ্টা করুন।",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a}-এর উত্তরটি খুব দীর্ঘ হয়ে যাওয়ায় কেটে দেওয়া হয়েছে। ছোট লেখা দিয়ে আবার চেষ্টা করুন, অথবা অন্য মডেল বেছে নিন।",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-এর অনুবাদে সিভির কিছু অংশ বাদ পড়েছে। আবার চেষ্টা করুন, অথবা অন্য মডেল বেছে নিন।"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-এর অনুবাদে সিভির কিছু অংশ বাদ পড়েছে। আবার চেষ্টা করুন, অথবা অন্য মডেল বেছে নিন।",
+  "Slett alle notater …": "সব নোট মুছুন …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "প্রতিটি সিভি ও চাকরির নোট মুছে ফেলবেন? এটি ফেরানো যাবে না।",
+  "Slett alle": "সব মুছুন"
  }
 }

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} не најде модели за овој клуч. Проверете дали клучот припаѓа на оваа услуга, или изберете друга услуга.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} го прекина одговорот пред да заврши. Обидете се повторно.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Одговорот од {a} стана предолг и беше скратен. Обидете се повторно со пократок текст или изберете друг модел.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Во преводот од {a} недостасуваат делови од биографијата. Обидете се повторно или изберете друг модел."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Во преводот од {a} недостасуваат делови од биографијата. Обидете се повторно или изберете друг модел.",
+  "Slett alle notater …": "Избриши ги сите белешки …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Да се избришат ли белешките за секое CV и работа? Ова не може да се врати.",
+  "Slett alle": "Избриши ги сите"
  }
 }

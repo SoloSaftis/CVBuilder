@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Το {a} δεν βρήκε μοντέλα για αυτό το κλειδί. Ελέγξτε ότι το κλειδί ανήκει σε αυτή την υπηρεσία ή επιλέξτε άλλη υπηρεσία.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Το {a} διέκοψε την απάντηση πριν ολοκληρωθεί. Δοκιμάστε ξανά.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Η απάντηση από το {a} έγινε πολύ μεγάλη και κόπηκε. Δοκιμάστε ξανά με πιο σύντομο κείμενο ή επιλέξτε άλλο μοντέλο.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Από τη μετάφραση του {a} έλειπαν τμήματα του βιογραφικού. Δοκιμάστε ξανά ή επιλέξτε άλλο μοντέλο."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Από τη μετάφραση του {a} έλειπαν τμήματα του βιογραφικού. Δοκιμάστε ξανά ή επιλέξτε άλλο μοντέλο.",
+  "Slett alle notater …": "Διαγραφή όλων των σημειώσεων …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Να διαγραφούν οι σημειώσεις για κάθε βιογραφικό και θέση; Δεν μπορεί να αναιρεθεί.",
+  "Slett alle": "Διαγραφή όλων"
  }
 }

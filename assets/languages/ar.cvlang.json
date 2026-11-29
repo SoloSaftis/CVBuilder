@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "لم يعثر {a} على أي نماذج لهذا المفتاح. تأكد من أن المفتاح يخص هذه الخدمة، أو اختر خدمة أخرى.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "أوقف {a} الإجابة قبل اكتمالها. حاول مرة أخرى.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "أصبحت الإجابة من {a} طويلة جدًا فتم قطعها. حاول مرة أخرى بنص أقصر، أو اختر نموذجًا آخر.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "أغفلت الترجمة من {a} أجزاءً من السيرة الذاتية. حاول مرة أخرى، أو اختر نموذجًا آخر."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "أغفلت الترجمة من {a} أجزاءً من السيرة الذاتية. حاول مرة أخرى، أو اختر نموذجًا آخر.",
+  "Slett alle notater …": "حذف كل الملاحظات …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "هل تريد حذف الملاحظات لكل سيرة ذاتية ووظيفة؟ لا يمكن التراجع عن ذلك.",
+  "Slett alle": "حذف الكل"
  }
 }

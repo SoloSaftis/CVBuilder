@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} het geen modelle vir hierdie sleutel gevind nie. Maak seker dat die sleutel aan hierdie diens behoort, of kies 'n ander diens.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} het die antwoord onderbreek voordat dit klaar was. Probeer weer.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Die antwoord van {a} het te lank geword en is afgesny. Probeer weer met korter teks, of kies 'n ander model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Die vertaling van {a} het dele van die CV uitgelaat. Probeer weer, of kies 'n ander model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Die vertaling van {a} het dele van die CV uitgelaat. Probeer weer, of kies 'n ander model.",
+  "Slett alle notater …": "Vee alle notas uit …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Die notas vir elke CV en pos uitvee? Dit kan nie ongedaan gemaak word nie.",
+  "Slett alle": "Vee alles uit"
  }
 }

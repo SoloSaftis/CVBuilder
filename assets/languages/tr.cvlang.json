@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} bu anahtar için model bulamadı. Anahtarın bu hizmete ait olduğunu kontrol edin ya da başka bir hizmet seçin.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} yanıtı bitmeden kesti. Yeniden deneyin.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} hizmetinden gelen yanıt çok uzun olduğu için kesildi. Daha kısa bir metinle yeniden deneyin veya başka bir model seçin.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} hizmetinden gelen çeviride özgeçmişin bazı bölümleri eksikti. Yeniden deneyin veya başka bir model seçin."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} hizmetinden gelen çeviride özgeçmişin bazı bölümleri eksikti. Yeniden deneyin veya başka bir model seçin.",
+  "Slett alle notater …": "Tüm notları sil …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Her özgeçmiş ve iş için notlar silinsin mi? Bu geri alınamaz.",
+  "Slett alle": "Tümünü sil"
  }
 }
