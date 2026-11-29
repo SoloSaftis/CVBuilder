@@ -251,6 +251,33 @@ fn a_lead_in_that_offers_something_closes_the_block() {
 }
 
 #[test]
+fn a_lead_in_in_another_language_keeps_the_list() {
+    for (ad, want) in [
+        ("Anforderungen
+• Python
+Sie bringen mit:
+• Teamgeist
+Wir bieten:
+• Gutes Gehalt
+", vec!["Python", "Teamgeist"]),
+        ("Profil recherché
+• Python
+Vous avez :
+• Le sens du service
+", vec!["Python", "Le sens du service"]),
+        ("Requirements
+• Python
+The ideal candidate will:
+• Mentor juniors
+", vec!["Python", "Mentor juniors"]),
+    ] {
+        let list = ad_requirements(ad);
+        let texts: Vec<&str> = list.iter().map(|r| r.text.as_str()).collect();
+        assert_eq!(texts, want, "{list:#?}");
+    }
+}
+
+#[test]
 fn a_wrapped_line_is_not_a_key_value_line_or_a_link_and_joins_once() {
     let list = ad_requirements("Krav:\n• Erfaring med Python\nSted: Oslo\n• Fagbrev\n");
     assert!(list.iter().all(|r| !r.text.contains("Oslo")), "{list:#?}");

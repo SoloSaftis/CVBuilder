@@ -474,11 +474,16 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
                 // «Vi ønsker også at du har:» is a lead-in, and «og PostgreSQL» is the wrapped
                 // rest of the bullet above: neither is the ad's prose.
                 let lead_in = body.ends_with([':', '：']);
-                // A lead-in keeps the block open only when it asks something of the person;
-                // «In return, we offer:» and «Hos oss får du:» end it.
+                // A lead-in keeps the block open unless it offers something or asks for the
+                // application itself: «In return, we offer:», «Hos oss får du:», «Wir bieten:»,
+                // «Please send us:» end it. Any other lead-in, in any language («Sie bringen
+                // mit:», «Vous avez :»), keeps the list under it.
                 if lead_in {
-                    const ASKS: &[&str] = &["har", "have", "need", "bring", "kan", "should", "ønsker", "expect", "må", "skal"];
-                    if cue(&norm).is_none() && !norm.split(' ').any(|w| ASKS.contains(&w)) {
+                    const OFFERS: &[&str] = &[
+                        "offer", "offers", "offering", "benefits", "perks", "tilbyr", "tilbyder", "får", "fordeler", "erbjuder", "erbjuds",
+                        "bieten", "bietet", "offrons", "offre", "ofrecemos", "ofrece", "tarjoamme", "send", "sende", "submit",
+                    ];
+                    if cue(&norm).is_none() && norm.split(' ').any(|w| OFFERS.contains(&w)) {
                         block = None;
                         listed = false;
                     }
