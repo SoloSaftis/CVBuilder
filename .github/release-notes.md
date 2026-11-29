@@ -26,12 +26,15 @@ The app is not signed yet, so your computer may warn you once:
 ## What it does
 
 - Import your old CV (Word, PDF and more) or start from scratch, then write in a simple form and see the pages as they will look, while you type.
-- Paste or fetch the job ad: CVBuilder shows which of its keywords are missing from your CV.
+- Paste or fetch the job ad: CVBuilder shows its must-haves and nice-to-haves, where your CV backs each one, and which keywords are missing.
+- Hide jobs, lines or skills for one application and save it as a tailored copy; your full CV stays as it is.
+- A printable interview prep sheet with the claims to be ready to talk about and room for your notes.
 - A recruiter checklist shows what is missing before you download.
 - See what an applicant tracking system (ATS) reads from your PDF or Word file before you send it.
 - Fill in online application forms field by field, with your answers to the usual questions ready.
-- Import from your LinkedIn data export (.zip), offline.
-- Download a PDF with real, searchable text, or Word. Right-to-left CVs (Arabic, Hebrew, Persian, Urdu) are laid out from the right.
+- Import from your LinkedIn data export (.zip), Europass or JSON Resume, offline; export to JSON Resume.
+- Offline spell check in the language of your CV.
+- Download a PDF with real, searchable text (tagged for screen readers), or Word. Right-to-left CVs (Arabic, Hebrew, Persian, Urdu) are laid out from the right.
 - 31 designs, your own colours and page layout. Menus and CV headings in 86 languages, offline.
 - Optional AI assistant (Claude, ChatGPT, Gemini, Grok or a local model).
 
