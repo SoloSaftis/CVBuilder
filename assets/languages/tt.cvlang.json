@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Сервер ачкыч таләп итсә генә. Ollama һәм LM Studio таләп итми.",
   "Kobler til serveren og henter modellene den har": "Серверга тоташа һәм андагы модельләрне ала",
   "Skriv en adresse som begynner med http": "http белән башланган адрес языгыз",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Адреста кулланучы исеме яки серсүз булырга тиеш түгел. @ билгесе алдындагы исемне һәм серсүзне бетерегез, ә сервер ачкыч сораса, ачкычны ачкыч кырына языгыз.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder’да җирле модельне сүндерү",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "ЯИ бөтен резюмены укый һәм барлык өлешләрне тутыра. Текст ЯИ хезмәтенә җибәрелә.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Бу компьютерда укыла һәм бернәрсә дә җибәрелми. Нәтиҗәне тикшерегез; урнаштырып булмаганы ахырда күрсәтелә.",

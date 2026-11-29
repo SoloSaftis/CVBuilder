@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "فقط إن كان الخادم يتطلب مفتاحًا. Ollama وLM Studio لا يتطلبان ذلك.",
   "Kobler til serveren og henter modellene den har": "يتصل بالخادم ويجلب النماذج المتوفرة عليه",
   "Skriv en adresse som begynner med http": "أدخل عنوانًا يبدأ بـ http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "لا يمكن أن يحتوي العنوان على اسم مستخدم أو كلمة مرور. احذف الاسم وكلمة المرور قبل @، وضع المفتاح في حقل المفتاح إذا كان الخادم يحتاج إلى مفتاح.",
   "Slå av den lokale modellen i CVBuilder": "إيقاف النموذج المحلي في CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "يقرأ الذكاء الاصطناعي السيرة الذاتية كاملةً ويملأ جميع الأجزاء. يُرسل النص إلى خدمة الذكاء الاصطناعي.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "تتم القراءة على هذا الحاسوب ولا يُرسل شيء. تحقّق من النتيجة؛ ما تعذّر وضعه يظهر في النهاية.",

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Servidor llaveta mañakuptinlla. Ollama LM Studio-pas manam mañakunkuchu.",
   "Kobler til serveren og henter modellene den har": "Servidorman t'inkikuspa kapusqan modelokunata apamun",
   "Skriv en adresse som begynner med http": "http-wan qallariq direccionta qillqay",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Kay tiyaypiqa manam ruraqpa sutin nitaq pakasqa simin kanmanchu. @ ñawpaqpi kaq sutita pakasqa siminta ima qichuy, servidor llaveta munaptinqa llave kitipi qillqay.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder-pi kaypi modelota wañuchiy",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI-qa lliw CV-ta ñawinchan, llapan partekunatataq hunt'achin. Qillqaqa AI servicioman apachikun.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Kay computadorapim ñawinchakun, manataqmi imapas apachikunchu. Lluqsimusqanta qhaway; mana churakuyta atiqkunaqa tukuyninpim rikuchikun.",

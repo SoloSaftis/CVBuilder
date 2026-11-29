@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Hanya jika server memerlukan kunci. Ollama dan LM Studio tidak memerlukannya.",
   "Kobler til serveren og henter modellene den har": "Menghubungkan ke server dan mengambil model yang tersedia",
   "Skriv en adresse som begynner med http": "Masukkan alamat yang diawali http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Alamat tidak boleh berisi nama pengguna atau kata sandi. Hapus nama dan kata sandi sebelum @, lalu masukkan kunci di kolom kunci jika server memerlukannya.",
   "Slå av den lokale modellen i CVBuilder": "Matikan model lokal di CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI membaca seluruh CV dan mengisi semua bagian. Teks dikirim ke layanan AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Dibaca di komputer ini, dan tidak ada yang dikirim. Periksa hasilnya; yang tidak dapat ditempatkan ditampilkan di akhir.",

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "কেৱল ছাৰ্ভাৰে কী বিচাৰিলেহে। Ollama আৰু LM Studio-য়ে নিবিচাৰে।",
   "Kobler til serveren og henter modellene den har": "ছাৰ্ভাৰৰ সৈতে সংযোগ কৰে আৰু ইয়াৰ মডেলবোৰ আনে",
   "Skriv en adresse som begynner med http": "http-ৰে আৰম্ভ হোৱা এটা ঠিকনা লিখক",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "ঠিকনাত ব্যৱহাৰকাৰীৰ নাম বা পাছৱৰ্ড থাকিব নোৱাৰে। @ৰ আগৰ নাম আৰু পাছৱৰ্ড আঁতৰাওক, আৰু ছাৰ্ভাৰক চাবি লাগিলে চাবিটো চাবিৰ ঘৰত দিয়ক।",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder-ত স্থানীয় মডেলটো অফ কৰক",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI-য়ে সম্পূৰ্ণ চিভিটো পঢ়ি প্ৰতিটো অংশ পূৰণ কৰে। লিখনিখিনি AI সেৱালৈ পঠোৱা হয়।",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "এই কম্পিউটাৰতে পঢ়া হয়, আৰু একো পঠোৱা নহয়। ফলাফল পৰীক্ষা কৰক; স্থাপন কৰিব নোৱৰা যিকোনো কথা শেষত দেখুওৱা হয়।",

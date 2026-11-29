@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "仅当服务器需要密钥时填写。Ollama 和 LM Studio 不需要。",
   "Kobler til serveren og henter modellene den har": "连接到服务器并获取其拥有的模型",
   "Skriv en adresse som begynner med http": "请输入以 http 开头的地址",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "地址中不能包含用户名或密码。请删除 @ 前面的用户名和密码；如果服务器需要密钥，请把密钥填在密钥栏中。",
   "Slå av den lokale modellen i CVBuilder": "在 CVBuilder 中关闭本地模型",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI 会阅读整份简历并填写所有部分。文本会发送到 AI 服务。",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "在本机上读取，不会发送任何内容。请检查结果；无法归类的内容会在最后显示。",

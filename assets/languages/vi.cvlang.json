@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Chỉ khi máy chủ yêu cầu khóa. Ollama và LM Studio thì không.",
   "Kobler til serveren og henter modellene den har": "Kết nối với máy chủ và lấy danh sách mô hình của máy chủ",
   "Skriv en adresse som begynner med http": "Nhập địa chỉ bắt đầu bằng http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Địa chỉ không được chứa tên người dùng hoặc mật khẩu. Hãy xóa tên và mật khẩu trước @, và nhập khóa vào ô khóa nếu máy chủ cần.",
   "Slå av den lokale modellen i CVBuilder": "Tắt mô hình cục bộ trong CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI đọc toàn bộ CV và điền mọi phần. Văn bản được gửi đến dịch vụ AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Được đọc trên máy tính này, không gửi đi đâu. Hãy kiểm tra kết quả; phần nào không sắp xếp được sẽ hiển thị ở cuối.",

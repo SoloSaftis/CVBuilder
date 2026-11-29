@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Միայն եթե սերվերը բանալի է պահանջում։ Ollama-ն և LM Studio-ն չեն պահանջում։",
   "Kobler til serveren og henter modellene den har": "Միանում է սերվերին և բեռնում նրա մոդելները",
   "Skriv en adresse som begynner med http": "Մուտքագրեք http-ով սկսվող հասցե",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Հասցեն չի կարող պարունակել օգտանուն կամ գաղտնաբառ։ Հեռացրեք @-ից առաջ գտնվող անունն ու գաղտնաբառը, և եթե սերվերը բանալի է պահանջում, գրեք այն բանալու դաշտում։",
   "Slå av den lokale modellen i CVBuilder": "Անջատել տեղային մոդելը CVBuilder-ում",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI-ն կարդում է ամբողջ CV-ն և լրացնում բոլոր մասերը։ Տեքստն ուղարկվում է AI ծառայությանը։",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Կարդացվում է այս համակարգչում, և ոչինչ չի ուղարկվում։ Ստուգեք արդյունքը. այն, ինչ չհաջողվեց տեղավորել, ցուցադրվում է վերջում։",

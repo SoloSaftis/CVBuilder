@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "តែប្រសិនបើម៉ាស៊ីនមេតម្រូវឲ្យមានកូនសោ។ Ollama និង LM Studio មិនតម្រូវទេ។",
   "Kobler til serveren og henter modellene den har": "ភ្ជាប់ទៅម៉ាស៊ីនមេ ហើយទាញម៉ូដែលដែលវាមាន",
   "Skriv en adresse som begynner med http": "បញ្ចូលអាសយដ្ឋានដែលចាប់ផ្ដើមដោយ http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "អាសយដ្ឋានមិនអាចមានឈ្មោះអ្នកប្រើ ឬពាក្យសម្ងាត់បានទេ។ សូមលុបឈ្មោះ និងពាក្យសម្ងាត់នៅខាងមុខ @ ហើយដាក់សោក្នុងប្រអប់សោ ប្រសិនបើម៉ាស៊ីនមេត្រូវការវា។",
   "Slå av den lokale modellen i CVBuilder": "បិទម៉ូដែលមូលដ្ឋានក្នុង CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI អានប្រវត្តិរូបទាំងមូល ហើយបំពេញគ្រប់ផ្នែក។ អត្ថបទត្រូវបានផ្ញើទៅសេវា AI។",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "អាននៅលើកុំព្យូទ័រនេះ ហើយគ្មានអ្វីត្រូវបានផ្ញើទេ។ ពិនិត្យលទ្ធផល អ្វីដែលមិនអាចដាក់បាននឹងបង្ហាញនៅចុងក្រោយ។",
