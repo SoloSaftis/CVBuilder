@@ -4,6 +4,8 @@ CVBuilder is a free program that helps you write a CV that recruiters and
 applicant tracking systems (ATS) read correctly. It runs on your own computer,
 works without internet, and needs no account.
 
+CVBuilder is free. If it helps you get the job, you can [buy me a coffee](https://buymeacoffee.com/solosaftis).
+
 This guide is for job seekers. It explains every part of the program in plain
 language.
 
@@ -19,10 +21,16 @@ language.
 ## Make it fit the job
 
 3. [Importing an old CV and using the job ad](import-and-job-ads.md) – bring in
-   a CV you already have, paste or fetch the job ad, and find its keywords.
+   a CV you already have (also from LinkedIn, Europass or JSON Resume), paste or
+   fetch the job ad, find its keywords, and see its must-haves and
+   nice-to-haves.
 4. [The checklist and downloading](checklist-and-export.md) – what recruiters
-   look for, what is still missing, how to get your PDF or Word file, and
-   filling in online application forms field by field.
+   look for, what is still missing, spell check, how to get your PDF or Word
+   file, filling in online application forms field by field, and an interview
+   prep sheet.
+
+[Writing your CV](writing-your-cv.md#one-full-cv-tailored-copies) also explains
+how to keep one full CV and save tailored copies for each job.
 
 ## Make it look right
 
@@ -52,7 +60,7 @@ language.
   tells you first, and you decide.
 - **Works in 86 languages**, both for the menus and for the CV's headings and
   dates.
-- **Windows, Mac and Linux.** The current version is 1.0.1.
+- **Windows, Mac and Linux.** The current version is 1.4.0.
 
 Found a problem or have a question? Open an issue at
 <https://github.com/SoloSaftis/CVBuilder/issues>.

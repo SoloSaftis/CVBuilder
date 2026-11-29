@@ -24,6 +24,8 @@ before can be brought back with **Undo**.
 - Web page (`.html`, `.htm`, `.mht`, `.mhtml`)
 - A CVBuilder draft (`.json`) – opens as it is
 - LinkedIn data export (`.zip`) – see below
+- Europass (`.xml`, or the PDF the Europass editor saves) and JSON Resume
+  (`.json`) – see below
 
 Files over 50 MB are not read.
 
@@ -51,6 +53,24 @@ archive is not copied or sent anywhere.
 LinkedIn descriptions are kept exactly as you wrote them, one line per bullet.
 Long paragraphs often read better as short bullet points – the checklist gives
 advice on that.
+
+### From Europass or JSON Resume
+
+- **Europass**: the `.xml` file the EU's Europass editor saves, or the PDF it
+  saves (that PDF carries the same data inside it). Both the current Europass
+  format and the older one (2013–2020) are read. Language levels come over as
+  CEFR levels, such as B2.
+- **JSON Resume**: a `resume.json` file, the open format that other CV tools
+  read and write.
+
+These files are read field by field on your computer, without AI, even when you
+have chosen **With AI**. Whatever the CV has no place for (for example date of
+birth or nationality in a Europass file) is shown at the end under
+**This still needs a place**.
+
+To take your CV to another tool, choose **File → Export as JSON Resume**. It
+saves the CV as `resume.json`. The job ad, the design and your notes are not
+included.
 
 ### Without AI
 
@@ -156,6 +176,32 @@ Open the **Checklist** on the right (see
 Add a missing keyword only if it is true for you. With an AI connected,
 **Ask the AI about the missing keywords** starts a conversation where the AI asks
 which ones you can honestly include, before anything is added.
+
+## Must-haves and nice-to-haves
+
+A keyword list treats "a trade certificate is required" and "Power BI is a plus"
+the same. **Requirements in the ad**, in the checklist's recruiter check above
+the keywords, reads the ad's own structure instead, offline: headings such as
+"Requirements" or "Nice to have", and phrases such as "is a plus" or "must
+have".
+
+- Each requirement is listed under **Must-haves** or **Nice-to-haves**, in the
+  ad's own words.
+- Under each one you see where your CV shows it (a job, an education, the
+  profile …), **Only in a list; no job shows it** (it is in your skills but no
+  job backs it up), or what was not found.
+- A line at the top sums it up, for example
+  **Must-haves: 3 of 5 shown in the CV. Nice-to-haves: 1 of 2.**
+- **If CVBuilder sorted this wrongly**, you can move a requirement to the other
+  group.
+- With an AI connected, **Let the AI sort the requirements** sorts them again.
+  Only the ad is sent, not the CV, and nothing in the CV changes. **Use
+  CVBuilder's own sorting** goes back.
+
+This works best for ads in Norwegian and English, and covers the common
+headings in Swedish, Danish, German, Dutch, French, Spanish and Finnish. If the
+ad has no such headings, CVBuilder says so and the keywords are the whole
+answer.
 
 ### Tailoring the whole CV
 
