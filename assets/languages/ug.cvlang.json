@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "پەقەت مۇلازىمېتىر ئاچقۇچ تەلەپ قىلسىلا. Ollama ۋە LM Studio تەلەپ قىلمايدۇ.",
   "Kobler til serveren og henter modellene den har": "مۇلازىمېتىرغا ئۇلىنىپ، ئۇنىڭدىكى مودېللارنى ئالىدۇ",
   "Skriv en adresse som begynner med http": "http بىلەن باشلىنىدىغان ئادرېس كىرگۈزۈڭ",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "ئادرېستا ئىشلەتكۈچى ئىسمى ياكى پارول بولسا بولمايدۇ. @ نىڭ ئالدىدىكى ئىسىم بىلەن پارولنى ئۆچۈرۈڭ، مۇلازىمېتىر ئاچقۇچ تەلەپ قىلسا، ئاچقۇچنى ئاچقۇچ رامكىسىغا يېزىڭ.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder دىكى يەرلىك مودېلنى تاقاش",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "سۈنئىي ئەقىل پۈتۈن تەرجىمىھالنى ئوقۇپ بارلىق قىسىملارنى تولدۇرىدۇ. تېكىست سۈنئىي ئەقىل مۇلازىمىتىگە ئەۋەتىلىدۇ.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "بۇ كومپيۇتېردا ئوقۇلىدۇ، ھېچنېمە ئەۋەتىلمەيدۇ. نەتىجىنى تەكشۈرۈڭ؛ ئورۇنلاشتۇرغىلى بولمىغانلىرى ئاخىرىدا كۆرسىتىلىدۇ.",

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Само ако серверот бара клуч. Ollama и LM Studio не бараат.",
   "Kobler til serveren og henter modellene den har": "Се поврзува со серверот и ги презема моделите што ги има",
   "Skriv en adresse som begynner med http": "Внесете адреса што почнува со http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Адресата не смее да содржи корисничко име или лозинка. Отстранете ги името и лозинката пред @, а клучот внесете го во полето за клуч ако серверот бара клуч.",
   "Slå av den lokale modellen i CVBuilder": "Исклучи го локалниот модел во CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI ја чита целата биографија и ги пополнува сите делови. Текстот се испраќа до AI-услугата.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Се чита на овој компјутер и ништо не се испраќа. Проверете го резултатот; она што не можеше да се смести се прикажува на крајот.",

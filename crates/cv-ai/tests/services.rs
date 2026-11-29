@@ -153,10 +153,10 @@ fn an_unreachable_local_server_says_what_to_check() {
 #[test]
 fn only_real_local_addresses_count_as_local() {
     use cv_ai::{endpoint_origin, is_local_address as local, is_unencrypted};
-    for yes in ["http://localhost:11434/v1", "http://127.0.0.1:1234/v1", "http://127.5.6.7/v1", "http://[::1]:11434/v1", "http://LOCALHOST:8080/v1", "http://ollama.localhost/v1"] {
+    for yes in ["http://localhost:11434/v1", "http://127.0.0.1:1234/v1", "http://127.5.6.7/v1", "http://[::1]:11434/v1", "http://LOCALHOST:8080/v1"] {
         assert!(local(yes), "{yes} should be local");
     }
-    for no in ["http://localhost:x@evil.example/v1", "http://localhost@evil.example", "http://127.0.0.1.evil.example/v1", "http://localhost./v1", "http://.localhost/v1", "", "not a url", "localhost:11434/v1", "ftp://localhost/", "http://192.168.1.20:11434/v1", "https://api.openai.com/v1", "http://[::2]/"] {
+    for no in ["http://localhost:x@evil.example/v1", "http://localhost@evil.example", "http://127.0.0.1.evil.example/v1", "http://localhost./v1", "http://.localhost/v1", "http://ollama.localhost/v1", "http://a.b.localhost:11434/v1", "", "not a url", "localhost:11434/v1", "ftp://localhost/", "http://192.168.1.20:11434/v1", "https://api.openai.com/v1", "http://[::2]/"] {
         assert!(!local(no), "{no} should not be local");
     }
     assert_eq!(endpoint_origin("HTTP://LocalHost:80/v1"), endpoint_origin("http://localhost/"));
@@ -170,4 +170,33 @@ fn only_real_local_addresses_count_as_local() {
     assert_eq!(cv_ai::normalized_address("http://localhost:x@evil.example/v1"), None);
     assert_eq!(cv_ai::shown_origin("http://localhost:x@evil.example/v1").as_deref(), Some("http://evil.example"));
     assert!(is_unencrypted("http://192.168.1.20:11434/v1") && !is_unencrypted("https://example.com/v1") && !is_unencrypted("http://localhost:11434/v1"));
+    // A name under .localhost may be looked up in ordinary DNS, so it is told as leaving.
+    assert!(is_unencrypted("http://ollama.localhost/v1"));
+}
+
+/// A user name or password in an address is found, and taken out before the address is kept.
+#[test]
+fn user_names_and_passwords_are_found_and_taken_out() {
+    use cv_ai::{has_userinfo, without_userinfo};
+    for yes in ["http://user:secret@localhost:11434/v1", "http://user@192.168.1.20/v1", "http://:secret@localhost/v1", "http://localhost:x@evil.example/v1", "https://%6Cocalhost@evil.example/"] {
+        assert!(has_userinfo(yes), "{yes} has a user name or password");
+    }
+    for no in ["http://localhost:11434/v1", "https://api.openai.com/v1", "http://[::1]:1234/v1", "", "not a url", r"http://localhost\@evil.example/v1"] {
+        assert!(!has_userinfo(no), "{no} has no user name or password");
+    }
+    assert_eq!(without_userinfo(" http://user:secret@localhost:11434/v1/ "), "http://localhost:11434/v1");
+    assert_eq!(without_userinfo("http://localhost:x@evil.example/v1"), "http://evil.example/v1");
+    assert_eq!(without_userinfo("http://localhost:11434/v1"), "http://localhost:11434/v1");
+    for odd in ["user:secret@localhost:11434/v1", "http://user:secret@/v1", "user:p@ss@host"] {
+        assert!(!without_userinfo(odd).contains("secret") && !without_userinfo(odd).contains("p@ss"), "{odd} kept a password: {}", without_userinfo(odd));
+    }
+}
+
+/// A failure message names where the address points, never a user name or password in it.
+#[test]
+fn messages_never_show_a_password_in_the_address() {
+    let endpoint = Endpoint { service: Service::Local, base_url: "http://user:hemmelig@127.0.0.1:1/v1".into(), key: SecretString::new("") };
+    let error = test_connection(&endpoint).expect_err("nothing listens on port 1").to_string();
+    assert!(!error.contains("hemmelig") && !error.contains("user"), "{error}");
+    assert!(error.contains("http://127.0.0.1:1"), "{error}");
 }

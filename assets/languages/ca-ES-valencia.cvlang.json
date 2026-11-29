@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Només si el servidor demana una clau. Ollama i LM Studio no en demanen.",
   "Kobler til serveren og henter modellene den har": "Es connecta al servidor i obté els models que té",
   "Skriv en adresse som begynner med http": "Escriu una adreça que comence per http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "L'adreça no pot contindre cap nom d'usuari ni contrasenya. Lleveu el nom i la contrasenya d'abans de l'@, i poseu la clau al camp de la clau si el servidor en necessita una.",
   "Slå av den lokale modellen i CVBuilder": "Desactiva el model local a CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "La IA llig tot el CV i n'emplena totes les parts. El text s'envia al servei d'IA.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Es llig en este ordinador i no s'envia res. Revisa el resultat; el que no s'ha pogut col·locar es mostra al final.",

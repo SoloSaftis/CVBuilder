@@ -34,7 +34,9 @@ Only when you ask it to:
 - **The AI assistant**, if you connect one: what you send in the chat, and the parts of your CV
   the assistant needs, go to the service you chose (Anthropic Claude, OpenAI ChatGPT, Google
   Gemini or xAI Grok), under that service's own privacy policy. A local model (Ollama,
-  LM Studio …) stays on your computer. Without a connected AI, nothing is sent.
+  LM Studio …) at `localhost`, `127.x.x.x` or `[::1]` stays on your computer: CVBuilder talks to
+  it directly, even when a proxy is set for the system. Any other address, a server on your
+  network included, is told as leaving the computer. Without a connected AI, nothing is sent.
 - **MCP:** while CVBuilder is open, AI apps on the same computer that you connect to it (such as
   Claude Code) can read and edit the open CV. The connection is only on this computer
   (127.0.0.1) and needs a key that only CVBuilder knows; nothing is reachable from other

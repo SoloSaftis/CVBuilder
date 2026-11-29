@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Mēnā anake ka hiahia te tūmau i tētahi kī. Kāore a Ollama me LM Studio e hiahia.",
   "Kobler til serveren og henter modellene den har": "Ka hono ki te tūmau, ka tiki i ōna tauira",
   "Skriv en adresse som begynner med http": "Tuhia he wāhitau ka tīmata ki te http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Kāore e taea he ingoa kaiwhakamahi, he kupuhipa rānei i roto i te wāhitau. Tangohia te ingoa me te kupuhipa i mua i te @, ā, whakauruhia te kī ki te āpure kī mēnā e hiahia ana te tūmau ki tētahi.",
   "Slå av den lokale modellen i CVBuilder": "Whakaweto i te tauira ā-rohe i CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Ka pānui te AI i te CV katoa, ka whakakī i ia wāhanga. Ka tukuna te kuputuhi ki te ratonga AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Ka pānuitia ki tēnei rorohiko, ā, kāore he mea e tukuna. Arowhaitia te hua; ka whakaaturia i te mutunga ngā mea kāore i taea te whakanoho.",

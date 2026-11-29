@@ -1877,6 +1877,7 @@ static EN: &[(&str, &str)] = &[
     ("Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.", "Only if the server requires a key. Ollama and LM Studio do not."),
     ("Kobler til serveren og henter modellene den har", "Connects to the server and fetches the models it has"),
     ("Skriv en adresse som begynner med http", "Enter an address that starts with http"),
+    ("Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.", "The address cannot contain a user name or password. Remove the name and password before the @, and put the key in the key field if the server needs one."),
     ("Slå av den lokale modellen i CVBuilder", "Turn off the local model in CVBuilder"),
     // import_ui.rs, settings_ui.rs, lib.rs
     ("AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.", "The AI reads the whole CV and fills in every part. The text is sent to the AI service."),

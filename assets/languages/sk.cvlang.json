@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Len ak server vyžaduje kľúč. Ollama a LM Studio ho nevyžadujú.",
   "Kobler til serveren og henter modellene den har": "Pripojí sa k serveru a načíta jeho modely",
   "Skriv en adresse som begynner med http": "Zadajte adresu, ktorá začína na http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Adresa nesmie obsahovať používateľské meno ani heslo. Odstráňte meno a heslo pred @ a kľúč zadajte do poľa pre kľúč, ak ho server vyžaduje.",
   "Slå av den lokale modellen i CVBuilder": "Vypnúť lokálny model v CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI prečíta celý životopis a vyplní všetky časti. Text sa odošle do služby AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Číta sa na tomto počítači a nič sa neodosiela. Skontrolujte výsledok; čo sa nepodarilo zaradiť, zobrazí sa na konci.",

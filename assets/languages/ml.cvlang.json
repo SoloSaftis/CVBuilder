@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "സെർവർ കീ ആവശ്യപ്പെടുന്നുണ്ടെങ്കിൽ മാത്രം. Ollama-യും LM Studio-യും ആവശ്യപ്പെടില്ല.",
   "Kobler til serveren og henter modellene den har": "സെർവറുമായി കണക്റ്റ് ചെയ്ത് അതിലുള്ള മോഡലുകൾ എടുക്കുന്നു",
   "Skriv en adresse som begynner med http": "http-ൽ തുടങ്ങുന്ന ഒരു വിലാസം നൽകുക",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "വിലാസത്തിൽ ഉപയോക്തൃനാമമോ പാസ്‌വേഡോ പാടില്ല. @-ന് മുമ്പുള്ള പേരും പാസ്‌വേഡും നീക്കുക, സെർവറിന് കീ വേണമെങ്കിൽ അത് കീയുടെ കളത്തിൽ നൽകുക.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder-ൽ ലോക്കൽ മോഡൽ ഓഫാക്കുക",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI മുഴുവൻ സിവിയും വായിച്ച് എല്ലാ ഭാഗങ്ങളും പൂരിപ്പിക്കുന്നു. ടെക്സ്റ്റ് AI സേവനത്തിലേക്ക് അയയ്ക്കും.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "ഈ കമ്പ്യൂട്ടറിൽ വായിക്കുന്നു, ഒന്നും അയയ്ക്കില്ല. ഫലം പരിശോധിക്കുക; സ്ഥാനം നൽകാനാകാത്തവ അവസാനം കാണിക്കും.",
