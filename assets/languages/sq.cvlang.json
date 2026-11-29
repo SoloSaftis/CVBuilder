@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Vetëm nëse serveri kërkon çelës. Ollama dhe LM Studio nuk kërkojnë.",
   "Kobler til serveren og henter modellene den har": "Lidhet me serverin dhe merr modelet që ka",
   "Skriv en adresse som begynner med http": "Shkruani një adresë që nis me http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Adresa nuk mund të përmbajë emër përdoruesi ose fjalëkalim. Hiqni emrin dhe fjalëkalimin para @ dhe vendoseni çelësin në fushën e çelësit nëse serveri kërkon një të tillë.",
   "Slå av den lokale modellen i CVBuilder": "Çaktivizo modelin lokal në CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI-ja lexon gjithë CV-në dhe plotëson çdo pjesë. Teksti dërgohet te shërbimi AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Lexohet në këtë kompjuter dhe asgjë nuk dërgohet. Kontrolloni rezultatin; çdo gjë që nuk mund të vendosej shfaqet në fund.",

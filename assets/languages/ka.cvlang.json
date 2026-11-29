@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "მხოლოდ თუ სერვერი გასაღებს მოითხოვს. Ollama და LM Studio არ მოითხოვენ.",
   "Kobler til serveren og henter modellene den har": "უკავშირდება სერვერს და იღებს მის მოდელებს",
   "Skriv en adresse som begynner med http": "შეიყვანეთ მისამართი, რომელიც http-ით იწყება",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "მისამართი არ შეიძლება შეიცავდეს მომხმარებლის სახელს ან პაროლს. წაშალეთ @-მდე მდგომი სახელი და პაროლი, ხოლო თუ სერვერს გასაღები სჭირდება, ჩაწერეთ ის გასაღების ველში.",
   "Slå av den lokale modellen i CVBuilder": "ლოკალური მოდელის გამორთვა CVBuilder-ში",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI კითხულობს მთელ CV-ს და ავსებს ყველა ნაწილს. ტექსტი AI-სერვისში იგზავნება.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "იკითხება ამ კომპიუტერზე და არაფერი იგზავნება. შეამოწმეთ შედეგი; რაც ვერ განთავსდა, ბოლოს გამოჩნდება.",

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "فقط اگر سرور کلید لازم دارد. Ollama و LM Studio لازم ندارند.",
   "Kobler til serveren og henter modellene den har": "به سرور وصل می‌شود و مدل‌هایش را دریافت می‌کند",
   "Skriv en adresse som begynner med http": "نشانی‌ای وارد کنید که با http شروع شود",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "نشانی نمی‌تواند نام کاربری یا گذرواژه داشته باشد. نام و گذرواژهٔ پیش از @ را پاک کنید و اگر سرور کلید می‌خواهد، کلید را در خانهٔ کلید بنویسید.",
   "Slå av den lokale modellen i CVBuilder": "خاموش کردن مدل محلی در CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "هوش مصنوعی کل رزومه را می‌خواند و همهٔ بخش‌ها را پر می‌کند. متن به سرویس هوش مصنوعی ارسال می‌شود.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "روی همین رایانه خوانده می‌شود و چیزی ارسال نمی‌شود. نتیجه را بررسی کنید؛ آنچه جای‌گذاری نشد، در پایان نشان داده می‌شود.",

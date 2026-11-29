@@ -99,19 +99,16 @@ fn run_tool(tools: &Sender<ToolRequest>, name: &str, arguments: Value) -> Outcom
 
 const STOPPED: &str = "The person stopped this before the tool ran.";
 
-fn agent() -> ureq::Agent {
-    ureq::Agent::config_builder().timeout_global(Some(Duration::from_secs(300))).max_redirects(0).http_status_as_error(false).build().new_agent()
-}
-
 fn post(endpoint: &Endpoint, url: &str, headers: &[(&str, &str)], body: &Value) -> Result<Value, String> {
     let service = endpoint.service;
-    let mut request = agent().post(url).header("content-type", "application/json");
+    // No proxy for a server on this computer: the chat and the key stay here.
+    let mut request = crate::providers::agent_for(&endpoint.base_url, Duration::from_secs(300)).post(url).header("content-type", "application/json");
     for (k, v) in headers {
         request = request.header(*k, *v);
     }
     let mut reply = request.send(body.to_string()).map_err(|_| {
         if service == Service::Local {
-            format!("Fikk ikke kontakt med den lokale AI-serveren på {}. Kjører den fortsatt?", endpoint.base_url)
+            format!("Fikk ikke kontakt med den lokale AI-serveren på {}. Kjører den fortsatt?", crate::providers::shown_in_message(&endpoint.base_url))
         } else {
             AiFailure::Network(service.name()).to_string()
         }

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "רק אם השרת דורש מפתח. Ollama ו־LM Studio לא דורשים.",
   "Kobler til serveren og henter modellene den har": "מתחבר לשרת וטוען את המודלים שיש בו",
   "Skriv en adresse som begynner med http": "הזינו כתובת שמתחילה ב־http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "הכתובת לא יכולה לכלול שם משתמש או סיסמה. הסירו את השם והסיסמה שלפני ה-@, ואם השרת דורש מפתח, הזינו אותו בשדה המפתח.",
   "Slå av den lokale modellen i CVBuilder": "כיבוי המודל המקומי ב־CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "ה־AI קורא את כל קורות החיים וממלא את כל החלקים. הטקסט נשלח לשירות ה־AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "נקרא במחשב הזה, ושום דבר לא נשלח. בדקו את התוצאה; מה שלא ניתן היה למקם מוצג בסוף.",

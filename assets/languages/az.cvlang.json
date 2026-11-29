@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Yalnız server açar tələb edirsə. Ollama və LM Studio tələb etmir.",
   "Kobler til serveren og henter modellene den har": "Serverə qoşulur və ondakı modelləri gətirir",
   "Skriv en adresse som begynner med http": "http ilə başlayan ünvan daxil edin",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Ünvanda istifadəçi adı və ya parol ola bilməz. @ işarəsindən əvvəlki adı və parolu silin, server açar tələb edirsə, açarı açar sahəsinə yazın.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder-də lokal modeli söndür",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Sİ bütün CV-ni oxuyur və bütün hissələri doldurur. Mətn Sİ xidmətinə göndərilir.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Bu kompüterdə oxunur və heç nə göndərilmir. Nəticəni yoxlayın; yerləşdirilə bilməyənlər sonda göstərilir.",

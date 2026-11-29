@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Biss jekk is-server jeħtieġ ċavetta. Ollama u LM Studio ma jeħtiġuhiex.",
   "Kobler til serveren og henter modellene den har": "Jikkonnettja mas-server u jġib il-mudelli li għandu",
   "Skriv en adresse som begynner med http": "Daħħal indirizz li jibda b’http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "L-indirizz ma jistax ikun fih isem tal-utent jew password. Neħħi l-isem u l-password qabel il-@, u poġġi ċ-ċavetta fil-qasam taċ-ċavetta jekk is-server jeħtieġ waħda.",
   "Slå av den lokale modellen i CVBuilder": "Itfi l-mudell lokali f’CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "L-AI taqra s-CV kollu u timla kull parti. It-test jintbagħat lis-servizz tal-AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Jinqara f’dan il-kompjuter, u ma jintbagħat xejn. Iċċekkja r-riżultat; dak li ma setax jitpoġġa jidher fl-aħħar.",

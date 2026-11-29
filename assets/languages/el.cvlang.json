@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Μόνο αν ο διακομιστής απαιτεί κλειδί. Τα Ollama και LM Studio δεν απαιτούν.",
   "Kobler til serveren og henter modellene den har": "Συνδέεται στον διακομιστή και φέρνει τα μοντέλα του",
   "Skriv en adresse som begynner med http": "Εισαγάγετε μια διεύθυνση που ξεκινά με http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Η διεύθυνση δεν μπορεί να περιέχει όνομα χρήστη ή κωδικό πρόσβασης. Αφαιρέστε το όνομα και τον κωδικό πριν από το @ και βάλτε το κλειδί στο πεδίο του κλειδιού, αν ο διακομιστής χρειάζεται κλειδί.",
   "Slå av den lokale modellen i CVBuilder": "Απενεργοποίηση του τοπικού μοντέλου στο CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Το AI διαβάζει ολόκληρο το βιογραφικό και συμπληρώνει όλα τα τμήματα. Το κείμενο αποστέλλεται στην υπηρεσία AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Διαβάζεται σε αυτόν τον υπολογιστή και δεν αποστέλλεται τίποτα. Ελέγξτε το αποτέλεσμα· ό,τι δεν τοποθετήθηκε εμφανίζεται στο τέλος.",

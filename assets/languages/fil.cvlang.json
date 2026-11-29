@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Kung humihingi lang ng key ang server. Hindi humihingi ang Ollama at LM Studio.",
   "Kobler til serveren og henter modellene den har": "Kumokonekta sa server at kinukuha ang mga modelo nito",
   "Skriv en adresse som begynner med http": "Maglagay ng address na nagsisimula sa http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Hindi puwedeng may user name o password ang address. Alisin ang pangalan at password bago ang @, at ilagay ang key sa field ng key kung kailangan ito ng server.",
   "Slå av den lokale modellen i CVBuilder": "I-off ang lokal na modelo sa CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Binabasa ng AI ang buong CV at pinupunan ang bawat bahagi. Ipinapadala ang text sa AI service.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Binabasa sa computer na ito, at walang ipinapadala. Suriin ang resulta; ipinapakita sa dulo ang anumang hindi mailagay.",
