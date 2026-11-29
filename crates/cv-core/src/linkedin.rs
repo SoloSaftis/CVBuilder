@@ -12,8 +12,18 @@ use crate::model::{Certification, CustomItem, CustomSection, Education, Job, Lan
 /// The files that are read. Nothing else in the archive is opened.
 pub const READ: [&str; 10] = ["Profile.csv", "Positions.csv", "Education.csv", "Skills.csv", "Languages.csv", "Certifications.csv", "Projects.csv", "Email Addresses.csv", "PhoneNumbers.csv", "Phone Numbers.csv"];
 
-/// A CSV file in the archive larger than this is not part of a profile.
+/// A CSV file in the archive larger than this is not part of a profile; an export with one is
+/// refused (175).
 const MAX_CSV: u64 = 20_000_000;
+/// All the profile files together.
+const MAX_TOTAL: u64 = 50_000_000;
+/// Profile files read (the same name may come in several folders).
+const MAX_FILES: usize = 50;
+/// How many times larger than its packed size a file may unpack to. Text packs to a tenth or so;
+/// a file packed a hundred times smaller is made to be unpacked into memory, not a profile.
+const MAX_RATIO: u64 = 100;
+/// Files smaller than this are not held to [`MAX_RATIO`]: a short, repetitive CSV can pack tightly.
+const RATIO_FROM: u64 = 1_000_000;
 
 /// Whether a ZIP archive is a LinkedIn data export: it holds Profile.csv or Positions.csv.
 pub fn is_export<R: Read + Seek>(reader: R) -> bool {
@@ -122,13 +132,23 @@ impl Export {
         let wanted: Vec<String> = READ.iter().map(|n| n.to_lowercase()).collect();
         let names: Vec<String> = zip.file_names().filter(|n| wanted.contains(&base(n).to_lowercase())).map(str::to_string).collect();
         let mut files = Vec::new();
-        for name in names {
+        let mut total = 0u64;
+        let too_big = || crate::import::TOO_BIG_TO_READ_SAFELY.to_string();
+        for name in names.into_iter().take(MAX_FILES) {
             let Ok(entry) = zip.by_name(&name) else { continue };
-            if entry.size() > MAX_CSV {
-                continue;
+            let packed = entry.compressed_size();
+            // What the archive says, checked before anything is unpacked; then what it really
+            // unpacks to, since the sizes in an archive can be wrong.
+            let unpacks_too_far = |size: u64| size > MAX_CSV || (size > RATIO_FROM && size > packed.saturating_mul(MAX_RATIO));
+            if unpacks_too_far(entry.size()) {
+                return Err(too_big());
             }
             let mut bytes = Vec::new();
-            if entry.take(MAX_CSV).read_to_end(&mut bytes).is_ok() {
+            if entry.take(MAX_CSV + 1).read_to_end(&mut bytes).is_ok() {
+                total += bytes.len() as u64;
+                if unpacks_too_far(bytes.len() as u64) || total > MAX_TOTAL {
+                    return Err(too_big());
+                }
                 files.push((base(&name).to_lowercase(), crate::import::decode_text(&bytes)));
             }
         }
