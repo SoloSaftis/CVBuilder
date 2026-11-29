@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} לא מצא מודלים למפתח הזה. ודאו שהמפתח שייך לשירות הזה, או בחרו שירות אחר.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} הפסיק את התשובה לפני שהסתיימה. נסו שוב.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "התשובה מ־{a} יצאה ארוכה מדי ונקטעה. נסו שוב עם טקסט קצר יותר, או בחרו מודל אחר.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "בתרגום של {a} חסרו חלקים מקורות החיים. נסו שוב, או בחרו מודל אחר."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "בתרגום של {a} חסרו חלקים מקורות החיים. נסו שוב, או בחרו מודל אחר.",
+  "Slett alle notater …": "מחיקת כל ההערות …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "למחוק את ההערות של כל קורות החיים והמשרות? אי אפשר לבטל פעולה זו.",
+  "Slett alle": "מחק הכול"
  }
 }

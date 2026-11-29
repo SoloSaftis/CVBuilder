@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} រកមិនឃើញម៉ូដែលសម្រាប់កូនសោនេះទេ។ សូមពិនិត្យថាកូនសោនេះជារបស់សេវានេះ ឬជ្រើសសេវាផ្សេង។",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} បានបញ្ឈប់ចម្លើយមុនពេលវាចប់។ សូមព្យាយាមម្ដងទៀត។",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "ចម្លើយពី {a} វែងពេក ហើយត្រូវបានកាត់។ សូមព្យាយាមម្ដងទៀតជាមួយអត្ថបទខ្លីជាងនេះ ឬជ្រើសម៉ូដែលផ្សេង។",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ការបកប្រែពី {a} បានខ្វះផ្នែកខ្លះនៃប្រវត្តិរូប។ សូមព្យាយាមម្ដងទៀត ឬជ្រើសម៉ូដែលផ្សេង។"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ការបកប្រែពី {a} បានខ្វះផ្នែកខ្លះនៃប្រវត្តិរូប។ សូមព្យាយាមម្ដងទៀត ឬជ្រើសម៉ូដែលផ្សេង។",
+  "Slett alle notater …": "លុបកំណត់ចំណាំទាំងអស់ …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "លុបកំណត់ចំណាំសម្រាប់ CV និងការងារទាំងអស់ឬ? មិនអាចត្រឡប់វិញបានទេ។",
+  "Slett alle": "លុបទាំងអស់"
  }
 }

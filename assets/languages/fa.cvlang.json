@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} هیچ مدلی برای این کلید پیدا نکرد. بررسی کنید که کلید متعلق به همین سرویس باشد، یا سرویس دیگری انتخاب کنید.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} پاسخ را پیش از تمام شدن قطع کرد. دوباره امتحان کنید.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "پاسخ {a} بیش از حد طولانی شد و قطع شد. با متنی کوتاه‌تر دوباره امتحان کنید، یا مدل دیگری انتخاب کنید.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ترجمهٔ {a} بخش‌هایی از رزومه را جا انداخت. دوباره امتحان کنید، یا مدل دیگری انتخاب کنید."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ترجمهٔ {a} بخش‌هایی از رزومه را جا انداخت. دوباره امتحان کنید، یا مدل دیگری انتخاب کنید.",
+  "Slett alle notater …": "حذف همهٔ یادداشت‌ها …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "یادداشت‌های همهٔ رزومه‌ها و شغل‌ها حذف شود؟ این کار قابل بازگشت نیست.",
+  "Slett alle": "حذف همه"
  }
 }

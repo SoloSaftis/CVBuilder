@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} fann ingen modellar for denne nøkkelen. Sjekk at nøkkelen høyrer til denne tenesta, eller vel ei anna teneste.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} avbraut svaret før det var ferdig. Prøv igjen.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Svaret frå {a} vart for langt og vart kutta. Prøv igjen med kortare tekst, eller vel ein annan modell.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Omsetjinga frå {a} mangla delar av CV-en. Prøv igjen, eller vel ein annan modell."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Omsetjinga frå {a} mangla delar av CV-en. Prøv igjen, eller vel ein annan modell.",
+  "Slett alle notater …": "Slett alle notat …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Slette notata for alle CV-ar og jobbar? Det kan ikkje angrast.",
+  "Slett alle": "Slett alle"
  }
 }

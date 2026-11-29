@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a}-მ ამ გასაღებისთვის მოდელები ვერ იპოვა. შეამოწმეთ, ეკუთვნის თუ არა გასაღები ამ სერვისს, ან აირჩიეთ სხვა სერვისი.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a}-მ პასუხი დასრულებამდე შეწყვიტა. სცადეთ ხელახლა.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a}-ის პასუხი ზედმეტად გრძელი გამოვიდა და მოიჭრა. სცადეთ ხელახლა უფრო მოკლე ტექსტით, ან აირჩიეთ სხვა მოდელი.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-ის თარგმანს CV-ის ნაწილები აკლდა. სცადეთ ხელახლა, ან აირჩიეთ სხვა მოდელი."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-ის თარგმანს CV-ის ნაწილები აკლდა. სცადეთ ხელახლა, ან აირჩიეთ სხვა მოდელი.",
+  "Slett alle notater …": "ყველა შენიშვნის წაშლა …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "წაიშალოს შენიშვნები ყველა CV-სა და სამუშაოსთვის? ამის გაუქმება შეუძლებელია.",
+  "Slett alle": "ყველას წაშლა"
  }
 }

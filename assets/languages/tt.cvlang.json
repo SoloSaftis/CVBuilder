@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} бу ачкыч өчен бер модель дә тапмады. Ачкычның шушы хезмәткә караганын тикшерегез, яки башка хезмәт сайлагыз.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} җавапны тәмамланганчы өзде. Кабатлап карагыз.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} җавабы артык озын булды һәм киселде. Кыскарак текст белән кабатлап карагыз яки башка модель сайлагыз.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} тәрҗемәсендә резюменың кайбер өлешләре төшеп калды. Кабатлап карагыз яки башка модель сайлагыз."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} тәрҗемәсендә резюменың кайбер өлешләре төшеп калды. Кабатлап карагыз яки башка модель сайлагыз.",
+  "Slett alle notater …": "Барлык язмаларны бетерергә …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Һәр резюме һәм эш өчен язмалар бетерелсенме? Моны кире кайтарып булмый.",
+  "Slett alle": "Барысын бетерергә"
  }
 }

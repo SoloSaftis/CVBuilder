@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Níor aimsigh {a} aon samhail don eochair seo. Seiceáil gur leis an tseirbhís seo an eochair, nó roghnaigh seirbhís eile.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Stop {a} an freagra sula raibh sé críochnaithe. Bain triail eile as.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Bhí an freagra ó {a} rófhada agus gearradh as é. Bain triail eile as le téacs níos giorra, nó roghnaigh samhail eile.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "D’fhág an t-aistriúchán ó {a} codanna den CV ar lár. Bain triail eile as, nó roghnaigh samhail eile."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "D’fhág an t-aistriúchán ó {a} codanna den CV ar lár. Bain triail eile as, nó roghnaigh samhail eile.",
+  "Slett alle notater …": "Scrios gach nóta …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Scrios na nótaí do gach CV agus post? Ní féidir é seo a chealú.",
+  "Slett alle": "Scrios uile"
  }
 }

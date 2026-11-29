@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a}కు ఈ కీకి మోడల్‌లు ఏవీ దొరకలేదు. కీ ఈ సేవకు చెందినదో కాదో తనిఖీ చేయండి, లేదా వేరే సేవను ఎంచుకోండి.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} సమాధానం పూర్తి కాకముందే ఆపివేసింది. మళ్లీ ప్రయత్నించండి.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} నుండి వచ్చిన సమాధానం చాలా పొడవుగా మారడంతో కత్తిరించబడింది. చిన్న టెక్స్ట్‌తో మళ్లీ ప్రయత్నించండి, లేదా వేరే మోడల్‌ను ఎంచుకోండి.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} నుండి వచ్చిన అనువాదంలో CVలోని కొన్ని భాగాలు లేవు. మళ్లీ ప్రయత్నించండి, లేదా వేరే మోడల్‌ను ఎంచుకోండి."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} నుండి వచ్చిన అనువాదంలో CVలోని కొన్ని భాగాలు లేవు. మళ్లీ ప్రయత్నించండి, లేదా వేరే మోడల్‌ను ఎంచుకోండి.",
+  "Slett alle notater …": "అన్ని గమనికలను తొలగించండి …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ప్రతి CV మరియు ఉద్యోగానికి సంబంధించిన గమనికలను తొలగించాలా? దీన్ని రద్దు చేయలేరు.",
+  "Slett alle": "అన్నీ తొలగించండి"
  }
 }

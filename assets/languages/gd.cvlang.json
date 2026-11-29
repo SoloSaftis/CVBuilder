@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Cha do lorg {a} modail sam bith airson na h-iuchrach seo. Dèan cinnteach gur ann leis an t-seirbheis seo a tha an iuchair, no tagh seirbheis eile.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Stad {a} am freagairt mus robh e deiseil. Feuch ris a-rithist.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Bha am freagairt o {a} ro fhada agus chaidh a ghearradh goirid. Feuch ris a-rithist le teacsa nas giorra, no tagh modail eile.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Dh’fhàg an t-eadar-theangachadh o {a} pàirtean dhen CV às. Feuch ris a-rithist, no tagh modail eile."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Dh’fhàg an t-eadar-theangachadh o {a} pàirtean dhen CV às. Feuch ris a-rithist, no tagh modail eile.",
+  "Slett alle notater …": "Sguab às a h-uile nòta …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "A bheil thu airson na notaichean airson gach CV agus obair a sguabadh às? Chan urrainn dhut seo a neo-dhèanamh.",
+  "Slett alle": "Sguab às na h-uile"
  }
 }

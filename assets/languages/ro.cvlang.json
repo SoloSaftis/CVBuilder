@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} nu a găsit modele pentru această cheie. Verificați dacă cheia aparține acestui serviciu sau alegeți alt serviciu.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} a întrerupt răspunsul înainte să fie gata. Încercați din nou.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Răspunsul de la {a} a devenit prea lung și a fost tăiat. Încercați din nou cu un text mai scurt sau alegeți alt model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Traducerea de la {a} a omis părți din CV. Încercați din nou sau alegeți alt model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Traducerea de la {a} a omis părți din CV. Încercați din nou sau alegeți alt model.",
+  "Slett alle notater …": "Șterge toate notițele …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Ștergi notițele pentru fiecare CV și job? Nu se poate anula.",
+  "Slett alle": "Șterge tot"
  }
 }

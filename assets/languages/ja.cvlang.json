@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} でこのキーに対応するモデルが見つかりませんでした。キーがこのサービスのものか確認するか、別のサービスを選んでください。",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} が回答を最後まで返さずに中断しました。もう一度試してください。",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} からの回答が長くなりすぎたため、途中で切れました。もっと短いテキストでもう一度試すか、別のモデルを選んでください。",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} による翻訳で履歴書の一部が抜けていました。もう一度試すか、別のモデルを選んでください。"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} による翻訳で履歴書の一部が抜けていました。もう一度試すか、別のモデルを選んでください。",
+  "Slett alle notater …": "すべてのメモを削除 …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "すべての履歴書と求人のメモを削除しますか？この操作は元に戻せません。",
+  "Slett alle": "すべて削除"
  }
 }

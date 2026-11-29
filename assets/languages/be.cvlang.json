@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} не знайшоў мадэляў для гэтага ключа. Праверце, што ключ належыць гэтаму сэрвісу, або выберыце іншы сэрвіс.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} перапыніў адказ, перш чым ён быў гатовы. Паспрабуйце зноў.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Адказ ад {a} атрымаўся занадта доўгім і быў абрэзаны. Паспрабуйце зноў з карацейшым тэкстам або выберыце іншую мадэль.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "У перакладзе ад {a} прапушчаны часткі рэзюмэ. Паспрабуйце зноў або выберыце іншую мадэль."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "У перакладзе ад {a} прапушчаны часткі рэзюмэ. Паспрабуйце зноў або выберыце іншую мадэль.",
+  "Slett alle notater …": "Выдаліць усе нататкі …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Выдаліць нататкі для кожнага рэзюмэ і вакансіі? Гэта нельга адрабіць.",
+  "Slett alle": "Выдаліць усе"
  }
 }

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ਨੂੰ ਇਸ ਕੁੰਜੀ ਲਈ ਕੋਈ ਮਾਡਲ ਨਹੀਂ ਮਿਲਿਆ। ਜਾਂਚ ਕਰੋ ਕਿ ਕੁੰਜੀ ਇਸੇ ਸੇਵਾ ਦੀ ਹੈ, ਜਾਂ ਕੋਈ ਹੋਰ ਸੇਵਾ ਚੁਣੋ।",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} ਨੇ ਜਵਾਬ ਪੂਰਾ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਰੋਕ ਦਿੱਤਾ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} ਦਾ ਜਵਾਬ ਬਹੁਤ ਲੰਮਾ ਹੋ ਗਿਆ ਅਤੇ ਕੱਟ ਦਿੱਤਾ ਗਿਆ। ਛੋਟੇ ਟੈਕਸਟ ਨਾਲ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਮਾਡਲ ਚੁਣੋ।",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ਦੇ ਅਨੁਵਾਦ ਵਿੱਚ CV ਦੇ ਕੁਝ ਹਿੱਸੇ ਰਹਿ ਗਏ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਮਾਡਲ ਚੁਣੋ।"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ਦੇ ਅਨੁਵਾਦ ਵਿੱਚ CV ਦੇ ਕੁਝ ਹਿੱਸੇ ਰਹਿ ਗਏ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਮਾਡਲ ਚੁਣੋ।",
+  "Slett alle notater …": "ਸਾਰੇ ਨੋਟ ਮਿਟਾਓ …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ਹਰ CV ਅਤੇ ਨੌਕਰੀ ਦੇ ਨੋਟ ਮਿਟਾਉਣੇ ਹਨ? ਇਸ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।",
+  "Slett alle": "ਸਭ ਮਿਟਾਓ"
  }
 }

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ไม่พบโมเดลสำหรับคีย์นี้ ตรวจสอบว่าคีย์เป็นของบริการนี้ หรือเลือกบริการอื่น",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} หยุดคำตอบก่อนที่จะเสร็จ ลองอีกครั้ง",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "คำตอบจาก {a} ยาวเกินไปจึงถูกตัด ลองอีกครั้งด้วยข้อความที่สั้นลง หรือเลือกโมเดลอื่น",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "คำแปลจาก {a} ขาดบางส่วนของ CV ลองอีกครั้ง หรือเลือกโมเดลอื่น"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "คำแปลจาก {a} ขาดบางส่วนของ CV ลองอีกครั้ง หรือเลือกโมเดลอื่น",
+  "Slett alle notater …": "ลบบันทึกทั้งหมด …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ลบบันทึกของทุกเรซูเม่และงานหรือไม่ การดำเนินการนี้ย้อนกลับไม่ได้",
+  "Slett alle": "ลบทั้งหมด"
  }
 }
