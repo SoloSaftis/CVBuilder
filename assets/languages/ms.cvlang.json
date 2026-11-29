@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} tidak menemui sebarang model untuk kunci ini. Pastikan kunci itu milik perkhidmatan ini, atau pilih perkhidmatan lain.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} menghentikan jawapan sebelum ia selesai. Cuba lagi.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Jawapan daripada {a} terlalu panjang dan telah dipotong. Cuba lagi dengan teks yang lebih pendek, atau pilih model lain.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Terjemahan daripada {a} tertinggal sebahagian resume. Cuba lagi, atau pilih model lain."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Terjemahan daripada {a} tertinggal sebahagian resume. Cuba lagi, atau pilih model lain.",
+  "Slett alle notater …": "Padam semua nota …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Padam nota untuk setiap CV dan pekerjaan? Ini tidak boleh dibatalkan.",
+  "Slett alle": "Padam semua"
  }
 }

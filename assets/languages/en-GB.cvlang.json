@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} found no models for this key. Check that the key belongs to this service, or choose another service.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} stopped the answer before it was finished. Try again.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "The answer from {a} got too long and was cut off. Try again with shorter text, or choose another model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "The translation from {a} left out parts of the CV. Try again, or choose another model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "The translation from {a} left out parts of the CV. Try again, or choose another model.",
+  "Slett alle notater …": "Delete all notes …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Delete the notes for every CV and job? This cannot be undone.",
+  "Slett alle": "Delete all"
  }
 }

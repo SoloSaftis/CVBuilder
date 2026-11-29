@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a}-ն այս բանալու համար մոդելներ չգտավ։ Ստուգեք, որ բանալին պատկանում է այս ծառայությանը, կամ ընտրեք այլ ծառայություն։",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a}-ն ընդհատեց պատասխանը՝ նախքան այն կավարտվեր։ Փորձեք նորից։",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a}-ի պատասխանը չափազանց երկար ստացվեց և կտրվեց։ Փորձեք նորից ավելի կարճ տեքստով կամ ընտրեք այլ մոդել։",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-ի թարգմանության մեջ CV-ի որոշ մասեր բաց են թողնվել։ Փորձեք նորից կամ ընտրեք այլ մոդել։"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-ի թարգմանության մեջ CV-ի որոշ մասեր բաց են թողնվել։ Փորձեք նորից կամ ընտրեք այլ մոդել։",
+  "Slett alle notater …": "Ջնջել բոլոր նշումները …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Ջնջե՞լ նշումները բոլոր ռեզյումեների և աշխատանքների համար։ Սա հնարավոր չէ հետ շրջել։",
+  "Slett alle": "Ջնջել բոլորը"
  }
 }

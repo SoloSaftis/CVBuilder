@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Сервис {a} није пронашао ниједан модел за овај кључ. Провјерите да ли кључ припада овом сервису, или изаберите други сервис.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Сервис {a} је прекинуо одговор прије него што је био готов. Покушајте поново.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Одговор сервиса {a} је постао предугачак и скраћен је. Покушајте поново са краћим текстом, или изаберите други модел.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "У преводу сервиса {a} недостајали су дијелови CV-а. Покушајте поново, или изаберите други модел."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "У преводу сервиса {a} недостајали су дијелови CV-а. Покушајте поново, или изаберите други модел.",
+  "Slett alle notater …": "Избриши све белешке …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Избрисати белешке за сваки CV и посао? Ово се не може поништити.",
+  "Slett alle": "Избриши све"
  }
 }

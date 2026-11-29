@@ -414,6 +414,8 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
     let mut seen = std::collections::HashSet::new();
     // The block has had list points: a plain line after them is back to the ad's prose.
     let mut listed = false;
+    // The requirement the last bullet made, so a wrapped second line can join it.
+    let mut last_bullet: Option<usize> = None;
     for raw in clean.lines() {
         let line = raw.trim();
         if line.is_empty() {
@@ -455,7 +457,21 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
             // the list, or a «Key: value» line. What follows counts only by its own cue.
             if !inline && matches!(block, Some(Block::Must | Block::Nice)) {
                 let norm = normal(body);
-                let prose = norm.split(' ').count() > 20 || listed;
+                // «Vi ønsker også at du har:» is a lead-in, and «og PostgreSQL» is the wrapped
+                // rest of the bullet above: neither is the ad's prose.
+                let lead_in = body.ends_with([':', '：']);
+                let wrapped = listed && !lead_in && norm.split(' ').count() <= 12 && body.chars().next().is_some_and(char::is_lowercase);
+                if wrapped {
+                    if let Some(i) = last_bullet {
+                        let joined = format!("{} {}", out[i].text, body);
+                        if seen.insert(normal(&joined)) {
+                            out[i].terms = terms(&joined);
+                            out[i].text = joined;
+                        }
+                    }
+                    continue;
+                }
+                let prose = !lead_in && (norm.split(' ').count() > 20 || listed);
                 if prose || (key_value && cue(&norm).is_none()) {
                     block = None;
                     listed = false;
@@ -464,6 +480,7 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
         } else if matches!(block, Some(Block::Must | Block::Nice)) {
             listed = true;
         }
+        last_bullet = None;
         // A lead-in such as «Vi ser etter deg som har:» opens nothing new and is no requirement.
         if rest.ends_with([':', '：']) {
             continue;
@@ -493,6 +510,7 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
             }
             let terms = terms(&sentence);
             out.push(Requirement { text: sentence, need, terms });
+            last_bullet = if bulleted { Some(out.len() - 1) } else { None };
             if out.len() >= 40 {
                 return out;
             }
@@ -539,7 +557,7 @@ impl Backing {
 /// Whether the normalised `hay` shows `term`, or one of its «/» alternatives, as whole words:
 /// «Java» is not in «JavaScript», «Excel» not in «excellent», «C» not in «C++». The last word
 /// may take a plural or definite ending («pipeline» → «pipelines», «planer» → «plan»).
-fn shows(hay: &str, term: &str) -> bool {
+pub(crate) fn shows(hay: &str, term: &str) -> bool {
     term.split(['/', '|']).map(normal).filter(|o| !o.is_empty()).any(|o| {
         if starts_word(hay, &o, true) {
             return true;
@@ -549,6 +567,11 @@ fn shows(hay: &str, term: &str) -> bool {
         (inflects && ENDINGS.iter().any(|end| starts_word(hay, &format!("{o}{end}"), true)))
             || stems(&o).any(|s| std::iter::once("").chain(ENDINGS).any(|end| starts_word(hay, &format!("{s}{end}"), true)))
     })
+}
+
+/// Whether `term` names a spoken language: only the languages section and the skills show one.
+pub(crate) fn is_language(term: &str) -> bool {
+    LANGUAGES.iter().any(|(_, s)| *s == term)
 }
 
 /// Where the CV shows each of the requirement's terms.

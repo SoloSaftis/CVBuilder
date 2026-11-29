@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Služba {a} nenašla pre tento kľúč žiadne modely. Skontrolujte, či kľúč patrí k tejto službe, alebo vyberte inú službu.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Služba {a} prerušila odpoveď skôr, ako bola hotová. Skúste to znova.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Odpoveď od {a} bola príliš dlhá a bola skrátená. Skúste to znova s kratším textom alebo vyberte iný model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "V preklade od {a} chýbali časti životopisu. Skúste to znova alebo vyberte iný model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "V preklade od {a} chýbali časti životopisu. Skúste to znova alebo vyberte iný model.",
+  "Slett alle notater …": "Odstrániť všetky poznámky …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Odstrániť poznámky pre každý životopis a prácu? Nedá sa to vrátiť späť.",
+  "Slett alle": "Odstrániť všetko"
  }
 }

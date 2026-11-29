@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} 未找到此密钥可用的模型。请检查此密钥是否属于该服务，或选择其他服务。",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} 的回答在完成前中断了。请重试。",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} 的回答过长，已被截断。请用更短的文本重试，或选择其他模型。",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} 的译文缺少简历的部分内容。请重试，或选择其他模型。"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} 的译文缺少简历的部分内容。请重试，或选择其他模型。",
+  "Slett alle notater …": "删除所有备注 …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "要删除每份简历和职位的备注吗？此操作无法撤销。",
+  "Slett alle": "全部删除"
  }
 }

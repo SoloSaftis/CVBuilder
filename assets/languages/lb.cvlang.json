@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} huet keng Modeller fir dëse Schlëssel fonnt. Kuck no, ob de Schlëssel zu dësem Service gehéiert, oder wiel en anere Service.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} huet d'Äntwert ofgebrach, ier se fäerdeg war. Probéier et nach eng Kéier.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "D'Äntwert vun {a} gouf ze laang a gouf ofgeschnidden. Probéier et nach eng Kéier mat méi kuerzem Text, oder wiel en anere Modell.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "D'Iwwersetzung vun {a} huet Deeler vum CV ausgelooss. Probéier et nach eng Kéier, oder wiel en anere Modell."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "D'Iwwersetzung vun {a} huet Deeler vum CV ausgelooss. Probéier et nach eng Kéier, oder wiel en anere Modell.",
+  "Slett alle notater …": "All Notize läschen …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "D'Notize fir all CV a Plaz läschen? Dat kann net réckgängeg gemaach ginn.",
+  "Slett alle": "Alles läschen"
  }
 }

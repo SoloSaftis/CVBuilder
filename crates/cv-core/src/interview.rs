@@ -17,10 +17,10 @@ use std::sync::Arc;
 use wordcraft_doc::props::{Border, BorderStyle, Borders, LineSpacing};
 use wordcraft_doc::{Block, CharProps, Document, Paragraph, Rgb, TextColor};
 
-use crate::checks::{RESULT, contains, gaps, normal};
+use crate::checks::{RESULT, gaps, normal};
 use crate::layouts::{effective, rgb};
 use crate::model::Project;
-use crate::requirements::{self, Need};
+use crate::requirements::{self, Need, shows};
 use crate::text;
 
 /// Translates a Norwegian key and fills in its `{name}` placeholders.
@@ -202,45 +202,48 @@ fn joined(parts: &[&str]) -> String {
 fn places(p: &Project, term: &str) -> (Vec<Place>, bool) {
     let mut out = Vec::new();
     let mut evidence = false;
-    for job in text::sort_jobs(&p.experience) {
+    // «Norsk» in «Norsk Hydro» says nothing about speaking the language: only the languages
+    // section and the skills list show one.
+    let language = requirements::is_language(term);
+    for job in text::sort_jobs(&p.experience).into_iter().filter(|_| !language) {
         let mut parts = vec![job.title.as_str(), job.company.as_str()];
         parts.extend(job.bullets.iter().map(String::as_str));
-        if contains(&joined(&parts), term) {
+        if shows(&joined(&parts), term) {
             out.push(Place::Cv(heading(&[&job.title, &job.company])));
             evidence = true;
         }
     }
-    for e in text::sort_education(&p.education) {
-        if contains(&joined(&[&e.qualification, &e.institution]), term) {
+    for e in text::sort_education(&p.education).into_iter().filter(|_| !language) {
+        if shows(&joined(&[&e.qualification, &e.institution]), term) {
             out.push(Place::Cv(heading(&[&e.qualification, &e.institution])));
             evidence = true;
         }
     }
-    for c in &p.certifications {
-        if contains(&joined(&[&c.name, &c.issuer]), term) {
+    for c in p.certifications.iter().filter(|_| !language) {
+        if shows(&joined(&[&c.name, &c.issuer]), term) {
             out.push(Place::Cv(heading(&[&c.name])));
             evidence = true;
         }
     }
-    for s in &p.custom_sections {
+    for s in p.custom_sections.iter().filter(|_| !language) {
         for i in &s.items {
             let mut parts = vec![i.title.as_str(), i.subtitle.as_str()];
             parts.extend(i.bullets.iter().map(String::as_str));
-            if contains(&joined(&parts), term) {
+            if shows(&joined(&parts), term) {
                 out.push(Place::Cv(heading(&[&i.title, &i.subtitle])));
                 evidence = true;
             }
         }
     }
-    if p.languages.iter().any(|l| contains(&normal(&l.name), term)) {
+    if p.languages.iter().any(|l| shows(&normal(&l.name), term)) {
         out.push(Place::Section("Språk"));
         evidence = true;
     }
-    let skills: Vec<&str> = p.skills.iter().flat_map(|s| [s.group.as_str(), s.name.as_str()]).collect();
-    if contains(&joined(&skills), term) {
+    let skills: Vec<&str> = p.skills.iter().flat_map(|s| if language { vec![s.name.as_str()] } else { vec![s.group.as_str(), s.name.as_str()] }).collect();
+    if shows(&joined(&skills), term) {
         out.push(Place::Section("Kjernekompetanse"));
     }
-    if contains(&joined(&[&p.candidate.headline, &p.candidate.summary]), term) {
+    if !language && shows(&joined(&[&p.candidate.headline, &p.candidate.summary]), term) {
         out.push(Place::Section("Profil"));
     }
     (out, evidence)
@@ -434,6 +437,12 @@ impl Notes {
     /// Deletes the notes of sheet `scope`, and only those.
     pub fn clear(&mut self, scope: &str) {
         self.sheets.remove(scope);
+    }
+
+    /// Deletes every note, for every CV and job.
+    pub fn clear_all(&mut self) {
+        self.sheets.clear();
+        self.unassigned.clear();
     }
 
     /// Drops empty notes and sheets.
@@ -665,6 +674,25 @@ mod tests {
         assert!(excel.question.key.starts_with("Det står i CV-en, men ingen jobb"));
         assert_eq!(where_line(excel, &no).as_deref(), Some("CV-en viser det: Kjernekompetanse"));
         assert_eq!(headline(excel, &no), "Gode kunnskaper i Excel (Krav)");
+    }
+
+    #[test]
+    fn requirement_terms_are_whole_words_and_a_language_is_not_an_employer() {
+        let mut p = Project::default();
+        p.experience.push(Job {
+            company: "Norsk Hydro".into(),
+            title: "Developer".into(),
+            start: "2020-01".into(),
+            bullets: vec!["Built apps in JavaScript".into()],
+            ..Default::default()
+        });
+        p.target.description = "Krav:
+• Erfaring med Java
+• Gode norskkunnskaper".into();
+        let s = sheet(&p, today());
+        let gaps: Vec<&str> = s.part(Part::Gaps).map(|i| i.subject.as_str()).collect();
+        assert!(gaps.contains(&"Erfaring med Java"), "{gaps:?}");
+        assert!(gaps.contains(&"Gode norskkunnskaper"), "{gaps:?}");
     }
 
     #[test]

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} nuk gjeti modele për këtë çelës. Kontrolloni që çelësi i përket këtij shërbimi, ose zgjidhni një shërbim tjetër.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} e ndërpreu përgjigjen para se të përfundonte. Provoni përsëri.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Përgjigjja nga {a} u bë shumë e gjatë dhe u pre. Provoni përsëri me tekst më të shkurtër, ose zgjidhni një model tjetër.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Përkthimit nga {a} i mungonin pjesë të CV-së. Provoni përsëri, ose zgjidhni një model tjetër."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Përkthimit nga {a} i mungonin pjesë të CV-së. Provoni përsëri, ose zgjidhni një model tjetër.",
+  "Slett alle notater …": "Fshi të gjitha shënimet …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Të fshihen shënimet për çdo CV dhe punë? Kjo nuk mund të zhbëhet.",
+  "Slett alle": "Fshi të gjitha"
  }
 }

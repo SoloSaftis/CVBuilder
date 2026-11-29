@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ለዚህ ቁልፍ ምንም ሞዴሎች አላገኘም። ቁልፉ የዚህ አገልግሎት መሆኑን ያረጋግጡ፣ ወይም ሌላ አገልግሎት ይምረጡ።",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} መልሱን ሳይጨርስ አቋርጧል። እንደገና ይሞክሩ።",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "ከ{a} የመጣው መልስ በጣም ረዝሞ ተቆርጧል። በአጭር ጽሑፍ እንደገና ይሞክሩ፣ ወይም ሌላ ሞዴል ይምረጡ።",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ከ{a} የመጣው ትርጉም የሲቪውን ክፍሎች ዘሏል። እንደገና ይሞክሩ፣ ወይም ሌላ ሞዴል ይምረጡ።"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ከ{a} የመጣው ትርጉም የሲቪውን ክፍሎች ዘሏል። እንደገና ይሞክሩ፣ ወይም ሌላ ሞዴል ይምረጡ።",
+  "Slett alle notater …": "ሁሉንም ማስታወሻዎች ሰርዝ …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ለእያንዳንዱ ሲቪ እና ሥራ ማስታወሻዎችን ይሰረዙ? ይህ መመለስ አይቻልም።",
+  "Slett alle": "ሁሉንም ሰርዝ"
  }
 }

@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} neatrada nevienu modeli šai atslēgai. Pārbaudiet, vai atslēga pieder šim pakalpojumam, vai izvēlieties citu pakalpojumu.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} pārtrauca atbildi, pirms tā bija pabeigta. Mēģiniet vēlreiz.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} atbilde kļuva pārāk gara un tika nogriezta. Mēģiniet vēlreiz ar īsāku tekstu vai izvēlieties citu modeli.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} tulkojumā trūka CV daļu. Mēģiniet vēlreiz vai izvēlieties citu modeli."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} tulkojumā trūka CV daļu. Mēģiniet vēlreiz vai izvēlieties citu modeli.",
+  "Slett alle notater …": "Dzēst visas piezīmes …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Vai dzēst piezīmes visiem CV un darbiem? Šo nevar atsaukt.",
+  "Slett alle": "Dzēst visu"
  }
 }

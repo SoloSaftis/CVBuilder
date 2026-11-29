@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} இந்த விசைக்கு மாதிரிகள் எதையும் கண்டுபிடிக்கவில்லை. விசை இந்தச் சேவைக்குச் சொந்தமானதா என்று சரிபாருங்கள், அல்லது வேறு சேவையைத் தேர்ந்தெடுங்கள்.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} பதிலை முடிப்பதற்கு முன்பே நிறுத்திவிட்டது. மீண்டும் முயலுங்கள்.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} அளித்த பதில் மிக நீளமாகிவிட்டதால் வெட்டப்பட்டது. சுருக்கமான உரையுடன் மீண்டும் முயலுங்கள், அல்லது வேறு மாதிரியைத் தேர்ந்தெடுங்கள்.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} அளித்த மொழிபெயர்ப்பில் CV-யின் சில பகுதிகள் விடுபட்டன. மீண்டும் முயலுங்கள், அல்லது வேறு மாதிரியைத் தேர்ந்தெடுங்கள்."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} அளித்த மொழிபெயர்ப்பில் CV-யின் சில பகுதிகள் விடுபட்டன. மீண்டும் முயலுங்கள், அல்லது வேறு மாதிரியைத் தேர்ந்தெடுங்கள்.",
+  "Slett alle notater …": "எல்லா குறிப்புகளையும் நீக்கு …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ஒவ்வொரு CV மற்றும் வேலைக்கான குறிப்புகளை நீக்கவா? இதைச் செயல்தவிர்க்க முடியாது.",
+  "Slett alle": "அனைத்தையும் நீக்கு"
  }
 }

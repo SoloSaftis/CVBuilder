@@ -1514,6 +1514,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "ഈ കീയ്ക്ക് {a} മോഡലുകളൊന്നും കണ്ടെത്തിയില്ല. കീ ഈ സേവനത്തിന്റേതാണോ എന്ന് പരിശോധിക്കുക, അല്ലെങ്കിൽ മറ്റൊരു സേവനം തിരഞ്ഞെടുക്കുക.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} മറുപടി പൂർത്തിയാകുന്നതിന് മുമ്പ് നിർത്തി. വീണ്ടും ശ്രമിക്കുക.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a}-ൽ നിന്നുള്ള മറുപടി വളരെ നീണ്ടുപോയതിനാൽ മുറിച്ചുകളഞ്ഞു. ചെറിയ ടെക്സ്റ്റുമായി വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ മറ്റൊരു മോഡൽ തിരഞ്ഞെടുക്കുക.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-ന്റെ വിവർത്തനത്തിൽ സിവിയുടെ ചില ഭാഗങ്ങൾ വിട്ടുപോയി. വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ മറ്റൊരു മോഡൽ തിരഞ്ഞെടുക്കുക."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-ന്റെ വിവർത്തനത്തിൽ സിവിയുടെ ചില ഭാഗങ്ങൾ വിട്ടുപോയി. വീണ്ടും ശ്രമിക്കുക, അല്ലെങ്കിൽ മറ്റൊരു മോഡൽ തിരഞ്ഞെടുക്കുക.",
+  "Slett alle notater …": "എല്ലാ കുറിപ്പുകളും ഇല്ലാതാക്കുക …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "എല്ലാ CV-കളുടെയും ജോലികളുടെയും കുറിപ്പുകൾ ഇല്ലാതാക്കണോ? ഇത് പഴയപടിയാക്കാൻ കഴിയില്ല.",
+  "Slett alle": "എല്ലാം ഇല്ലാതാക്കുക"
  }
 }
