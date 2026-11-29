@@ -169,6 +169,7 @@ impl CvApp {
         // card is marked when it comes first.
         let first = self.ad_compact() && self.project.candidate.name.trim().is_empty();
         let card = if first { theme::card(ui).stroke(Stroke::new(1.5, t.accent)) } else { theme::card(ui) };
+        let mut use_title = false;
         card.show(ui, |ui| {
             ui.set_width(ui.available_width());
             theme::section_title(ui, i18n::t("Kontaktinformasjon"));
@@ -183,8 +184,12 @@ impl CvApp {
                     *changed |= field(ui, i18n::t("Fullt navn"), i18n::t("Navnet ditt slik du vil bli tiltalt. Det står øverst i CV-en."), &mut c.name);
                     *changed |=
                         field(ui, i18n::t("Faglig overskrift · bruk stillingens ord"), i18n::t("Bruk gjerne stillingstittelen fra annonsen – rekrutterere og ATS ser etter den."), &mut c.headline);
+                    use_title |= ad_title_offer(ui, &self.project);
                 });
             });
+            if use_title {
+                self.use_ad_title();
+            }
             if let Some(original) = self.reference.as_ref().map(|r| r.candidate.headline.clone()) {
                 reference_hint(ui, &original);
             }
@@ -877,6 +882,30 @@ fn sub_card(ui: &mut egui::Ui, t: &Tokens, body: impl FnOnce(&mut egui::Ui)) {
         body(ui);
     });
     ui.add_space(6.0);
+}
+
+/// Under the headline (181): the ad's job title, when the headline does not show it yet, with
+/// «Bruk annonsens tittel». Returns whether it was clicked. The hint says the title is for the
+/// job applied for, never a job the person had.
+fn ad_title_offer(ui: &mut egui::Ui, project: &cv_core::Project) -> bool {
+    let Some((title, headline)) = cv_core::adtitle::offer(project) else {
+        return false;
+    };
+    let t = Tokens::get(ui.ctx());
+    let mut clicked = false;
+    egui::Frame::new().fill(t.accent_soft).corner_radius(CornerRadius::same(theme::R_SM)).inner_margin(Margin::symmetric(8, 6)).show(ui, |ui| {
+        ui.set_width(ui.available_width());
+        ui.horizontal_wrapped(|ui| {
+            ui.add(egui::Label::new(RichText::new(i18n::tf("Annonsen gjelder «{title}».", &[("title", &title)])).size(12.5).color(t.text)).wrap());
+            clicked = ui
+                .button(i18n::t("Bruk annonsens tittel"))
+                .on_hover_text(i18n::tf("Overskriften blir «{headline}». Du kan endre den etterpå, og Angre henter tilbake den gamle.", &[("headline", &headline)]))
+                .clicked();
+        });
+        ui.add(egui::Label::new(RichText::new(i18n::t("Tittelen gjelder jobben du søker. Skriv den aldri som en jobb du har hatt.")).size(11.5).color(t.dim)).wrap());
+    });
+    ui.add_space(2.0);
+    clicked
 }
 
 /// The text as it was before the language was switched, to translate from.

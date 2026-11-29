@@ -260,7 +260,7 @@ fn the_example_cv_has_no_false_alarms() {
     // The example leaves out one keyword on purpose, to show what a missing one looks like.
     assert_eq!(m.missing, vec!["ISY ProArc".to_string()], "{m:?}");
     assert_eq!(m.coverage, Some(89));
-    for text in ["Kontaktinformasjon står som vanlig tekst øverst", "Telefonnummeret har landskode", "LinkedIn-profil er oppgitt", "Overskriften speiler stillingen", "Ingen tomme moteord", "Ingen unødvendige personopplysninger", "Ingen uforklarte opphold over seks måneder", "Punktene starter med handling", "Punktene er korte nok til å skannes"] {
+    for text in ["Kontaktinformasjon står som vanlig tekst øverst", "Telefonnummeret har landskode", "LinkedIn-profil er oppgitt", "Overskriften bruker annonsens tittel", "Ingen tomme moteord", "Ingen unødvendige personopplysninger", "Ingen uforklarte opphold over seks måneder", "Punktene starter med handling", "Punktene er korte nok til å skannes"] {
         assert!(passes(&p, text), "{text}: {:?}", texts(&p, 1));
     }
 }

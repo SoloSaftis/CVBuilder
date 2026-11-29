@@ -39,6 +39,10 @@
   const options=String(keyword).split(/\s*\/\s*|\s*\|\s*/).map(normal).filter(Boolean);
   return options.some(option=>option.length<=3?new RegExp('(^| )'+escape(option)+'( |$)').test(haystack):new RegExp('(^| )'+escape(option)).test(haystack));
  }
+ // Whether the headline shows the ad's job title: every word of it, as a whole word, in any order
+ // (the Rust app's adtitle::shows_title). Small words and the letters of «m/w/d» need not be there.
+ const FILLERS=new Set(['og','and','und','och','i','in','of','for','til','av','the','a','an','en','et','ei','de','du','la','le','y','e','ja','für','m','w','d','f','h','x']);
+ function titleShown(headline,title){const head=normal(headline).split(' ').filter(Boolean);return normal(title).split(' ').filter(word=>word&&!FILLERS.has(word)).every(word=>head.includes(word));}
  function keywordMatch(data){
   data=shown(data);
   const haystack=normal(cvText(data)),keywords=[...new Set(data.target.keywords.map(item=>item.trim()).filter(Boolean))];
@@ -63,10 +67,12 @@
   check(Boolean(data.candidate.name&&data.candidate.email&&data.candidate.phone&&data.candidate.city),'Kontaktinformasjon står som vanlig tekst øverst','Kontaktinformasjon mangler','Fyll inn navn, e-post, telefon og by. Det står som vanlig tekst øverst i CV-en, ikke i topptekst eller bilde.');
   if(data.candidate.phone)check(/^\s*(\+|00)\d/.test(data.candidate.phone),'Telefonnummeret har landskode','Telefonnummeret mangler landskode','Skriv for eksempel +47 412 34 567. Utenlandske arbeidsgivere og søknadssystemer trenger landskoden.','info');
   check(Boolean(data.candidate.linkedin),'LinkedIn-profil er oppgitt','LinkedIn-profil mangler','Rekrutterere sjekker nesten alltid LinkedIn. Legg inn full adresse, og hold profilen lik CV-en.','info');
-  if(!headline)check(false,'','Faglig overskrift mangler','Skriv en kort linje under navnet, gjerne med stillingens egne ord: for eksempel «Sykepleier | Akuttmottak | Legemiddelhåndtering».');
-  else{const roleWords=role.split(' ').filter(item=>item.length>3);check(!role||roleWords.some(item=>headline.includes(item.slice(0,Math.max(4,item.length-3))))||data.target.keywords.some(item=>contains(headline,item)),'Overskriften speiler stillingen','Overskriften bruker ikke stillingens ord','La overskriften bruke stillingens tittel eller to–tre fagord fra annonsen, uten å late som du har tittelen fra før.');}
+  // With a job title to apply for, the title check below says the headline is missing.
+  if(!headline&&!role)check(false,'','Faglig overskrift mangler','Skriv en kort linje under navnet, gjerne med stillingens egne ord: for eksempel «Sykepleier | Akuttmottak | Legemiddelhåndtering».');
   const count=words(summary).length;
   check(count>=30&&count<=70,`Profilen har ${count} ord`,count?`Profilen har ${count} ord`:'Profiltekst mangler','Sikt mot 30–70 ord: hvem du er faglig, hva du kan best, og hva du vil bidra med i denne jobben.');
+  // The ad's job title (181), first among the ad's checks: recruiters filter on it first.
+  if(role){const title=words(data.target.role).join(' ');check(titleShown(data.candidate.headline,title),'Overskriften bruker annonsens tittel',headline?`Annonsen gjelder «${title}», men overskriften din sier «${words(data.candidate.headline).join(' ')}»`:`Annonsen gjelder «${title}», men CV-en har ingen overskrift ennå`,'Bruk annonsens tittel som overskrift for jobben du søker, aldri som tittel på en jobb du har hatt.');}
   const match=keywordMatch(data);
   if(match.coverage===null)check(false,'','Ingen fagord fra annonsen er lagt inn','Lim inn annonsen under «Stillingen» og trykk «Foreslå fagord». Søknadssystemer og rekrutterere leter etter annonsens egne ord.','info');
   else check(match.coverage>=70,`${match.found.length} av ${match.found.length+match.missing.length} fagord fra annonsen finnes i CV-en`,`Bare ${match.found.length} av ${match.found.length+match.missing.length} fagord fra annonsen finnes i CV-en`,'Mangler: '+match.missing.join(', ')+'. Bruk annonsens ordlyd der du faktisk har erfaringen. Legg aldri inn ord du ikke kan stå for.');
@@ -110,6 +116,6 @@
  function sortJobs(jobs){return [...jobs].sort((a,b)=>(b.end??'9999-99').localeCompare(a.end??'9999-99')||b.start.localeCompare(a.start));}
  function sortEducation(items){return [...items].sort((a,b)=>b.end.localeCompare(a.end));}
  function sortCertifications(items){return [...items].sort((a,b)=>(b.year||'0').localeCompare(a.year||'0'));}
- const api={suggestKeywords,keywordMatch,audit,gaps,plainText,period,groupSkills,sortJobs,sortEducation,sortCertifications,normal};
+ const api={suggestKeywords,keywordMatch,audit,gaps,plainText,period,groupSkills,sortJobs,sortEducation,sortCertifications,normal,titleShown};
  root.CVRecruiter=api;if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof globalThis!=='undefined'?globalThis:this);

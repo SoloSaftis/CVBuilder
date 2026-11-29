@@ -27,9 +27,11 @@ pub mod step {
     pub const AI_UNDO: &str = "angre i AI-panelet";
     /// A spelling suggestion put in everywhere (the spell check in the checklist).
     pub const SPELLING: &str = "rett skrivefeil";
+    /// «Bruk annonsens tittel»: the ad's job title put in the headline (181).
+    pub const AD_TITLE: &str = "bruk annonsens tittel";
 
     #[cfg(test)]
-    pub const ALL: [&str; 13] = [NEW, EXAMPLE, OPEN, IMPORT, AD, LANGUAGE, DELETE_JOB, DELETE_SECTION, SHOW_ALL, AI, AI_APP, AI_UNDO, SPELLING];
+    pub const ALL: [&str; 14] = [NEW, EXAMPLE, OPEN, IMPORT, AD, LANGUAGE, DELETE_JOB, DELETE_SECTION, SHOW_ALL, AI, AI_APP, AI_UNDO, SPELLING, AD_TITLE];
 }
 
 /// One big change: the state on the other side of it, and what the change is called.
