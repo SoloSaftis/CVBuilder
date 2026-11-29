@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Tikai ja serveris prasa atslēgu. Ollama un LM Studio to neprasa.",
   "Kobler til serveren og henter modellene den har": "Pieslēdzas serverim un iegūst tā modeļus",
   "Skriv en adresse som begynner med http": "Ievadiet adresi, kas sākas ar http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Adresē nedrīkst būt lietotājvārds vai parole. Noņemiet vārdu un paroli pirms @, un, ja serverim vajag atslēgu, ierakstiet to atslēgas laukā.",
   "Slå av den lokale modellen i CVBuilder": "Izslēgt lokālo modeli CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI izlasa visu CV un aizpilda visas daļas. Teksts tiek sūtīts AI pakalpojumam.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Tiek nolasīts šajā datorā, un nekas netiek sūtīts. Pārbaudiet rezultātu; tas, ko nevarēja izvietot, tiek parādīts beigās.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} neatrada nevienu modeli šai atslēgai. Pārbaudiet, vai atslēga pieder šim pakalpojumam, vai izvēlieties citu pakalpojumu.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} pārtrauca atbildi, pirms tā bija pabeigta. Mēģiniet vēlreiz.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} atbilde kļuva pārāk gara un tika nogriezta. Mēģiniet vēlreiz ar īsāku tekstu vai izvēlieties citu modeli.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} tulkojumā trūka CV daļu. Mēģiniet vēlreiz vai izvēlieties citu modeli."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} tulkojumā trūka CV daļu. Mēģiniet vēlreiz vai izvēlieties citu modeli.",
+  "Slett alle notater …": "Dzēst visas piezīmes …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Vai dzēst piezīmes visiem CV un darbiem? Šo nevar atsaukt.",
+  "Slett alle": "Dzēst visu"
  }
 }

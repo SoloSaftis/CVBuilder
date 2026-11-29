@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Только если сервер требует ключ. Ollama и LM Studio не требуют.",
   "Kobler til serveren og henter modellene den har": "Подключается к серверу и загружает его модели",
   "Skriv en adresse som begynner med http": "Введите адрес, начинающийся с http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Адрес не может содержать имя пользователя или пароль. Удалите имя и пароль перед @, а ключ введите в поле ключа, если сервер его требует.",
   "Slå av den lokale modellen i CVBuilder": "Отключить локальную модель в CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "ИИ читает всё резюме и заполняет все части. Текст отправляется в ИИ-сервис.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Читается на этом компьютере, ничего не отправляется. Проверьте результат; то, что не удалось разместить, будет показано в конце.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "В {a} не найдено моделей для этого ключа. Проверьте, что ключ относится к этому сервису, или выберите другой сервис.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Ответ от {a} оборвался до завершения. Попробуйте ещё раз.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Ответ от {a} оказался слишком длинным и был обрезан. Попробуйте ещё раз с более коротким текстом или выберите другую модель.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "В переводе от {a} не хватало частей резюме. Попробуйте ещё раз или выберите другую модель."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "В переводе от {a} не хватало частей резюме. Попробуйте ещё раз или выберите другую модель.",
+  "Slett alle notater …": "Удалить все заметки …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Удалить заметки для всех резюме и вакансий? Это нельзя отменить.",
+  "Slett alle": "Удалить все"
  }
 }

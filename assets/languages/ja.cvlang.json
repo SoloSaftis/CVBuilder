@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "サーバーがキーを必要とする場合のみ。Ollama と LM Studio は不要です。",
   "Kobler til serveren og henter modellene den har": "サーバーに接続し、利用可能なモデルを取得します",
   "Skriv en adresse som begynner med http": "http で始まるアドレスを入力してください",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "アドレスにユーザー名やパスワードを含めることはできません。@ の前の名前とパスワードを削除し、サーバーがキーを必要とする場合はキーの欄に入力してください。",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder でローカルモデルをオフにします",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI が履歴書全体を読み、すべての項目を入力します。テキストは AI サービスに送信されます。",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "このコンピューターで読み取り、何も送信しません。結果を確認してください。配置できなかった部分は最後に表示されます。",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} でこのキーに対応するモデルが見つかりませんでした。キーがこのサービスのものか確認するか、別のサービスを選んでください。",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} が回答を最後まで返さずに中断しました。もう一度試してください。",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} からの回答が長くなりすぎたため、途中で切れました。もっと短いテキストでもう一度試すか、別のモデルを選んでください。",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} による翻訳で履歴書の一部が抜けていました。もう一度試すか、別のモデルを選んでください。"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} による翻訳で履歴書の一部が抜けていました。もう一度試すか、別のモデルを選んでください。",
+  "Slett alle notater …": "すべてのメモを削除 …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "すべての履歴書と求人のメモを削除しますか？この操作は元に戻せません。",
+  "Slett alle": "すべて削除"
  }
 }

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Só se o servidor require unha chave. Ollama e LM Studio non a requiren.",
   "Kobler til serveren og henter modellene den har": "Conecta co servidor e obtén os modelos que ten",
   "Skriv en adresse som begynner med http": "Escribe un enderezo que comece por http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "O enderezo non pode conter un nome de usuario nin un contrasinal. Quita o nome e o contrasinal antes da @ e escribe a chave no campo da chave se o servidor a precisa.",
   "Slå av den lokale modellen i CVBuilder": "Desactivar o modelo local en CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "A IA le todo o CV e enche todas as partes. O texto envíase ao servizo de IA.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Lese neste ordenador e non se envía nada. Revisa o resultado; o que non se puido colocar móstrase ao final.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} non atopou ningún modelo para esta clave. Comproba que a clave pertence a este servizo, ou escolle outro servizo.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} interrompeu a resposta antes de que estivese rematada. Téntao de novo.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "A resposta de {a} foi demasiado longa e cortouse. Téntao de novo cun texto máis curto ou escolle outro modelo.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Á tradución de {a} faltáronlle partes do CV. Téntao de novo ou escolle outro modelo."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Á tradución de {a} faltáronlle partes do CV. Téntao de novo ou escolle outro modelo.",
+  "Slett alle notater …": "Eliminar todas as notas …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Eliminar as notas de cada CV e traballo? Non se pode desfacer.",
+  "Slett alle": "Eliminar todo"
  }
 }

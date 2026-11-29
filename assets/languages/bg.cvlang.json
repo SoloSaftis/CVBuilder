@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Само ако сървърът изисква ключ. Ollama и LM Studio не изискват.",
   "Kobler til serveren og henter modellene den har": "Свързва се със сървъра и взема моделите му",
   "Skriv en adresse som begynner med http": "Въведете адрес, който започва с http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Адресът не може да съдържа потребителско име или парола. Премахнете името и паролата преди @ и въведете ключа в полето за ключ, ако сървърът изисква такъв.",
   "Slå av den lokale modellen i CVBuilder": "Изключете локалния модел в CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI чете цялото CV и попълва всички части. Текстът се изпраща до AI услугата.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Чете се на този компютър и нищо не се изпраща. Проверете резултата; това, което не може да се постави, се показва накрая.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} не намери модели за този ключ. Проверете дали ключът е за тази услуга, или изберете друга услуга.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} прекъсна отговора, преди да е завършен. Опитайте отново.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Отговорът от {a} стана твърде дълъг и беше отрязан. Опитайте отново с по-кратък текст или изберете друг модел.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "В превода от {a} липсваха части от CV-то. Опитайте отново или изберете друг модел."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "В превода от {a} липсваха части от CV-то. Опитайте отново или изберете друг модел.",
+  "Slett alle notater …": "Изтриване на всички бележки …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Да се изтрият ли бележките за всяко CV и всяка работа? Това не може да бъде отменено.",
+  "Slett alle": "Изтрий всички"
  }
 }

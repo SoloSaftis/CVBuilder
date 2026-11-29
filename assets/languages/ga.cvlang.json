@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Ach amháin má theastaíonn eochair ón bhfreastalaí. Ní theastaíonn ó Ollama ná LM Studio.",
   "Kobler til serveren og henter modellene den har": "Ceanglaíonn sé leis an bhfreastalaí agus faigheann sé na samhlacha atá aige",
   "Skriv en adresse som begynner med http": "Cuir isteach seoladh a thosaíonn le http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Ní féidir ainm úsáideora ná pasfhocal a bheith sa seoladh. Bain an t-ainm agus an pasfhocal roimh an @, agus cuir an eochair sa réimse eochrach má tá ceann ag teastáil ón bhfreastalaí.",
   "Slå av den lokale modellen i CVBuilder": "Múch an tsamhail áitiúil in CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Léann an AI an CV ar fad agus líonann sé gach cuid. Seoltar an téacs chuig an tseirbhís AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Léitear é ar an ríomhaire seo, agus ní sheoltar aon rud. Seiceáil an toradh; taispeántar ar deireadh aon rud nárbh fhéidir a chur in áit.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Níor aimsigh {a} aon samhail don eochair seo. Seiceáil gur leis an tseirbhís seo an eochair, nó roghnaigh seirbhís eile.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Stop {a} an freagra sula raibh sé críochnaithe. Bain triail eile as.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Bhí an freagra ó {a} rófhada agus gearradh as é. Bain triail eile as le téacs níos giorra, nó roghnaigh samhail eile.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "D’fhág an t-aistriúchán ó {a} codanna den CV ar lár. Bain triail eile as, nó roghnaigh samhail eile."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "D’fhág an t-aistriúchán ó {a} codanna den CV ar lár. Bain triail eile as, nó roghnaigh samhail eile.",
+  "Slett alle notater …": "Scrios gach nóta …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Scrios na nótaí do gach CV agus post? Ní féidir é seo a chealú.",
+  "Slett alle": "Scrios uile"
  }
 }

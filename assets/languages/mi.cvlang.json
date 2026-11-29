@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Mēnā anake ka hiahia te tūmau i tētahi kī. Kāore a Ollama me LM Studio e hiahia.",
   "Kobler til serveren og henter modellene den har": "Ka hono ki te tūmau, ka tiki i ōna tauira",
   "Skriv en adresse som begynner med http": "Tuhia he wāhitau ka tīmata ki te http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Kāore e taea he ingoa kaiwhakamahi, he kupuhipa rānei i roto i te wāhitau. Tangohia te ingoa me te kupuhipa i mua i te @, ā, whakauruhia te kī ki te āpure kī mēnā e hiahia ana te tūmau ki tētahi.",
   "Slå av den lokale modellen i CVBuilder": "Whakaweto i te tauira ā-rohe i CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Ka pānui te AI i te CV katoa, ka whakakī i ia wāhanga. Ka tukuna te kuputuhi ki te ratonga AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Ka pānuitia ki tēnei rorohiko, ā, kāore he mea e tukuna. Arowhaitia te hua; ka whakaaturia i te mutunga ngā mea kāore i taea te whakanoho.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Kāore he tauira i kitea e {a} mō tēnei kī. Tirohia mēnā nō tēnei ratonga te kī, kōwhiria rānei tētahi atu ratonga.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "I whakamutua e {a} te whakautu i mua i tōna otinga. Whakamātau anō.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "I roa rawa te whakautu a {a}, ā, i tapahia. Whakamātau anō me te kuputuhi poto ake, kōwhiria rānei tētahi atu tauira.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "I mahue ētahi wāhanga o te CV i te whakawhitinga reo a {a}. Whakamātau anō, kōwhiria rānei tētahi atu tauira."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "I mahue ētahi wāhanga o te CV i te whakawhitinga reo a {a}. Whakamātau anō, kōwhiria rānei tētahi atu tauira.",
+  "Slett alle notater …": "Mukua ngā tuhipoka katoa …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Mukua ngā tuhipoka mō ia CV me ia mahi? Kāore e taea te whakahoki.",
+  "Slett alle": "Mukua katoa"
  }
 }

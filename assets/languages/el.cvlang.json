@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Μόνο αν ο διακομιστής απαιτεί κλειδί. Τα Ollama και LM Studio δεν απαιτούν.",
   "Kobler til serveren og henter modellene den har": "Συνδέεται στον διακομιστή και φέρνει τα μοντέλα του",
   "Skriv en adresse som begynner med http": "Εισαγάγετε μια διεύθυνση που ξεκινά με http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Η διεύθυνση δεν μπορεί να περιέχει όνομα χρήστη ή κωδικό πρόσβασης. Αφαιρέστε το όνομα και τον κωδικό πριν από το @ και βάλτε το κλειδί στο πεδίο του κλειδιού, αν ο διακομιστής χρειάζεται κλειδί.",
   "Slå av den lokale modellen i CVBuilder": "Απενεργοποίηση του τοπικού μοντέλου στο CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Το AI διαβάζει ολόκληρο το βιογραφικό και συμπληρώνει όλα τα τμήματα. Το κείμενο αποστέλλεται στην υπηρεσία AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Διαβάζεται σε αυτόν τον υπολογιστή και δεν αποστέλλεται τίποτα. Ελέγξτε το αποτέλεσμα· ό,τι δεν τοποθετήθηκε εμφανίζεται στο τέλος.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Το {a} δεν βρήκε μοντέλα για αυτό το κλειδί. Ελέγξτε ότι το κλειδί ανήκει σε αυτή την υπηρεσία ή επιλέξτε άλλη υπηρεσία.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Το {a} διέκοψε την απάντηση πριν ολοκληρωθεί. Δοκιμάστε ξανά.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Η απάντηση από το {a} έγινε πολύ μεγάλη και κόπηκε. Δοκιμάστε ξανά με πιο σύντομο κείμενο ή επιλέξτε άλλο μοντέλο.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Από τη μετάφραση του {a} έλειπαν τμήματα του βιογραφικού. Δοκιμάστε ξανά ή επιλέξτε άλλο μοντέλο."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Από τη μετάφραση του {a} έλειπαν τμήματα του βιογραφικού. Δοκιμάστε ξανά ή επιλέξτε άλλο μοντέλο.",
+  "Slett alle notater …": "Διαγραφή όλων των σημειώσεων …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Να διαγραφούν οι σημειώσεις για κάθε βιογραφικό και θέση; Δεν μπορεί να αναιρεθεί.",
+  "Slett alle": "Διαγραφή όλων"
  }
 }

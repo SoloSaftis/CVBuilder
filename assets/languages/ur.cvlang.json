@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "صرف اگر سرور کلید مانگے۔ Ollama اور LM Studio نہیں مانگتے۔",
   "Kobler til serveren og henter modellene den har": "سرور سے جڑتا ہے اور اس کے ماڈلز حاصل کرتا ہے",
   "Skriv en adresse som begynner med http": "ایسا پتہ لکھیں جو http سے شروع ہو",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "پتے میں صارف نام یا پاس ورڈ نہیں ہو سکتا۔ @ سے پہلے کا نام اور پاس ورڈ ہٹا دیں، اور اگر سرور کو کلید چاہیے تو کلید کو کلید کے خانے میں لکھیں۔",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder میں مقامی ماڈل بند کریں",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI پوری سی وی پڑھ کر تمام حصے بھرتا ہے۔ متن AI سروس کو بھیجا جاتا ہے۔",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "اسی کمپیوٹر پر پڑھی جاتی ہے، اور کچھ نہیں بھیجا جاتا۔ نتیجہ جانچیں؛ جو کچھ رکھا نہ جا سکا وہ آخر میں دکھایا جاتا ہے۔",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} کو اس کلید کے لیے کوئی ماڈل نہیں ملا۔ دیکھیں کہ کلید اسی سروس کی ہے، یا کوئی اور سروس منتخب کریں۔",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} نے جواب مکمل ہونے سے پہلے ہی روک دیا۔ دوبارہ کوشش کریں۔",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} کا جواب بہت لمبا ہو گیا اور کاٹ دیا گیا۔ چھوٹے متن کے ساتھ دوبارہ کوشش کریں، یا کوئی اور ماڈل منتخب کریں۔",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} کے ترجمے میں سی وی کے کچھ حصے غائب تھے۔ دوبارہ کوشش کریں، یا کوئی اور ماڈل منتخب کریں۔"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} کے ترجمے میں سی وی کے کچھ حصے غائب تھے۔ دوبارہ کوشش کریں، یا کوئی اور ماڈل منتخب کریں۔",
+  "Slett alle notater …": "تمام نوٹس حذف کریں …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ہر سی وی اور ملازمت کے نوٹس حذف کریں؟ اسے واپس نہیں کیا جا سکتا۔",
+  "Slett alle": "سب حذف کریں"
  }
 }

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Alleen als de server een sleutel vereist. Ollama en LM Studio doen dat niet.",
   "Kobler til serveren og henter modellene den har": "Maakt verbinding met de server en haalt de beschikbare modellen op",
   "Skriv en adresse som begynner med http": "Voer een adres in dat met http begint",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Het adres mag geen gebruikersnaam of wachtwoord bevatten. Haal de naam en het wachtwoord vóór de @ weg en zet de sleutel in het sleutelveld als de server er een nodig heeft.",
   "Slå av den lokale modellen i CVBuilder": "Het lokale model in CVBuilder uitschakelen",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "De AI leest het hele cv en vult alle onderdelen in. De tekst wordt naar de AI-dienst gestuurd.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Wordt op deze computer gelezen en er wordt niets verstuurd. Controleer het resultaat; wat niet geplaatst kon worden, staat aan het eind.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} vond geen modellen voor deze sleutel. Controleer of de sleutel bij deze dienst hoort, of kies een andere dienst.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} brak het antwoord af voordat het klaar was. Probeer het opnieuw.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Het antwoord van {a} werd te lang en is afgekapt. Probeer het opnieuw met kortere tekst, of kies een ander model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "De vertaling van {a} liet delen van het cv weg. Probeer het opnieuw, of kies een ander model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "De vertaling van {a} liet delen van het cv weg. Probeer het opnieuw, of kies een ander model.",
+  "Slett alle notater …": "Alle notities verwijderen …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "De notities voor elk cv en elke baan verwijderen? Dit kan niet ongedaan worden gemaakt.",
+  "Slett alle": "Alles verwijderen"
  }
 }

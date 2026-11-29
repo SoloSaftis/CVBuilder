@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Dìreach ma dh’iarras am frithealaiche iuchair. Chan iarr Ollama no LM Studio i.",
   "Kobler til serveren og henter modellene den har": "Ceanglaidh e ris an fhrithealaiche is gheibh e na modailean a th’ aige",
   "Skriv en adresse som begynner med http": "Cuir a-steach seòladh a thòisicheas le http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Chan fhaod ainm-cleachdaiche no facal-faire a bhith san t-seòladh. Thoir air falbh an t-ainm agus am facal-faire ron @, agus cuir an iuchair ann an raon na h-iuchrach ma tha feum aig an fhrithealaiche air tè.",
   "Slå av den lokale modellen i CVBuilder": "Cuir am modail ionadail dheth ann an CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Leughaidh an AI an CV gu lèir is lìonaidh e gach pàirt. Thèid an teacsa a chur gu seirbheis an AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Air a leughadh air a’ choimpiutair seo, is cha tèid dad a chur. Sgrùd an toradh; chithear rud sam bith nach b’ urrainnear àite a lorg dha aig a’ cheann thall.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Cha do lorg {a} modail sam bith airson na h-iuchrach seo. Dèan cinnteach gur ann leis an t-seirbheis seo a tha an iuchair, no tagh seirbheis eile.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Stad {a} am freagairt mus robh e deiseil. Feuch ris a-rithist.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Bha am freagairt o {a} ro fhada agus chaidh a ghearradh goirid. Feuch ris a-rithist le teacsa nas giorra, no tagh modail eile.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Dh’fhàg an t-eadar-theangachadh o {a} pàirtean dhen CV às. Feuch ris a-rithist, no tagh modail eile."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Dh’fhàg an t-eadar-theangachadh o {a} pàirtean dhen CV às. Feuch ris a-rithist, no tagh modail eile.",
+  "Slett alle notater …": "Sguab às a h-uile nòta …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "A bheil thu airson na notaichean airson gach CV agus obair a sguabadh às? Chan urrainn dhut seo a neo-dhèanamh.",
+  "Slett alle": "Sguab às na h-uile"
  }
 }

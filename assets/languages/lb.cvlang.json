@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Nëmmen, wann de Server e Schlëssel verlaangt. Ollama an LM Studio maachen dat net.",
   "Kobler til serveren og henter modellene den har": "Verbënnt mam Server an hëlt d'Modeller, déi en huet",
   "Skriv en adresse som begynner med http": "Gëff eng Adress an, déi mat http ufänkt",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "D'Adress däerf kee Benotzernumm a kee Passwuert enthalen. Huelt den Numm an d'Passwuert virum @ ewech, a schreift de Schlëssel an d'Schlësselfeld, wann de Server een brauch.",
   "Slå av den lokale modellen i CVBuilder": "De lokale Modell an CVBuilder ausschalten",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "D'KI liest de ganze CV a fëllt all Deeler aus. Den Text gëtt un de KI-Service geschéckt.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Gëtt op dësem Computer gelies, an näischt gëtt geschéckt. Kontrolléier d'Resultat; wat net zougeuerdent konnt ginn, gëtt um Enn gewisen.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} huet keng Modeller fir dëse Schlëssel fonnt. Kuck no, ob de Schlëssel zu dësem Service gehéiert, oder wiel en anere Service.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} huet d'Äntwert ofgebrach, ier se fäerdeg war. Probéier et nach eng Kéier.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "D'Äntwert vun {a} gouf ze laang a gouf ofgeschnidden. Probéier et nach eng Kéier mat méi kuerzem Text, oder wiel en anere Modell.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "D'Iwwersetzung vun {a} huet Deeler vum CV ausgelooss. Probéier et nach eng Kéier, oder wiel en anere Modell."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "D'Iwwersetzung vun {a} huet Deeler vum CV ausgelooss. Probéier et nach eng Kéier, oder wiel en anere Modell.",
+  "Slett alle notater …": "All Notize läschen …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "D'Notize fir all CV a Plaz läschen? Dat kann net réckgängeg gemaach ginn.",
+  "Slett alle": "Alles läschen"
  }
 }

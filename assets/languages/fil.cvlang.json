@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Kung humihingi lang ng key ang server. Hindi humihingi ang Ollama at LM Studio.",
   "Kobler til serveren og henter modellene den har": "Kumokonekta sa server at kinukuha ang mga modelo nito",
   "Skriv en adresse som begynner med http": "Maglagay ng address na nagsisimula sa http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Hindi puwedeng may user name o password ang address. Alisin ang pangalan at password bago ang @, at ilagay ang key sa field ng key kung kailangan ito ng server.",
   "Slå av den lokale modellen i CVBuilder": "I-off ang lokal na modelo sa CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Binabasa ng AI ang buong CV at pinupunan ang bawat bahagi. Ipinapadala ang text sa AI service.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Binabasa sa computer na ito, at walang ipinapadala. Suriin ang resulta; ipinapakita sa dulo ang anumang hindi mailagay.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Walang nakitang model ang {a} para sa key na ito. Tiyaking para sa service na ito ang key, o pumili ng ibang service.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Itinigil ng {a} ang sagot bago ito natapos. Subukan ulit.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Masyadong humaba ang sagot mula sa {a} kaya pinutol ito. Subukan ulit gamit ang mas maikling teksto, o pumili ng ibang modelo.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "May mga bahagi ng CV na nawala sa pagsasalin ng {a}. Subukan ulit, o pumili ng ibang modelo."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "May mga bahagi ng CV na nawala sa pagsasalin ng {a}. Subukan ulit, o pumili ng ibang modelo.",
+  "Slett alle notater …": "Burahin ang lahat ng tala …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Burahin ang mga tala para sa bawat CV at trabaho? Hindi na ito maibabalik.",
+  "Slett alle": "Burahin lahat"
  }
 }

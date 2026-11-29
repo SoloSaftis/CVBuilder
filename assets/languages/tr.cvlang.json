@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Yalnızca sunucu anahtar gerektiriyorsa. Ollama ve LM Studio gerektirmez.",
   "Kobler til serveren og henter modellene den har": "Sunucuya bağlanır ve sahip olduğu modelleri getirir",
   "Skriv en adresse som begynner med http": "http ile başlayan bir adres girin",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Adres kullanıcı adı veya parola içeremez. @ işaretinden önceki adı ve parolayı silin; sunucu anahtar istiyorsa anahtarı anahtar alanına yazın.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder'daki yerel modeli kapat",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI özgeçmişin tamamını okur ve her bölümü doldurur. Metin AI hizmetine gönderilir.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Bu bilgisayarda okunur ve hiçbir şey gönderilmez. Sonucu kontrol edin; yerleştirilemeyenler en sonda gösterilir.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} bu anahtar için model bulamadı. Anahtarın bu hizmete ait olduğunu kontrol edin ya da başka bir hizmet seçin.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} yanıtı bitmeden kesti. Yeniden deneyin.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} hizmetinden gelen yanıt çok uzun olduğu için kesildi. Daha kısa bir metinle yeniden deneyin veya başka bir model seçin.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} hizmetinden gelen çeviride özgeçmişin bazı bölümleri eksikti. Yeniden deneyin veya başka bir model seçin."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} hizmetinden gelen çeviride özgeçmişin bazı bölümleri eksikti. Yeniden deneyin veya başka bir model seçin.",
+  "Slett alle notater …": "Tüm notları sil …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Her özgeçmiş ve iş için notlar silinsin mi? Bu geri alınamaz.",
+  "Slett alle": "Tümünü sil"
  }
 }

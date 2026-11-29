@@ -1273,6 +1273,33 @@ fn ai_asks_before_the_cv_leaves() {
     assert!(has_label(&h, "La AI-en legge det inn (sendes til OpenAI)"));
 }
 
+/// A user name or password in a local server's address (169): «Test og koble til» refuses it
+/// before anything is sent, and an address an older version saved with one never reaches a
+/// request, a notice or the settings with the password in it.
+#[test]
+#[ignore = "slow: part of the ui_qa run"]
+fn a_password_in_the_ai_address_is_refused_and_never_kept() {
+    private_data_folder("no");
+    i18n::set(i18n::Lang::No);
+    let mut h = harness(Vec2::new(1440.0, 900.0), with_local);
+    let app = h.state_mut();
+    app.ai.local_url = "http://kari:hemmelig@localhost:11434/v1".into();
+    app.test_local_address();
+    assert!(app.ai.inbox.is_none() && app.ai.busy.is_none(), "an address with a password was tried");
+    assert!(app.ai.note.starts_with("Adressen kan ikke ha brukernavn eller passord"), "{}", app.ai.note);
+    assert!(!app.settings.local_url.contains("hemmelig"));
+    // An address that does not parse is refused too, without showing it back.
+    app.ai.local_url = "http://".into();
+    app.test_local_address();
+    assert!(app.ai.inbox.is_none() && app.ai.note == "Skriv en adresse som begynner med http", "{}", app.ai.note);
+    // Saved by an older version: the password is dropped before the address is used or shown.
+    app.settings.local_url = "http://kari:hemmelig@192.168.1.20:11434/v1".into();
+    let (endpoint, _) = app.ai_endpoint().expect("endpoint");
+    assert_eq!(endpoint.base_url, "http://192.168.1.20:11434/v1");
+    let (_, notice) = app.ai_notice(cv_ai::cost::Work::Chat, 0).expect("notice");
+    assert!(notice.contains("192.168.1.20") && !notice.contains("hemmelig") && !notice.contains("kari"), "{notice}");
+}
+
 /// Hiding (041): the eye takes an item out of this CV and «Vis alt igjen» brings it back; a
 /// tailored copy is saved next to the full CV, which stays as it was, and knows where it is.
 #[test]

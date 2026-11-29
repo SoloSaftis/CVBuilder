@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Nur nötig, wenn der Server einen Schlüssel verlangt. Ollama und LM Studio tun das nicht.",
   "Kobler til serveren og henter modellene den har": "Verbindet sich mit dem Server und ruft dessen Modelle ab",
   "Skriv en adresse som begynner med http": "Geben Sie eine Adresse ein, die mit http beginnt",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Die Adresse darf keinen Benutzernamen und kein Passwort enthalten. Entfernen Sie Namen und Passwort vor dem @ und tragen Sie den Schlüssel in das Schlüsselfeld ein, falls der Server einen braucht.",
   "Slå av den lokale modellen i CVBuilder": "Das lokale Modell in CVBuilder ausschalten",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Die KI liest den ganzen Lebenslauf und füllt alle Teile aus. Der Text wird an den KI-Dienst gesendet.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Wird auf diesem Computer gelesen, nichts wird gesendet. Prüfen Sie das Ergebnis; was nicht zugeordnet werden konnte, wird am Ende gezeigt.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} hat für diesen Schlüssel keine Modelle gefunden. Prüfen Sie, ob der Schlüssel zu diesem Dienst gehört, oder wählen Sie einen anderen Dienst.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} hat die Antwort abgebrochen, bevor sie fertig war. Versuchen Sie es erneut.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Die Antwort von {a} wurde zu lang und wurde abgeschnitten. Versuchen Sie es mit kürzerem Text erneut oder wählen Sie ein anderes Modell.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "In der Übersetzung von {a} fehlten Teile des Lebenslaufs. Versuchen Sie es erneut oder wählen Sie ein anderes Modell."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "In der Übersetzung von {a} fehlten Teile des Lebenslaufs. Versuchen Sie es erneut oder wählen Sie ein anderes Modell.",
+  "Slett alle notater …": "Alle Notizen löschen …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Die Notizen für jeden Lebenslauf und jede Stelle löschen? Das lässt sich nicht rückgängig machen.",
+  "Slett alle": "Alle löschen"
  }
 }

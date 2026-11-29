@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Faqat server kalit talab qilsa. Ollama va LM Studio talab qilmaydi.",
   "Kobler til serveren og henter modellene den har": "Serverga ulanadi va undagi modellarni oladi",
   "Skriv en adresse som begynner med http": "http bilan boshlanadigan manzil kiriting",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Manzilda foydalanuvchi nomi yoki parol boʻlishi mumkin emas. @ belgisidan oldingi nom va parolni oʻchiring, server kalit talab qilsa, kalitni kalit maydoniga yozing.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder’da mahalliy modelni oʻchirish",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "SI butun rezyumeni oʻqiydi va barcha qismlarni toʻldiradi. Matn SI xizmatiga yuboriladi.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Shu kompyuterda oʻqiladi va hech narsa yuborilmaydi. Natijani tekshiring; joylashtirib boʻlmagan qism oxirida koʻrsatiladi.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} bu kalit uchun hech qanday model topmadi. Kalit shu xizmatga tegishli ekanini tekshiring yoki boshqa xizmatni tanlang.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} javobni tugatmasdan uzib qoʻydi. Qayta urinib koʻring.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} javobi juda uzun boʻlib ketdi va kesildi. Qisqaroq matn bilan qayta urinib koʻring yoki boshqa modelni tanlang.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} tarjimasida rezyumening baʼzi qismlari tushib qoldi. Qayta urinib koʻring yoki boshqa modelni tanlang."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} tarjimasida rezyumening baʼzi qismlari tushib qoldi. Qayta urinib koʻring yoki boshqa modelni tanlang.",
+  "Slett alle notater …": "Barcha qaydlarni oʻchirish …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Har bir rezyume va ish uchun qaydlar oʻchirilsinmi? Buni qaytarib boʻlmaydi.",
+  "Slett alle": "Hammasini oʻchirish"
  }
 }

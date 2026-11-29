@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Zerbitzariak gakoa eskatzen badu bakarrik. Ollama-k eta LM Studio-k ez dute eskatzen.",
   "Kobler til serveren og henter modellene den har": "Zerbitzarira konektatzen da eta dituen ereduak ekartzen ditu",
   "Skriv en adresse som begynner med http": "Idatzi http-rekin hasten den helbide bat",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Helbideak ezin du erabiltzaile-izenik edo pasahitzik izan. Kendu @ aurreko izena eta pasahitza, eta idatzi gakoa gakoaren eremuan zerbitzariak behar badu.",
   "Slå av den lokale modellen i CVBuilder": "Desaktibatu eredu lokala CVBuilder-en",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AAk CV osoa irakurtzen du eta zati guztiak betetzen ditu. Testua AA zerbitzura bidaltzen da.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Ordenagailu honetan irakurtzen da, eta ez da ezer bidaltzen. Egiaztatu emaitza; kokatu ezin izan dena amaieran erakusten da.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} zerbitzuak ez du eredurik aurkitu gako honetarako. Egiaztatu gakoa zerbitzu honetakoa dela, edo aukeratu beste zerbitzu bat.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} zerbitzuak erantzuna eten du amaitu aurretik. Saiatu berriro.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} zerbitzuaren erantzuna luzeegia izan da eta moztu egin da. Saiatu berriro testu laburragoarekin, edo aukeratu beste eredu bat.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} zerbitzuaren itzulpenean CVaren zatiak falta ziren. Saiatu berriro, edo aukeratu beste eredu bat."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} zerbitzuaren itzulpenean CVaren zatiak falta ziren. Saiatu berriro, edo aukeratu beste eredu bat.",
+  "Slett alle notater …": "Ezabatu ohar guztiak …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "CV eta lan guztien oharrak ezabatu nahi dituzu? Ezin da desegin.",
+  "Slett alle": "Ezabatu guztiak"
  }
 }

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Միայն եթե սերվերը բանալի է պահանջում։ Ollama-ն և LM Studio-ն չեն պահանջում։",
   "Kobler til serveren og henter modellene den har": "Միանում է սերվերին և բեռնում նրա մոդելները",
   "Skriv en adresse som begynner med http": "Մուտքագրեք http-ով սկսվող հասցե",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Հասցեն չի կարող պարունակել օգտանուն կամ գաղտնաբառ։ Հեռացրեք @-ից առաջ գտնվող անունն ու գաղտնաբառը, և եթե սերվերը բանալի է պահանջում, գրեք այն բանալու դաշտում։",
   "Slå av den lokale modellen i CVBuilder": "Անջատել տեղային մոդելը CVBuilder-ում",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI-ն կարդում է ամբողջ CV-ն և լրացնում բոլոր մասերը։ Տեքստն ուղարկվում է AI ծառայությանը։",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Կարդացվում է այս համակարգչում, և ոչինչ չի ուղարկվում։ Ստուգեք արդյունքը. այն, ինչ չհաջողվեց տեղավորել, ցուցադրվում է վերջում։",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a}-ն այս բանալու համար մոդելներ չգտավ։ Ստուգեք, որ բանալին պատկանում է այս ծառայությանը, կամ ընտրեք այլ ծառայություն։",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a}-ն ընդհատեց պատասխանը՝ նախքան այն կավարտվեր։ Փորձեք նորից։",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a}-ի պատասխանը չափազանց երկար ստացվեց և կտրվեց։ Փորձեք նորից ավելի կարճ տեքստով կամ ընտրեք այլ մոդել։",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-ի թարգմանության մեջ CV-ի որոշ մասեր բաց են թողնվել։ Փորձեք նորից կամ ընտրեք այլ մոդել։"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a}-ի թարգմանության մեջ CV-ի որոշ մասեր բաց են թողնվել։ Փորձեք նորից կամ ընտրեք այլ մոդել։",
+  "Slett alle notater …": "Ջնջել բոլոր նշումները …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Ջնջե՞լ նշումները բոլոր ռեզյումեների և աշխատանքների համար։ Սա հնարավոր չէ հետ շրջել։",
+  "Slett alle": "Ջնջել բոլորը"
  }
 }

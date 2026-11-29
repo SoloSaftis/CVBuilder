@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Сервер ачкыч таләп итсә генә. Ollama һәм LM Studio таләп итми.",
   "Kobler til serveren og henter modellene den har": "Серверга тоташа һәм андагы модельләрне ала",
   "Skriv en adresse som begynner med http": "http белән башланган адрес языгыз",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Адреста кулланучы исеме яки серсүз булырга тиеш түгел. @ билгесе алдындагы исемне һәм серсүзне бетерегез, ә сервер ачкыч сораса, ачкычны ачкыч кырына языгыз.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder’да җирле модельне сүндерү",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "ЯИ бөтен резюмены укый һәм барлык өлешләрне тутыра. Текст ЯИ хезмәтенә җибәрелә.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Бу компьютерда укыла һәм бернәрсә дә җибәрелми. Нәтиҗәне тикшерегез; урнаштырып булмаганы ахырда күрсәтелә.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} бу ачкыч өчен бер модель дә тапмады. Ачкычның шушы хезмәткә караганын тикшерегез, яки башка хезмәт сайлагыз.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} җавапны тәмамланганчы өзде. Кабатлап карагыз.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} җавабы артык озын булды һәм киселде. Кыскарак текст белән кабатлап карагыз яки башка модель сайлагыз.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} тәрҗемәсендә резюменың кайбер өлешләре төшеп калды. Кабатлап карагыз яки башка модель сайлагыз."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} тәрҗемәсендә резюменың кайбер өлешләре төшеп калды. Кабатлап карагыз яки башка модель сайлагыз.",
+  "Slett alle notater …": "Барлык язмаларны бетерергә …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Һәр резюме һәм эш өчен язмалар бетерелсенме? Моны кире кайтарып булмый.",
+  "Slett alle": "Барысын бетерергә"
  }
 }
