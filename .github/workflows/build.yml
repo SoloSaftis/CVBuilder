@@ -16,21 +16,44 @@ env:
   RELEASE: ${{ startsWith(github.ref, 'refs/tags/v') }}
   GH_TOKEN: ${{ github.token }}
 
+# A newer push to the same pull request replaces its older run (that run tested a commit nobody
+# will merge). Every push to main and every tag gets a group of its own (the run id), so those
+# runs never wait for, or cancel, one another.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   shared:
     name: Shared code (rules, AI, HTML app)
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - uses: dtolnay/rust-toolchain@stable
+      # Compiled dependencies from main's last run. Tag builds start clean.
+      - uses: Swatinem/rust-cache@v2
+        if: env.RELEASE != 'true'
+        with:
+          shared-key: shared
+          save-if: ${{ github.ref == 'refs/heads/main' }}
       - name: HTML app rules
         run: node --test web/tests/core.cjs
       - name: Rust rules match the HTML app, AI layer
         run: cargo test -p cv-core -p cv-ai -p cv-mcp --release --locked
+
+  # The release page must exist before the platform jobs add their files. On anything but a tag
+  # this job does nothing and takes seconds, so the platform builds start at once, alongside the
+  # shared tests instead of after them. Publishing still waits for every job, the tests included.
+  draft:
+    name: Draft release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        if: env.RELEASE == 'true'
       - name: Draft release for the tag
         if: env.RELEASE == 'true'
         # The download page from .github/release-notes.md, with what changed added under it.
@@ -39,7 +62,7 @@ jobs:
           gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --draft --title "CVBuilder ${GITHUB_REF_NAME#v}" --notes-file "$RUNNER_TEMP/notes.md" --generate-notes
 
   windows:
-    needs: shared
+    needs: draft
     runs-on: windows-latest
     permissions:
       contents: write
@@ -49,6 +72,11 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        if: env.RELEASE != 'true'
+        with:
+          shared-key: windows
+          save-if: ${{ github.ref == 'refs/heads/main' }}
       - name: Package (portable zip + MSIX signed with a test certificate)
         shell: pwsh
         run: ./platforms/windows/packaging/package.ps1
@@ -97,7 +125,7 @@ jobs:
           gh release upload "$GITHUB_REF_NAME" platforms/windows/dist/CVBuilder-windows-x64-portable.zip --clobber
 
   linux:
-    needs: shared
+    needs: draft
     runs-on: ubuntu-latest
     # Built inside Ubuntu 22.04 (glibc 2.35), not on the runner's own newer Ubuntu: a program
     # needs at least the glibc it was linked against, so this keeps CVBuilder starting on older
@@ -117,6 +145,11 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        if: env.RELEASE != 'true'
+        with:
+          shared-key: linux-ubuntu2204
+          save-if: ${{ github.ref == 'refs/heads/main' }}
       - name: Package (AppImage and portable tar.gz)
         run: platforms/linux/packaging/package.sh
       - name: Oldest glibc the program runs on (must be 2.35 or lower)
@@ -144,7 +177,7 @@ jobs:
           gh release upload "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" platforms/linux/dist/CVBuilder-linux-x86_64.AppImage platforms/linux/dist/CVBuilder-linux-x86_64-portable.tar.gz --clobber
 
   macos:
-    needs: shared
+    needs: draft
     runs-on: macos-latest
     permissions:
       contents: write
@@ -153,6 +186,11 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 22 }
       - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        if: env.RELEASE != 'true'
+        with:
+          shared-key: macos
+          save-if: ${{ github.ref == 'refs/heads/main' }}
       - name: Package (CVBuilder.app in a zip, unsigned)
         run: platforms/macos/packaging/package.sh
       - uses: actions/upload-artifact@v7
@@ -169,7 +207,7 @@ jobs:
   publish:
     name: Publish the release
     if: startsWith(github.ref, 'refs/tags/v')
-    needs: [windows, linux, macos]
+    needs: [shared, windows, linux, macos]
     runs-on: ubuntu-latest
     permissions:
       contents: write

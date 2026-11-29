@@ -1,0 +1,35 @@
+# When a job of "Build CVBuilder" was cancelled because no hosted runner ever took it ("The job
+# was not acquired by Runner of type hosted even after multiple attempts", seen twice on macOS
+# arm64 in November 2026), run the failed and cancelled jobs once more. Only after the first
+# attempt, only when the run is still for its branch's newest commit (a run replaced by a newer
+# push is left alone), and only for jobs that never started. Nothing is skipped: the re-run is
+# the same jobs on the same commit.
+name: Re-run jobs that got no runner
+on:
+  workflow_run:
+    workflows: [Build CVBuilder]
+    types: [completed]
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  rerun:
+    if: github.event.workflow_run.conclusion != 'success' && github.event.workflow_run.run_attempt == 1
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      RUN: ${{ github.event.workflow_run.id }}
+      SHA: ${{ github.event.workflow_run.head_sha }}
+      BRANCH: ${{ github.event.workflow_run.head_branch }}
+    steps:
+      - name: Re-run once when a job never got a runner
+        run: |
+          stuck=$(gh api "repos/$REPO/actions/runs/$RUN/jobs" --jq '[.jobs[] | select(.conclusion == "cancelled" and ((.runner_name // "") == "") and ((.steps // []) | length) == 0)] | length')
+          echo "Jobs cancelled before any runner took them: $stuck"
+          [ "$stuck" -gt 0 ] || exit 0
+          newest=$(gh run list --repo "$REPO" --workflow build.yml --branch "$BRANCH" --limit 1 --json headSha --jq '.[0].headSha')
+          if [ "$newest" != "$SHA" ]; then echo "A newer commit has its own run: not re-running."; exit 0; fi
+          gh run rerun "$RUN" --repo "$REPO" --failed
