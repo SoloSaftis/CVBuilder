@@ -2,7 +2,8 @@
 //!
 //! Every job, bullet, education, skill, language, course, the person's own sections and their
 //! entries (and, as before, interests and extra contact lines) carry an id that stays the same
-//! while the item is edited, moved or translated. A bullet's id sits in `bullet_ids`, beside
+//! while the item is edited, moved or translated (a hidden flag goes along with a translation only
+//! in the case [`carry_hiding`] describes). A bullet's id sits in `bullet_ids`, beside
 //! `bullets` at the same position, so the bullets themselves stay plain text for every program
 //! that reads the file (the HTML builder, scripts, the AI tools).
 //!
@@ -89,8 +90,10 @@ pub fn carry(old: &[String], old_ids: &[String], new: &[String], pairing: Pairin
 }
 
 /// [`carry`], where `hidden` says which old ids are hidden. In the in-order pass a hidden id is
-/// handed on only when no line of the list kept its exact text (a translation, or a full rewrite
-/// in place); otherwise the hidden item counts as gone, so a new or reworded line is never hidden.
+/// handed on only when no line of the list kept its exact text (a translation in which every line
+/// changed, or a full rewrite in place). If even one line is identical (a name or a term such as
+/// «Python»), the hidden item counts as gone and its translated line shows. So a new or reworded
+/// line is never hidden by mistake.
 pub fn carry_hiding(old: &[String], old_ids: &[String], new: &[String], pairing: Pairing, hidden: &dyn Fn(&str) -> bool) -> Vec<Option<String>> {
     let key = |s: &str| s.trim().to_string();
     let mut used = vec![false; old.len()];
