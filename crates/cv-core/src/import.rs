@@ -110,15 +110,19 @@ pub enum CvFile {
     JsonResume(CvRead),
 }
 
-/// An existing CV from a file. A LinkedIn data export (a .zip, of any size, since only its
-/// profile files are opened), a Europass CV (its .xml, or a PDF from the Europass editor with the
-/// XML attached) and a JSON Resume are read straight into the model; other files are read as text.
+/// An existing CV from a file. A LinkedIn data export (a .zip of any size, since only its
+/// profile files are opened, and those with limits), a Europass CV (its .xml, or a PDF from the
+/// Europass editor with the XML attached) and a JSON Resume are read straight into the model;
+/// other files are read as text.
 pub fn cv_from_file(path: &std::path::Path) -> Result<CvFile, String> {
     let zip = std::fs::File::open(path).ok().filter(|f| {
         let mut head = [0u8; 4];
         std::io::Read::read_exact(&mut &*f, &mut head).is_ok() && head == [b'P', b'K', 3, 4]
     });
-    if let Some(file) = zip {
+    if let Some(mut file) = zip {
+        if !zip_listing_ok(&mut file) {
+            return Err(TOO_BIG_TO_READ_SAFELY.into());
+        }
         if crate::linkedin::is_export(std::io::BufReader::new(&file)) {
             return crate::linkedin::read_export(std::io::BufReader::new(file)).map(CvFile::LinkedIn);
         }
@@ -190,6 +194,9 @@ pub fn text_from_bytes(bytes: &[u8], ext: &str) -> Result<String, String> {
         return Err("Filen er tom; det er ingen tekst å hente.".into());
     }
     let kind = sniff(bytes);
+    if kind == Kind::Zip && !zip_listing_ok(&mut std::io::Cursor::new(bytes)) {
+        return Err(TOO_BIG_TO_READ_SAFELY.into());
+    }
     let text = match (kind, ext) {
         (Kind::Pdf, _) => pdf_text(bytes)?,
         (Kind::Zip, "docx" | "docm" | "dotx" | "") => docx_text(bytes)?,
@@ -216,7 +223,57 @@ pub fn text_from_bytes(bytes: &[u8], ext: &str) -> Result<String, String> {
     Ok(text)
 }
 
+/// A file that is refused because reading it could take all the memory or a very long time: a
+/// ZIP package that lists far more files, or unpacks to far more, than any CV or export has.
+pub const TOO_BIG_TO_READ_SAFELY: &str = "Filen er for stor eller for skadet til å leses trygt.";
+/// The same for a PDF, with what to do instead.
+pub const PDF_TOO_BIG_TO_READ_SAFELY: &str = "PDF-en er for stor eller for skadet til å leses trygt. Åpne den, kopier teksten og lim den inn i stedet.";
+
+/// Files a ZIP package may list. A full LinkedIn export lists a few hundred, a Word file a few dozen.
+pub(crate) const MAX_ZIP_ENTRIES: u64 = 20_000;
+/// How large a ZIP package's list of files (its central directory) may be.
+pub(crate) const MAX_ZIP_LISTING: u64 = 8 << 20;
+
+/// Whether a ZIP package's list of files is of a size that is safe to read: the zip reader reads
+/// the whole list into memory before anything else. Every end record in the last 64 KB is looked
+/// at (the zip reader may pick any of them), with its ZIP64 record when it has one. A file with
+/// no end record is passed on; the zip reader refuses it.
+pub(crate) fn zip_listing_ok<R: std::io::Read + std::io::Seek>(r: &mut R) -> bool {
+    use std::io::{Read, Seek, SeekFrom};
+    let Ok(len) = r.seek(SeekFrom::End(0)) else { return false };
+    let tail_len = len.min(65_535 + 22 + 20);
+    let mut tail = vec![0u8; tail_len as usize];
+    if r.seek(SeekFrom::Start(len - tail_len)).is_err() || r.read_exact(&mut tail).is_err() {
+        return false;
+    }
+    let u16_at = |b: &[u8], i: usize| u64::from(u16::from_le_bytes([b[i], b[i + 1]]));
+    let u32_at = |b: &[u8], i: usize| u64::from(u32::from_le_bytes([b[i], b[i + 1], b[i + 2], b[i + 3]]));
+    let u64_at = |b: &[u8], i: usize| u64::from_le_bytes(b[i..i + 8].try_into().unwrap_or([0xFF; 8]));
+    for i in (0..tail.len().saturating_sub(21)).filter(|&i| tail[i..].starts_with(b"PK\x05\x06")) {
+        let (entries, listing) = (u16_at(&tail, i + 10), u32_at(&tail, i + 12));
+        if entries == 0xFFFF || listing == 0xFFFF_FFFF || u32_at(&tail, i + 16) == 0xFFFF_FFFF {
+            // ZIP64: the locator just before the end record says where the real counts are.
+            let Some(at) = i.checked_sub(20).filter(|&at| tail[at..].starts_with(b"PK\x06\x07")) else { return false };
+            let mut record = [0u8; 56];
+            if r.seek(SeekFrom::Start(u64_at(&tail, at + 8))).is_err() || r.read_exact(&mut record).is_err() || !record.starts_with(b"PK\x06\x06") {
+                return false;
+            }
+            if u64_at(&record, 32) > MAX_ZIP_ENTRIES || u64_at(&record, 40) > MAX_ZIP_LISTING {
+                return false;
+            }
+        } else if entries > MAX_ZIP_ENTRIES || listing > MAX_ZIP_LISTING {
+            return false;
+        }
+    }
+    r.seek(SeekFrom::Start(0)).is_ok()
+}
+
 fn pdf_text(bytes: &[u8]) -> Result<String, String> {
+    // Looked over first, with caps, since the readers unpack everything without a limit.
+    let owned = bytes.to_vec();
+    if !matches!(isolated(move || crate::pdfscan::check(&owned)), Some(Ok(()))) {
+        return Err(PDF_TOO_BIG_TO_READ_SAFELY.into());
+    }
     let owned = bytes.to_vec();
     let encrypted = bytes.windows(8).any(|w| w == b"/Encrypt");
     match isolated(move || pdf_extract::extract_text_from_mem(&owned)) {
@@ -284,7 +341,11 @@ fn pages_text(bytes: &[u8]) -> Result<String, String> {
         return Err("Pages-filen har ingen forhåndsvisning å lese. I Pages: Fil → Eksporter til → Word eller PDF.".into());
     };
     let mut pdf = Vec::new();
-    std::io::Read::read_to_end(&mut zip.by_name(&name).map_err(|e| broken(&e))?, &mut pdf).map_err(|e| broken(&e))?;
+    // The preview is unpacked with the same limit as a file on disk: a packed bomb stops there.
+    std::io::Read::read_to_end(&mut std::io::Read::take(zip.by_name(&name).map_err(|e| broken(&e))?, MAX_FILE + 1), &mut pdf).map_err(|e| broken(&e))?;
+    if pdf.len() as u64 > MAX_FILE {
+        return Err(TOO_BIG_TO_READ_SAFELY.into());
+    }
     pdf_text(&pdf)
 }
 

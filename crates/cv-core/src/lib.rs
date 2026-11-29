@@ -19,5 +19,6 @@ pub mod layouts;
 pub mod model;
 pub mod plain;
 mod pdfread;
+mod pdfscan;
 pub mod text;
 pub use model::{Language, Project, ProjectError};
