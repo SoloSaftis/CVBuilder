@@ -124,6 +124,19 @@ of the **Home** tab, where **Download PDF** is the blue button:
   for Word.
 - **Copy text** (in the same group, or **File → Copy the CV as text**) – copies the CV as plain text,
   for job portals that ask you to paste your CV into a box.
+- **File → Export as JSON Resume** – the CV in an open format other CV tools
+  read. See [From Europass or JSON Resume](import-and-job-ads.md#from-europass-or-json-resume).
+
+### Accessible, clean files
+
+- The PDF is tagged for screen readers (PDF/UA-1): your name is the main
+  heading, each section a heading under it, and bullet points a real list. It
+  also says which language the CV is written in, so a screen reader reads it
+  in the right voice.
+- Your photo is described as your name.
+- The file's properties (title, author, subject) hold only what is in the CV:
+  the title is "Your name – CV" and the author is your name. The employer's
+  name is not put in the file's properties.
 
 ### What happens when you click download
 
@@ -186,6 +199,34 @@ The ready answers describe you, not one CV, so they are kept in the data folder
 on this computer only: not in the CV file, not in the CV, and they are never
 sent to an AI. On a shared computer, click **Delete all answers** when you are
 done.
+
+## Preparing for the interview
+
+**File → Prepare for the interview**, or **Interview** on the **Home** tab,
+opens a sheet of what an interviewer is likely to ask about. It is made from
+your CV and the job ad, without AI:
+
+- the claims in your CV that carry a number or a result, such as "cut waiting
+  times by 20 %";
+- what the ad asks for (its must-haves and nice-to-haves), and where your CV
+  shows it, only lists it, or does not show it;
+- gaps: what the ad asks for that the CV does not show, and more than six
+  months without a job;
+- the questions almost every interview has, such as why this job.
+
+Under each question is a **Notes** box for what you want to say. The notes are
+kept on this computer only: not in the CV file, not in the CV, and never sent to
+an AI. They belong to this CV and this job, so notes for one application never
+show on another. **Delete the notes** clears this sheet; **Delete all notes …**
+clears them for every CV and job.
+
+- **Copy as text** copies the sheet with your notes, for a document or an email
+  to yourself.
+- **Save as PDF …** saves the sheet to print, with a line to write on under
+  each question.
+- With an AI connected, **Practise in the AI chat** lets the AI ask the
+  questions one at a time and give short feedback. Your notes are not sent, and
+  the CV does not change.
 
 ## Page layout
 

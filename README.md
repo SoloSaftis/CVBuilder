@@ -22,11 +22,14 @@ If CVBuilder helps you get the job, you can buy me a coffee. It stays free eithe
 
 ## What it does
 
-- **Import your old CV** – Word, PDF, RTF, text and more, read offline into jobs, education and skills. Or start from scratch.
+- **Import your old CV** – Word, PDF, RTF, text, LinkedIn export, Europass or JSON Resume, read offline into jobs, education and skills. Or start from scratch. Export to JSON Resume.
 - **See the real pages while you type** – the preview is exactly the PDF and Word file you download.
-- **Match the job ad** – paste the ad and see which of its keywords your CV is missing.
+- **Match the job ad** – paste the ad and see which of its keywords your CV is missing, and its must-haves and nice-to-haves with where your CV shows each.
+- **One full CV, tailored copies** – hide jobs, lines or skills for one application and save a copy; the full CV stays as it is.
+- **Interview prep sheet** – the claims and gaps an interviewer is likely to ask about, with room for your notes.
+- **Offline spell check** in the language of your CV.
 - **Recruiter checklist** – advice from recruiters and ATS, and what is missing before you send it.
-- **31 designs**, your own colours and page layout. One column of real text, so every design reads the same in an ATS.
+- **31 designs**, your own colours and page layout. One column of real text, so every design reads the same in an ATS. PDFs are tagged for screen readers (PDF/UA).
 - **86 languages** for the menus and for the CV's headings and dates.
 - **Saves like Word** – Ctrl+S, a reminder before closing, and autosave every 5 minutes.
 - **Optional AI assistant** – Claude, ChatGPT, Gemini, Grok or a local model. You see every change and can undo it.
