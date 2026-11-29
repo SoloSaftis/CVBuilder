@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "सर्भरले कुञ्जी माग्छ भने मात्र। Ollama र LM Studio ले माग्दैनन्।",
   "Kobler til serveren og henter modellene den har": "सर्भरमा जोडिन्छ र त्यसमा भएका मोडेलहरू ल्याउँछ",
   "Skriv en adresse som begynner med http": "http बाट सुरु हुने ठेगाना लेख्नुहोस्",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "ठेगानामा प्रयोगकर्ताको नाम वा पासवर्ड राख्न मिल्दैन। @ अघिको नाम र पासवर्ड हटाउनुहोस्, र सर्भरलाई साँचो चाहिन्छ भने साँचोलाई साँचोको खानामा लेख्नुहोस्।",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder मा स्थानीय मोडेल बन्द गर्नुहोस्",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI ले पूरै CV पढेर हरेक भाग भर्छ। पाठ AI सेवामा पठाइन्छ।",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "यही कम्प्युटरमा पढिन्छ, र केही पनि पठाइँदैन। नतिजा जाँच्नुहोस्; राख्न नसकिएको कुरा अन्त्यमा देखाइन्छ।",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ले यो कुञ्जीका लागि कुनै मोडेल भेटाएन। कुञ्जी यही सेवाको हो कि होइन जाँच गर्नुहोस्, वा अर्को सेवा छान्नुहोस्।",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} ले जवाफ पूरा हुनुअघि नै रोक्यो। फेरि प्रयास गर्नुहोस्।",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} को जवाफ धेरै लामो भएकाले काटियो। छोटो पाठसहित फेरि प्रयास गर्नुहोस्, वा अर्को मोडेल छान्नुहोस्।",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} को अनुवादमा CV का केही भाग छुटे। फेरि प्रयास गर्नुहोस्, वा अर्को मोडेल छान्नुहोस्।"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} को अनुवादमा CV का केही भाग छुटे। फेरि प्रयास गर्नुहोस्, वा अर्को मोडेल छान्नुहोस्।",
+  "Slett alle notater …": "सबै नोटहरू मेटाउनुहोस् …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "हरेक सीभी र जागिरका नोटहरू मेटाउने? यो फिर्ता गर्न सकिँदैन।",
+  "Slett alle": "सबै मेटाउनुहोस्"
  }
 }

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Jen pokud server vyžaduje klíč. Ollama a LM Studio ho nevyžadují.",
   "Kobler til serveren og henter modellene den har": "Připojí se k serveru a načte jeho modely",
   "Skriv en adresse som begynner med http": "Zadejte adresu začínající http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Adresa nesmí obsahovat uživatelské jméno ani heslo. Odstraňte jméno a heslo před @ a klíč zadejte do pole pro klíč, pokud ho server vyžaduje.",
   "Slå av den lokale modellen i CVBuilder": "Vypnout místní model v CVBuilderu",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI přečte celé CV a vyplní všechny části. Text se odešle službě AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Čte se na tomto počítači a nic se neodesílá. Zkontrolujte výsledek; co nešlo zařadit, se zobrazí na konci.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} nenašel pro tento klíč žádné modely. Zkontrolujte, že klíč patří k této službě, nebo vyberte jinou službu.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} přerušil odpověď dřív, než byla hotová. Zkuste to znovu.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Odpověď od {a} byla příliš dlouhá a byla zkrácena. Zkuste to znovu s kratším textem, nebo vyberte jiný model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "V překladu od {a} chyběly části CV. Zkuste to znovu, nebo vyberte jiný model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "V překladu od {a} chyběly části CV. Zkuste to znovu, nebo vyberte jiný model.",
+  "Slett alle notater …": "Smazat všechny poznámky …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Smazat poznámky pro každé CV a každou práci? Nelze to vrátit zpět.",
+  "Slett alle": "Smazat vše"
  }
 }

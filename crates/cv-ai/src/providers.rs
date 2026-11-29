@@ -109,9 +109,10 @@ fn parse_address(url: &str) -> Option<url::Url> {
     plain.then_some(parsed)
 }
 
-/// Whether an address stays on this computer: `localhost`, a name under `.localhost`,
-/// `127.0.0.0/8` or `[::1]`. Anything else, a user name in the address, or an address that does
-/// not parse, is not local, so the person is told where the text goes.
+/// Whether an address stays on this computer: the name `localhost`, `127.0.0.0/8` or `[::1]`.
+/// Anything else, a user name in the address, or an address that does not parse, is not local,
+/// so the person is told where the text goes. A name under `.localhost` is not taken as local:
+/// the system may ask ordinary DNS for it, and DNS can answer with any computer.
 pub fn is_local_address(url: &str) -> bool {
     let Some(parsed) = parse_address(url) else {
         return false;
@@ -119,9 +120,8 @@ pub fn is_local_address(url: &str) -> bool {
     match parsed.host() {
         Some(url::Host::Ipv4(ip)) => ip.is_loopback(),
         Some(url::Host::Ipv6(ip)) => ip == std::net::Ipv6Addr::LOCALHOST,
-        // The parser has already lowered the case. A trailing dot or an empty label is not
-        // taken as local.
-        Some(url::Host::Domain(name)) => name == "localhost" || name.strip_suffix(".localhost").is_some_and(|rest| !rest.is_empty() && rest.split('.').all(|label| !label.is_empty())),
+        // The parser has already lowered the case. A trailing dot is not taken as local.
+        Some(url::Host::Domain(name)) => name == "localhost",
         None => false,
     }
 }
@@ -138,6 +138,42 @@ pub fn endpoint_origin(url: &str) -> Option<String> {
 /// names a user.
 pub fn normalized_address(url: &str) -> Option<String> {
     Some(parse_address(url)?.as_str().trim_end_matches('/').to_string())
+}
+
+/// Whether the address carries a user name or password (`http://user:secret@host/v1`). Such an
+/// address is refused: the password would end up in settings and messages, and the part before
+/// `@` can hide the real host.
+pub fn has_userinfo(url: &str) -> bool {
+    url::Url::parse(url.trim()).is_ok_and(|u| !u.username().is_empty() || u.password().is_some())
+}
+
+/// The address with any user name and password taken out, to keep in settings
+/// («http://evil.example/v1» for «http://localhost:x@evil.example/v1»). Text that does not parse
+/// as a web address keeps only what follows its last `@`, so no password is kept either way.
+pub fn without_userinfo(url: &str) -> String {
+    let text = url.trim();
+    match url::Url::parse(text) {
+        Ok(mut parsed) if parsed.has_host() => {
+            let _ = parsed.set_username("");
+            let _ = parsed.set_password(None);
+            parsed.as_str().trim_end_matches('/').to_string()
+        }
+        _ => text.rsplit('@').next().unwrap_or_default().trim_end_matches('/').to_string(),
+    }
+}
+
+/// The address to name in a message: only where it points, never a user name or password.
+pub(crate) fn shown_in_message(url: &str) -> String {
+    shown_origin(url).unwrap_or_else(|| "?".to_string())
+}
+
+/// An HTTP client for one base address. A local address takes no proxy, whatever `ALL_PROXY`,
+/// `HTTPS_PROXY` or `HTTP_PROXY` say: the text and key sent to a server on this computer must
+/// not pass through another host. Other addresses keep the environment's proxy.
+pub(crate) fn agent_for(base_url: &str, timeout: Duration) -> ureq::Agent {
+    let config = ureq::Agent::config_builder().timeout_global(Some(timeout)).max_redirects(0).http_status_as_error(false);
+    let config = if is_local_address(base_url) { config.proxy(None) } else { config };
+    config.build().new_agent()
 }
 
 /// Where an address really points, to show the person: scheme, host and port, never a user name
@@ -171,7 +207,7 @@ pub fn detect_local() -> Vec<(String, String, usize)> {
         .map(|(name, url)| {
             let (name, url) = (name.to_string(), url.to_string());
             std::thread::spawn(move || {
-                let agent = ureq::Agent::config_builder().timeout_global(Some(Duration::from_millis(900))).max_redirects(0).http_status_as_error(false).build().new_agent();
+                let agent = agent_for(&url, Duration::from_millis(900));
                 let mut reply = agent.get(format!("{url}/models")).call().ok()?;
                 if reply.status().as_u16() != 200 {
                     return None;
@@ -230,8 +266,8 @@ impl Endpoint {
 
 pub(crate) const ANTHROPIC_VERSION: &str = "2026-10-21";
 
-fn agent() -> ureq::Agent {
-    ureq::Agent::config_builder().timeout_global(Some(Duration::from_secs(180))).max_redirects(0).http_status_as_error(false).build().new_agent()
+fn agent(base_url: &str) -> ureq::Agent {
+    agent_for(base_url, Duration::from_secs(180))
 }
 
 pub(crate) fn status_error(service: Service, status: u16, body: &str) -> AiFailure {
@@ -250,11 +286,11 @@ pub(crate) fn status_error(service: Service, status: u16, body: &str) -> AiFailu
 pub fn test_connection(endpoint: &Endpoint) -> Result<Vec<String>, AiFailure> {
     let service = endpoint.service;
     let mut ids: Vec<String> = if service == Service::Local {
-        let mut request = agent().get(format!("{}/models", endpoint.base_url.trim_end_matches('/')));
+        let mut request = agent(&endpoint.base_url).get(format!("{}/models", endpoint.base_url.trim_end_matches('/')));
         if !endpoint.key.expose().is_empty() {
             request = request.header("authorization", &format!("Bearer {}", endpoint.key.expose()));
         }
-        let mut reply = request.call().map_err(|_| AiFailure::Other(service.name(), format!("fikk ikke kontakt med {}. Kjører Ollama, LM Studio eller serveren din?", endpoint.base_url)))?;
+        let mut reply = request.call().map_err(|_| AiFailure::Other(service.name(), format!("fikk ikke kontakt med {}. Kjører Ollama, LM Studio eller serveren din?", shown_in_message(&endpoint.base_url))))?;
         let status = reply.status().as_u16();
         let body = reply.body_mut().read_to_string().unwrap_or_default();
         if status != 200 {
@@ -263,7 +299,7 @@ pub fn test_connection(endpoint: &Endpoint) -> Result<Vec<String>, AiFailure> {
         let value: serde_json::Value = serde_json::from_str(&body).map_err(|_| AiFailure::Unreadable(service.name()))?;
         value["data"].as_array().map(|a| a.iter().filter_map(|m| m["id"].as_str().map(String::from)).collect()).unwrap_or_default()
     } else if service == Service::Claude {
-        let mut reply = agent()
+        let mut reply = agent(&endpoint.base_url)
             .get(format!("{}/models", endpoint.base_url))
             .header("x-api-key", endpoint.key.expose())
             .header("anthropic-version", ANTHROPIC_VERSION)
@@ -352,7 +388,7 @@ fn complete_claude(endpoint: &Endpoint, model: &str, system: &str, user: &str) -
         "messages": [{"role": "user", "content": user}],
         "fallbacks": "default",
     });
-    let mut reply = agent()
+    let mut reply = agent(&endpoint.base_url)
         .post(format!("{}/messages", endpoint.base_url))
         .header("x-api-key", endpoint.key.expose())
         .header("anthropic-version", ANTHROPIC_VERSION)

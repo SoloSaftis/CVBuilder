@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "सर्वराक की जाय जाल्यारूच. Ollama आनी LM Studio क जायना.",
   "Kobler til serveren og henter modellene den har": "सर्वराक जोडटा आनी ताचे कडेन आशिल्लीं मॉडेलां हाडटा",
   "Skriv en adresse som begynner med http": "http न सुरू जावपी पत्तो बरयात",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "पत्त्यांत वापरप्याचें नांव वा पासवर्ड आसूंक शकना. @ च्या आदलें नांव आनी पासवर्ड काडून उडयात, आनी सर्वराक कळ जाय जाल्यार ती कळेच्या रकान्यांत बरयात.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder तलें स्थानीक मॉडेल बंद करात",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI सगळें CV वाचता आनी दर एक भाग भरता. मजकूर AI सेवेक धाडटात.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "ह्या कॉम्प्युटराचेर वाचतात, आनी कांयच धाडनात. परिणाम तपासात; सुवातेर दवरूंक जायनाशिल्लें निमाणें दिसता.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} क ह्या की खातीर एकूय मॉडेल मेळ्ळें ना. की ह्या सेवेची आसा हें तपासात, वा दुसरी सेवा वेंचात.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} न जाप पुराय जावचे आदींच बंद केली. परत यत्न करात.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} ची जाप चड लांब जाली आनी तुकयली. ल्हान मजकुरा वांगडा परत यत्न करात, वा दुसरें मॉडेल वेंचात.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} च्या अणकारांत CV चे कांय भाग सुटले. परत यत्न करात, वा दुसरें मॉडेल वेंचात."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} च्या अणकारांत CV चे कांय भाग सुटले. परत यत्न करात, वा दुसरें मॉडेल वेंचात.",
+  "Slett alle notater …": "सगळ्यो नोंदी काडून उडोवचो …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "दरेक सीव्ही आनी कामाच्यो नोंदी काडून उडोवची? हें परतून घेवपाक जायना.",
+  "Slett alle": "सगळें काडून उडोवचें"
  }
 }

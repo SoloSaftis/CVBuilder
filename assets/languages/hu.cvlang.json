@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Csak ha a szerver kulcsot kér. Az Ollama és az LM Studio nem kér.",
   "Kobler til serveren og henter modellene den har": "Csatlakozik a szerverhez, és lekéri az elérhető modelleket",
   "Skriv en adresse som begynner med http": "Adjon meg http-vel kezdődő címet",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "A cím nem tartalmazhat felhasználónevet vagy jelszót. Törölje a nevet és a jelszót a @ elől, a kulcsot pedig írja a kulcs mezőbe, ha a kiszolgáló kér kulcsot.",
   "Slå av den lokale modellen i CVBuilder": "A helyi modell kikapcsolása a CVBuilderben",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Az AI elolvassa a teljes önéletrajzot, és minden részt kitölt. A szöveg az AI-szolgáltatáshoz kerül.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Beolvasás ezen a számítógépen, semmi sem kerül elküldésre. Ellenőrizze az eredményt; amit nem sikerült elhelyezni, a végén látható.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "A(z) {a} nem talált modellt ehhez a kulcshoz. Ellenőrizze, hogy a kulcs ehhez a szolgáltatáshoz tartozik-e, vagy válasszon másik szolgáltatást.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "A(z) {a} megszakította a választ, mielőtt elkészült volna. Próbálja újra.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "A(z) {a} válasza túl hosszú lett, ezért levágtuk. Próbálja újra rövidebb szöveggel, vagy válasszon másik modellt.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "A(z) {a} fordításából kimaradtak az önéletrajz egyes részei. Próbálja újra, vagy válasszon másik modellt."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "A(z) {a} fordításából kimaradtak az önéletrajz egyes részei. Próbálja újra, vagy válasszon másik modellt.",
+  "Slett alle notater …": "Összes jegyzet törlése …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Törli az összes önéletrajz és állás jegyzeteit? Ez nem vonható vissza.",
+  "Slett alle": "Összes törlése"
  }
 }

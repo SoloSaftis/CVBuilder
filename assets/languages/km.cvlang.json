@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "តែប្រសិនបើម៉ាស៊ីនមេតម្រូវឲ្យមានកូនសោ។ Ollama និង LM Studio មិនតម្រូវទេ។",
   "Kobler til serveren og henter modellene den har": "ភ្ជាប់ទៅម៉ាស៊ីនមេ ហើយទាញម៉ូដែលដែលវាមាន",
   "Skriv en adresse som begynner med http": "បញ្ចូលអាសយដ្ឋានដែលចាប់ផ្ដើមដោយ http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "អាសយដ្ឋានមិនអាចមានឈ្មោះអ្នកប្រើ ឬពាក្យសម្ងាត់បានទេ។ សូមលុបឈ្មោះ និងពាក្យសម្ងាត់នៅខាងមុខ @ ហើយដាក់សោក្នុងប្រអប់សោ ប្រសិនបើម៉ាស៊ីនមេត្រូវការវា។",
   "Slå av den lokale modellen i CVBuilder": "បិទម៉ូដែលមូលដ្ឋានក្នុង CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI អានប្រវត្តិរូបទាំងមូល ហើយបំពេញគ្រប់ផ្នែក។ អត្ថបទត្រូវបានផ្ញើទៅសេវា AI។",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "អាននៅលើកុំព្យូទ័រនេះ ហើយគ្មានអ្វីត្រូវបានផ្ញើទេ។ ពិនិត្យលទ្ធផល អ្វីដែលមិនអាចដាក់បាននឹងបង្ហាញនៅចុងក្រោយ។",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} រកមិនឃើញម៉ូដែលសម្រាប់កូនសោនេះទេ។ សូមពិនិត្យថាកូនសោនេះជារបស់សេវានេះ ឬជ្រើសសេវាផ្សេង។",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} បានបញ្ឈប់ចម្លើយមុនពេលវាចប់។ សូមព្យាយាមម្ដងទៀត។",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "ចម្លើយពី {a} វែងពេក ហើយត្រូវបានកាត់។ សូមព្យាយាមម្ដងទៀតជាមួយអត្ថបទខ្លីជាងនេះ ឬជ្រើសម៉ូដែលផ្សេង។",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ការបកប្រែពី {a} បានខ្វះផ្នែកខ្លះនៃប្រវត្តិរូប។ សូមព្យាយាមម្ដងទៀត ឬជ្រើសម៉ូដែលផ្សេង។"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ការបកប្រែពី {a} បានខ្វះផ្នែកខ្លះនៃប្រវត្តិរូប។ សូមព្យាយាមម្ដងទៀត ឬជ្រើសម៉ូដែលផ្សេង។",
+  "Slett alle notater …": "លុបកំណត់ចំណាំទាំងអស់ …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "លុបកំណត់ចំណាំសម្រាប់ CV និងការងារទាំងអស់ឬ? មិនអាចត្រឡប់វិញបានទេ។",
+  "Slett alle": "លុបទាំងអស់"
  }
 }

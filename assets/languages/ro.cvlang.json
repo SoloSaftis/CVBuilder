@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Doar dacă serverul cere o cheie. Ollama și LM Studio nu cer.",
   "Kobler til serveren og henter modellene den har": "Se conectează la server și preia modelele pe care le are",
   "Skriv en adresse som begynner med http": "Introduceți o adresă care începe cu http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Adresa nu poate conține nume de utilizator sau parolă. Ștergeți numele și parola dinaintea @ și introduceți cheia în câmpul pentru cheie dacă serverul are nevoie de una.",
   "Slå av den lokale modellen i CVBuilder": "Dezactivează modelul local în CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI citește tot CV-ul și completează toate părțile. Textul este trimis către serviciul AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Se citește pe acest computer și nu se trimite nimic. Verificați rezultatul; ce nu a putut fi plasat apare la final.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} nu a găsit modele pentru această cheie. Verificați dacă cheia aparține acestui serviciu sau alegeți alt serviciu.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} a întrerupt răspunsul înainte să fie gata. Încercați din nou.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Răspunsul de la {a} a devenit prea lung și a fost tăiat. Încercați din nou cu un text mai scurt sau alegeți alt model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Traducerea de la {a} a omis părți din CV. Încercați din nou sau alegeți alt model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Traducerea de la {a} a omis părți din CV. Încercați din nou sau alegeți alt model.",
+  "Slett alle notater …": "Șterge toate notițele …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Ștergi notițele pentru fiecare CV și job? Nu se poate anula.",
+  "Slett alle": "Șterge tot"
  }
 }

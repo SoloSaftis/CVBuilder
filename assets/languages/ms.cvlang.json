@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Hanya jika pelayan memerlukan kunci. Ollama dan LM Studio tidak memerlukannya.",
   "Kobler til serveren og henter modellene den har": "Menyambung ke pelayan dan mengambil model yang ada padanya",
   "Skriv en adresse som begynner med http": "Masukkan alamat yang bermula dengan http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Alamat tidak boleh mengandungi nama pengguna atau kata laluan. Buang nama dan kata laluan sebelum @, dan masukkan kunci dalam ruangan kunci jika pelayan memerlukannya.",
   "Slå av den lokale modellen i CVBuilder": "Matikan model setempat dalam CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI membaca seluruh resume dan mengisi setiap bahagian. Teks dihantar ke perkhidmatan AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Dibaca pada komputer ini, dan tiada apa-apa dihantar. Semak hasilnya; apa-apa yang tidak dapat diletakkan dipaparkan di akhir.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} tidak menemui sebarang model untuk kunci ini. Pastikan kunci itu milik perkhidmatan ini, atau pilih perkhidmatan lain.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} menghentikan jawapan sebelum ia selesai. Cuba lagi.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Jawapan daripada {a} terlalu panjang dan telah dipotong. Cuba lagi dengan teks yang lebih pendek, atau pilih model lain.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Terjemahan daripada {a} tertinggal sebahagian resume. Cuba lagi, atau pilih model lain."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Terjemahan daripada {a} tertinggal sebahagian resume. Cuba lagi, atau pilih model lain.",
+  "Slett alle notater …": "Padam semua nota …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Padam nota untuk setiap CV dan pekerjaan? Ini tidak boleh dibatalkan.",
+  "Slett alle": "Padam semua"
  }
 }

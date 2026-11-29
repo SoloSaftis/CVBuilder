@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Tik jei serveris reikalauja rakto. Ollama ir LM Studio jo nereikalauja.",
   "Kobler til serveren og henter modellene den har": "Prisijungia prie serverio ir gauna jame esančius modelius",
   "Skriv en adresse som begynner med http": "Įveskite adresą, prasidedantį http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Adrese negali būti naudotojo vardo ar slaptažodžio. Pašalinkite vardą ir slaptažodį prieš @, o raktą įrašykite į rakto lauką, jei serveriui jo reikia.",
   "Slå av den lokale modellen i CVBuilder": "Išjungti vietinį modelį CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "DI perskaito visą CV ir užpildo visas dalis. Tekstas siunčiamas DI paslaugai.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Skaitoma šiame kompiuteryje, niekas nesiunčiama. Patikrinkite rezultatą; tai, ko nepavyko priskirti, parodoma pabaigoje.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} nerado modelių šiam raktui. Patikrinkite, ar raktas priklauso šiai paslaugai, arba pasirinkite kitą paslaugą.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} nutraukė atsakymą, kol jis dar nebuvo baigtas. Bandykite dar kartą.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} atsakymas tapo per ilgas ir buvo nukirptas. Bandykite dar kartą su trumpesniu tekstu arba pasirinkite kitą modelį.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} vertime trūko CV dalių. Bandykite dar kartą arba pasirinkite kitą modelį."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} vertime trūko CV dalių. Bandykite dar kartą arba pasirinkite kitą modelį.",
+  "Slett alle notater …": "Ištrinti visas pastabas …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Ištrinti pastabas visiems gyvenimo aprašymams ir darbams? To atšaukti negalima.",
+  "Slett alle": "Ištrinti viską"
  }
 }

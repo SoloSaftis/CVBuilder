@@ -99,19 +99,16 @@ fn run_tool(tools: &Sender<ToolRequest>, name: &str, arguments: Value) -> Outcom
 
 const STOPPED: &str = "The person stopped this before the tool ran.";
 
-fn agent() -> ureq::Agent {
-    ureq::Agent::config_builder().timeout_global(Some(Duration::from_secs(300))).max_redirects(0).http_status_as_error(false).build().new_agent()
-}
-
 fn post(endpoint: &Endpoint, url: &str, headers: &[(&str, &str)], body: &Value) -> Result<Value, String> {
     let service = endpoint.service;
-    let mut request = agent().post(url).header("content-type", "application/json");
+    // No proxy for a server on this computer: the chat and the key stay here.
+    let mut request = crate::providers::agent_for(&endpoint.base_url, Duration::from_secs(300)).post(url).header("content-type", "application/json");
     for (k, v) in headers {
         request = request.header(*k, *v);
     }
     let mut reply = request.send(body.to_string()).map_err(|_| {
         if service == Service::Local {
-            format!("Fikk ikke kontakt med den lokale AI-serveren på {}. Kjører den fortsatt?", endpoint.base_url)
+            format!("Fikk ikke kontakt med den lokale AI-serveren på {}. Kjører den fortsatt?", crate::providers::shown_in_message(&endpoint.base_url))
         } else {
             AiFailure::Network(service.name()).to_string()
         }
@@ -282,10 +279,16 @@ fn short_tool(name: &str) -> String {
     name.strip_prefix("mcp__cvbuilder__").unwrap_or(name).to_string()
 }
 
-/// Turns Claude Code's own failure text into a next step the person can take.
 /// Claude Code could not be started at all.
 pub const NOT_STARTED: &str = "Claude Code kunne ikke startes. Sjekk at Claude Code er installert og virker i en terminal, eller velg en annen AI-tjeneste.";
 
+/// Claude Code said nothing for ten minutes during an agent run.
+pub const IDLE_TIMEOUT: &str = "Claude Code svarte ikke på ti minutter og ble stoppet. Prøv igjen, gjerne med en kortere melding. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.";
+
+/// A one-shot Claude Code answer took more than five minutes.
+pub const ANSWER_TIMEOUT: &str = "Claude Code svarte ikke på fem minutter og ble stoppet. Prøv igjen, gjerne med en kortere tekst. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.";
+
+/// Turns Claude Code's own failure text into a next step the person can take.
 fn claude_code_failure(text: &str) -> String {
     let lower = text.to_lowercase();
     if lower.contains("login") || lower.contains("log in") || lower.contains("not logged") || lower.contains("auth") || lower.contains("api key") {
@@ -401,7 +404,7 @@ fn claude_code_turn(program: &Path, mcp_config: &Path, model: Option<&str>, hist
                 idle += Duration::from_millis(200);
                 if idle > Duration::from_secs(600) {
                     let _ = child.kill();
-                    result = Some(Err("Claude Code svarte ikke på ti minutter og ble stoppet. Prøv igjen, gjerne med en kortere melding. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.".into()));
+                    result = Some(Err(IDLE_TIMEOUT.into()));
                     break;
                 }
             }
@@ -452,7 +455,7 @@ pub fn claude_code_once(program: &Path, system: &str, user: &str) -> Result<Stri
             Ok(None) if started.elapsed() > Duration::from_secs(300) => {
                 let _ = child.kill();
                 let _ = child.wait();
-                return Err("Claude Code svarte ikke på fem minutter og ble stoppet. Prøv igjen, gjerne med en kortere tekst. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.".into());
+                return Err(ANSWER_TIMEOUT.into());
             }
             Ok(None) => std::thread::sleep(Duration::from_millis(100)),
             Err(e) => return Err(claude_code_failure(&e.to_string())),

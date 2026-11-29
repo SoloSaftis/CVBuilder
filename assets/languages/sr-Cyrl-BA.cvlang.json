@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Само ако сервер захтијева кључ. Ollama и LM Studio не захтијевају.",
   "Kobler til serveren og henter modellene den har": "Повезује се са сервером и преузима моделе које има",
   "Skriv en adresse som begynner med http": "Унесите адресу која почиње са http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Адреса не смије садржати корисничко име ни лозинку. Уклоните име и лозинку испред @, а кључ упишите у поље за кључ ако га сервер тражи.",
   "Slå av den lokale modellen i CVBuilder": "Искључи локални модел у CVBuilder-у",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI чита цијели CV и попуњава све дијелове. Текст се шаље AI услузи.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Чита се на овом рачунару и ништа се не шаље. Провјерите резултат; оно што није могло да се смјести приказује се на крају.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Сервис {a} није пронашао ниједан модел за овај кључ. Провјерите да ли кључ припада овом сервису, или изаберите други сервис.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Сервис {a} је прекинуо одговор прије него што је био готов. Покушајте поново.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Одговор сервиса {a} је постао предугачак и скраћен је. Покушајте поново са краћим текстом, или изаберите други модел.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "У преводу сервиса {a} недостајали су дијелови CV-а. Покушајте поново, или изаберите други модел."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "У преводу сервиса {a} недостајали су дијелови CV-а. Покушајте поново, или изаберите други модел.",
+  "Slett alle notater …": "Избриши све белешке …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Избрисати белешке за сваки CV и посао? Ово се не може поништити.",
+  "Slett alle": "Избриши све"
  }
 }

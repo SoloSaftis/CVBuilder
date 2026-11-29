@@ -1877,6 +1877,7 @@ static EN: &[(&str, &str)] = &[
     ("Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.", "Only if the server requires a key. Ollama and LM Studio do not."),
     ("Kobler til serveren og henter modellene den har", "Connects to the server and fetches the models it has"),
     ("Skriv en adresse som begynner med http", "Enter an address that starts with http"),
+    ("Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.", "The address cannot contain a user name or password. Remove the name and password before the @, and put the key in the key field if the server needs one."),
     ("Slå av den lokale modellen i CVBuilder", "Turn off the local model in CVBuilder"),
     // import_ui.rs, settings_ui.rs, lib.rs
     ("AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.", "The AI reads the whole CV and fills in every part. The text is sent to the AI service."),
@@ -2102,6 +2103,9 @@ static EN: &[(&str, &str)] = &[
     ("Slett notatene på dette arket, for denne CV-en og denne jobben", "Delete the notes on this sheet, for this CV and this job"),
     ("Slette notatene på dette arket? Notatene for andre CV-er og jobber blir liggende.", "Delete the notes on this sheet? The notes for other CVs and jobs are kept."),
     ("Behold notatene", "Keep the notes"),
+    ("Slett alle notater …", "Delete all notes …"),
+    ("Slette notatene for alle CV-er og jobber? Dette kan ikke angres.", "Delete the notes for every CV and job? This cannot be undone."),
+    ("Slett alle", "Delete all"),
     ("Lukk arket. Notatene er lagret.", "Close the sheet. Your notes are saved."),
     ("Intervjunotatene på denne maskinen kunne ikke leses og er lagt til side.", "The interview notes on this computer could not be read and have been set aside."),
     ("Intervjunotatene ble ikke lagret.", "The interview notes were not saved."),
@@ -2632,7 +2636,7 @@ mod tests {
             assert!(english(cv_core::plain::split(&text).0).is_some(), "{text}");
         }
         assert_eq!(tdyn(&cv_ai::AiFailure::TooLong("Claude").to_string()), "The answer from Claude got too long and was cut off. Try again with shorter text, or choose another model.");
-        for text in [cv_core::import::PAGES_BROKEN, cv_ai::chat::NOT_STARTED] {
+        for text in [cv_core::import::PAGES_BROKEN, cv_ai::chat::NOT_STARTED, cv_ai::chat::IDLE_TIMEOUT, cv_ai::chat::ANSWER_TIMEOUT] {
             assert!(english(text).is_some(), "{text}");
         }
         // A language pack translates the parts it knows.

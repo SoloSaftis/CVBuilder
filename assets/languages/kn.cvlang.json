@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "ಸರ್ವರ್‌ಗೆ ಕೀ ಬೇಕಿದ್ದರೆ ಮಾತ್ರ. Ollama ಮತ್ತು LM Studio ಗೆ ಬೇಕಿಲ್ಲ.",
   "Kobler til serveren og henter modellene den har": "ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕಿಸಿ ಅದರಲ್ಲಿರುವ ಮಾದರಿಗಳನ್ನು ತರುತ್ತದೆ",
   "Skriv en adresse som begynner med http": "http ಯಿಂದ ಆರಂಭವಾಗುವ ವಿಳಾಸ ನಮೂದಿಸಿ",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "ವಿಳಾಸದಲ್ಲಿ ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಇರಬಾರದು. @ ಮೊದಲಿನ ಹೆಸರು ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್ ತೆಗೆದುಹಾಕಿ, ಮತ್ತು ಸರ್ವರ್‌ಗೆ ಕೀ ಬೇಕಿದ್ದರೆ ಕೀಯನ್ನು ಕೀ ಕ್ಷೇತ್ರದಲ್ಲಿ ಹಾಕಿ.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder ನಲ್ಲಿ ಸ್ಥಳೀಯ ಮಾದರಿ ಆಫ್ ಮಾಡಿ",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI ಇಡೀ ಸಿವಿ ಓದಿ ಪ್ರತಿ ಭಾಗವನ್ನೂ ಭರ್ತಿ ಮಾಡುತ್ತದೆ. ಪಠ್ಯವನ್ನು AI ಸೇವೆಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "ಈ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲೇ ಓದಲಾಗುತ್ತದೆ, ಏನನ್ನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ. ಫಲಿತಾಂಶ ಪರಿಶೀಲಿಸಿ; ಇರಿಸಲಾಗದ್ದನ್ನು ಕೊನೆಯಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ಗೆ ಈ ಕೀಗೆ ಯಾವುದೇ ಮಾದರಿಗಳು ಸಿಗಲಿಲ್ಲ. ಕೀ ಈ ಸೇವೆಗೆ ಸೇರಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ, ಅಥವಾ ಬೇರೆ ಸೇವೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} ಉತ್ತರವನ್ನು ಪೂರ್ಣಗೊಳ್ಳುವ ಮೊದಲೇ ನಿಲ್ಲಿಸಿತು. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} ನಿಂದ ಬಂದ ಉತ್ತರ ತುಂಬಾ ಉದ್ದವಾದ ಕಾರಣ ಮೊಟಕುಗೊಳಿಸಲಾಗಿದೆ. ಚಿಕ್ಕ ಪಠ್ಯದೊಂದಿಗೆ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಬೇರೆ ಮಾದರಿ ಆಯ್ಕೆಮಾಡಿ.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ನ ಅನುವಾದದಲ್ಲಿ ಸಿವಿಯ ಕೆಲವು ಭಾಗಗಳು ಬಿಟ್ಟುಹೋಗಿವೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಬೇರೆ ಮಾದರಿ ಆಯ್ಕೆಮಾಡಿ."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ನ ಅನುವಾದದಲ್ಲಿ ಸಿವಿಯ ಕೆಲವು ಭಾಗಗಳು ಬಿಟ್ಟುಹೋಗಿವೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಬೇರೆ ಮಾದರಿ ಆಯ್ಕೆಮಾಡಿ.",
+  "Slett alle notater …": "ಎಲ್ಲಾ ಟಿಪ್ಪಣಿಗಳನ್ನು ಅಳಿಸಿ …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ಪ್ರತಿ CV ಮತ್ತು ಕೆಲಸದ ಟಿಪ್ಪಣಿಗಳನ್ನು ಅಳಿಸಬೇಕೆ? ಇದನ್ನು ರದ್ದುಗೊಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+  "Slett alle": "ಎಲ್ಲವನ್ನೂ ಅಳಿಸಿ"
  }
 }

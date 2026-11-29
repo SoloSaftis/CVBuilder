@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Толькі калі сервер патрабуе ключ. Ollama і LM Studio не патрабуюць.",
   "Kobler til serveren og henter modellene den har": "Падключаецца да сервера і загружае яго мадэлі",
   "Skriv en adresse som begynner med http": "Увядзіце адрас, які пачынаецца з http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Адрас не можа змяшчаць імя карыстальніка або пароль. Выдаліце імя і пароль перад @, а ключ увядзіце ў поле ключа, калі сервер яго патрабуе.",
   "Slå av den lokale modellen i CVBuilder": "Выключыць лакальную мадэль у CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "ШІ чытае ўсё рэзюмэ і запаўняе ўсе часткі. Тэкст адпраўляецца ў сэрвіс ШІ.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Чытаецца на гэтым камп'ютары, нічога не адпраўляецца. Праверце вынік; тое, што не ўдалося размясціць, паказваецца ў канцы.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} не знайшоў мадэляў для гэтага ключа. Праверце, што ключ належыць гэтаму сэрвісу, або выберыце іншы сэрвіс.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} перапыніў адказ, перш чым ён быў гатовы. Паспрабуйце зноў.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Адказ ад {a} атрымаўся занадта доўгім і быў абрэзаны. Паспрабуйце зноў з карацейшым тэкстам або выберыце іншую мадэль.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "У перакладзе ад {a} прапушчаны часткі рэзюмэ. Паспрабуйце зноў або выберыце іншую мадэль."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "У перакладзе ад {a} прапушчаны часткі рэзюмэ. Паспрабуйце зноў або выберыце іншую мадэль.",
+  "Slett alle notater …": "Выдаліць усе нататкі …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Выдаліць нататкі для кожнага рэзюмэ і вакансіі? Гэта нельга адрабіць.",
+  "Slett alle": "Выдаліць усе"
  }
 }

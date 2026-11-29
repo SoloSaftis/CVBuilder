@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "సర్వర్‌కు కీ అవసరమైతే మాత్రమే. Ollama మరియు LM Studioకి అవసరం లేదు.",
   "Kobler til serveren og henter modellene den har": "సర్వర్‌కు కనెక్ట్ అయి దానిలోని మోడల్‌లను తీసుకువస్తుంది",
   "Skriv en adresse som begynner med http": "http తో ప్రారంభమయ్యే చిరునామాను నమోదు చేయండి",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "చిరునామాలో వినియోగదారు పేరు లేదా పాస్‌వర్డ్ ఉండకూడదు. @ కి ముందున్న పేరు, పాస్‌వర్డ్‌ను తీసివేయండి, సర్వర్‌కు కీ అవసరమైతే దాన్ని కీ ఫీల్డ్‌లో పెట్టండి.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilderలో స్థానిక మోడల్‌ను ఆఫ్ చేయి",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI మొత్తం CVని చదివి ప్రతి భాగాన్ని నింపుతుంది. టెక్స్ట్ AI సేవకు పంపబడుతుంది.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "ఈ కంప్యూటర్‌లోనే చదవబడుతుంది, ఏదీ పంపబడదు. ఫలితాన్ని తనిఖీ చేయండి; ఉంచలేనిది చివరలో చూపబడుతుంది.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a}కు ఈ కీకి మోడల్‌లు ఏవీ దొరకలేదు. కీ ఈ సేవకు చెందినదో కాదో తనిఖీ చేయండి, లేదా వేరే సేవను ఎంచుకోండి.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} సమాధానం పూర్తి కాకముందే ఆపివేసింది. మళ్లీ ప్రయత్నించండి.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} నుండి వచ్చిన సమాధానం చాలా పొడవుగా మారడంతో కత్తిరించబడింది. చిన్న టెక్స్ట్‌తో మళ్లీ ప్రయత్నించండి, లేదా వేరే మోడల్‌ను ఎంచుకోండి.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} నుండి వచ్చిన అనువాదంలో CVలోని కొన్ని భాగాలు లేవు. మళ్లీ ప్రయత్నించండి, లేదా వేరే మోడల్‌ను ఎంచుకోండి."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} నుండి వచ్చిన అనువాదంలో CVలోని కొన్ని భాగాలు లేవు. మళ్లీ ప్రయత్నించండి, లేదా వేరే మోడల్‌ను ఎంచుకోండి.",
+  "Slett alle notater …": "అన్ని గమనికలను తొలగించండి …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ప్రతి CV మరియు ఉద్యోగానికి సంబంధించిన గమనికలను తొలగించాలా? దీన్ని రద్దు చేయలేరు.",
+  "Slett alle": "అన్నీ తొలగించండి"
  }
 }

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Kun hvis serveren kræver en nøgle. Ollama og LM Studio gør ikke.",
   "Kobler til serveren og henter modellene den har": "Opretter forbindelse til serveren og henter de modeller, den har",
   "Skriv en adresse som begynner med http": "Skriv en adresse, der begynder med http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Adressen må ikke indeholde brugernavn eller adgangskode. Fjern navnet og adgangskoden foran @, og skriv nøglen i feltet til nøglen, hvis serveren kræver en.",
   "Slå av den lokale modellen i CVBuilder": "Slå den lokale model fra i CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI læser hele CV'et og udfylder alle dele. Teksten sendes til AI-tjenesten.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Læses på denne computer, og intet sendes. Tjek resultatet; det, der ikke kunne placeres, vises til sidst.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} fandt ingen modeller til denne nøgle. Tjek, at nøglen hører til denne tjeneste, eller vælg en anden tjeneste.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} afbrød svaret, før det var færdigt. Prøv igen.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Svaret fra {a} blev for langt og blev afkortet. Prøv igen med kortere tekst, eller vælg en anden model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Oversættelsen fra {a} manglede dele af CV'et. Prøv igen, eller vælg en anden model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Oversættelsen fra {a} manglede dele af CV'et. Prøv igen, eller vælg en anden model.",
+  "Slett alle notater …": "Slet alle noter …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Slette noterne for alle CV'er og job? Det kan ikke fortrydes.",
+  "Slett alle": "Slet alle"
  }
 }

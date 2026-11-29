@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Only if the server requires a key. Ollama and LM Studio do not.",
   "Kobler til serveren og henter modellene den har": "Connects to the server and fetches the models it has",
   "Skriv en adresse som begynner med http": "Enter an address that starts with http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "The address cannot contain a user name or password. Remove the name and password before the @, and put the key in the key field if the server needs one.",
   "Slå av den lokale modellen i CVBuilder": "Turn off the local model in CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "The AI reads the whole CV and fills in every part. The text is sent to the AI service.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Read on this computer, and nothing is sent. Check the result; anything that could not be placed is shown at the end.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} found no models for this key. Check that the key belongs to this service, or choose another service.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} stopped the answer before it was finished. Try again.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "The answer from {a} got too long and was cut off. Try again with shorter text, or choose another model.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "The translation from {a} left out parts of the CV. Try again, or choose another model."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "The translation from {a} left out parts of the CV. Try again, or choose another model.",
+  "Slett alle notater …": "Delete all notes …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Delete the notes for every CV and job? This cannot be undone.",
+  "Slett alle": "Delete all"
  }
 }

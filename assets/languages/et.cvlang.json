@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Ainult kui server nõuab võtit. Ollama ja LM Studio ei nõua.",
   "Kobler til serveren og henter modellene den har": "Ühendub serveriga ja toob selle mudelid",
   "Skriv en adresse som begynner med http": "Sisesta aadress, mis algab http-ga",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Aadress ei tohi sisaldada kasutajanime ega parooli. Eemaldage nimi ja parool enne @-märki ning kirjutage võti võtme väljale, kui server seda nõuab.",
   "Slå av den lokale modellen i CVBuilder": "Lülita CVBuilderis kohalik mudel välja",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI loeb kogu CV ja täidab kõik osad. Tekst saadetakse AI-teenusele.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Loetakse selles arvutis ja midagi ei saadeta. Kontrolli tulemust; mida ei õnnestunud paigutada, näidatakse lõpus.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ei leidnud selle võtme jaoks ühtegi mudelit. Kontrolli, et võti kuulub sellele teenusele, või vali mõni teine teenus.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} katkestas vastuse enne, kui see valmis sai. Proovi uuesti.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Teenuse {a} vastus läks liiga pikaks ja lõigati ära. Proovi uuesti lühema tekstiga või vali mõni teine mudel.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Teenuse {a} tõlkest jäid CV osad välja. Proovi uuesti või vali mõni teine mudel."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Teenuse {a} tõlkest jäid CV osad välja. Proovi uuesti või vali mõni teine mudel.",
+  "Slett alle notater …": "Kustuta kõik märkmed …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Kas kustutada märkmed kõigi CV-de ja töökohtade jaoks? Seda ei saa tagasi võtta.",
+  "Slett alle": "Kustuta kõik"
  }
 }

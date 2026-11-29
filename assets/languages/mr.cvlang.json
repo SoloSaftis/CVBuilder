@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "फक्त सर्व्हरला की आवश्यक असल्यास. Ollama आणि LM Studio ला आवश्यक नसते.",
   "Kobler til serveren og henter modellene den har": "सर्व्हरशी जोडते आणि त्याच्याकडील मॉडेल्स आणते",
   "Skriv en adresse som begynner med http": "http ने सुरू होणारा पत्ता लिहा",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "पत्त्यात वापरकर्तानाव किंवा पासवर्ड असू शकत नाही. @ च्या आधीचे नाव आणि पासवर्ड काढून टाका, आणि सर्व्हरला की हवी असल्यास ती कीच्या चौकटीत लिहा.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder मधील स्थानिक मॉडेल बंद करा",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI संपूर्ण सीव्ही वाचते आणि प्रत्येक भाग भरते. मजकूर AI सेवेला पाठवला जातो.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "या संगणकावर वाचले जाते, आणि काहीही पाठवले जात नाही. परिणाम तपासा; जे ठेवता आले नाही ते शेवटी दाखवले जाते.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ला या की साठी कोणतेही मॉडेल सापडले नाहीत. ही की या सेवेची आहे का ते तपासा, किंवा दुसरी सेवा निवडा.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} ने उत्तर पूर्ण होण्यापूर्वीच थांबवले. पुन्हा प्रयत्न करा.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} कडून आलेले उत्तर खूप लांब झाल्याने कापले गेले. लहान मजकुरासह पुन्हा प्रयत्न करा, किंवा दुसरे मॉडेल निवडा.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} च्या भाषांतरात सीव्हीचे काही भाग सुटले. पुन्हा प्रयत्न करा, किंवा दुसरे मॉडेल निवडा."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} च्या भाषांतरात सीव्हीचे काही भाग सुटले. पुन्हा प्रयत्न करा, किंवा दुसरे मॉडेल निवडा.",
+  "Slett alle notater …": "सर्व नोंदी हटवा …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "प्रत्येक सीव्ही आणि नोकरीच्या नोंदी हटवायच्या? हे पूर्ववत करता येणार नाही.",
+  "Slett alle": "सर्व हटवा"
  }
 }

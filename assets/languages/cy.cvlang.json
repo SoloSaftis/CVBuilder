@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Dim ond os yw’r gweinydd yn gofyn am allwedd. Nid yw Ollama a LM Studio yn gwneud hynny.",
   "Kobler til serveren og henter modellene den har": "Yn cysylltu â’r gweinydd ac yn nôl y modelau sydd ganddo",
   "Skriv en adresse som begynner med http": "Rhowch gyfeiriad sy’n dechrau gyda http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Ni all y cyfeiriad gynnwys enw defnyddiwr na chyfrinair. Tynnwch yr enw a'r cyfrinair cyn yr @, a rhowch yr allwedd yn y maes allwedd os oes angen un ar y gweinydd.",
   "Slå av den lokale modellen i CVBuilder": "Diffodd y model lleol yn CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "Mae’r AI yn darllen y CV cyfan ac yn llenwi pob rhan. Mae’r testun yn cael ei anfon at y gwasanaeth AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Yn cael ei ddarllen ar y cyfrifiadur hwn, a does dim yn cael ei anfon. Gwiriwch y canlyniad; mae unrhyw beth na ellid ei osod yn cael ei ddangos ar y diwedd.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "Ni ddaeth {a} o hyd i unrhyw fodelau ar gyfer yr allwedd hon. Gwiriwch fod yr allwedd yn perthyn i’r gwasanaeth hwn, neu dewiswch wasanaeth arall.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "Torrodd {a} yr ateb cyn iddo orffen. Rhowch gynnig arall arni.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Aeth yr ateb gan {a} yn rhy hir a chafodd ei dorri. Rhowch gynnig arall arni gyda thestun byrrach, neu dewiswch fodel arall.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Gadawodd y cyfieithiad gan {a} rannau o’r CV allan. Rhowch gynnig arall arni, neu dewiswch fodel arall."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Gadawodd y cyfieithiad gan {a} rannau o’r CV allan. Rhowch gynnig arall arni, neu dewiswch fodel arall.",
+  "Slett alle notater …": "Dileu pob nodyn …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Dileu'r nodiadau ar gyfer pob CV a swydd? Ni ellir dadwneud hyn.",
+  "Slett alle": "Dileu popeth"
  }
 }

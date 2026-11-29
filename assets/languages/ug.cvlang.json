@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "پەقەت مۇلازىمېتىر ئاچقۇچ تەلەپ قىلسىلا. Ollama ۋە LM Studio تەلەپ قىلمايدۇ.",
   "Kobler til serveren og henter modellene den har": "مۇلازىمېتىرغا ئۇلىنىپ، ئۇنىڭدىكى مودېللارنى ئالىدۇ",
   "Skriv en adresse som begynner med http": "http بىلەن باشلىنىدىغان ئادرېس كىرگۈزۈڭ",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "ئادرېستا ئىشلەتكۈچى ئىسمى ياكى پارول بولسا بولمايدۇ. @ نىڭ ئالدىدىكى ئىسىم بىلەن پارولنى ئۆچۈرۈڭ، مۇلازىمېتىر ئاچقۇچ تەلەپ قىلسا، ئاچقۇچنى ئاچقۇچ رامكىسىغا يېزىڭ.",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder دىكى يەرلىك مودېلنى تاقاش",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "سۈنئىي ئەقىل پۈتۈن تەرجىمىھالنى ئوقۇپ بارلىق قىسىملارنى تولدۇرىدۇ. تېكىست سۈنئىي ئەقىل مۇلازىمىتىگە ئەۋەتىلىدۇ.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "بۇ كومپيۇتېردا ئوقۇلىدۇ، ھېچنېمە ئەۋەتىلمەيدۇ. نەتىجىنى تەكشۈرۈڭ؛ ئورۇنلاشتۇرغىلى بولمىغانلىرى ئاخىرىدا كۆرسىتىلىدۇ.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} بۇ ئاچقۇچ ئۈچۈن ھېچقانداق مودېل تاپالمىدى. ئاچقۇچنىڭ بۇ مۇلازىمەتكە تەۋە ئىكەنلىكىنى تەكشۈرۈڭ، ياكى باشقا مۇلازىمەت تاللاڭ.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} جاۋابنى تاماملانماي تۇرۇپ ئۈزۈپ قويدى. قايتا سىناڭ.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} دىن كەلگەن جاۋاب بەك ئۇزۇن بولۇپ كەتكەچكە كېسىلدى. قىسقىراق تېكىست بىلەن قايتا سىناڭ، ياكى باشقا مودېل تاللاڭ.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} دىن كەلگەن تەرجىمىدە تەرجىمىھالنىڭ بەزى قىسىملىرى چۈشۈپ قالدى. قايتا سىناڭ، ياكى باشقا مودېل تاللاڭ."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} دىن كەلگەن تەرجىمىدە تەرجىمىھالنىڭ بەزى قىسىملىرى چۈشۈپ قالدى. قايتا سىناڭ، ياكى باشقا مودېل تاللاڭ.",
+  "Slett alle notater …": "بارلىق خاتىرىلەرنى ئۆچۈرۈش …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ھەر بىر CV ۋە خىزمەتنىڭ خاتىرىلىرى ئۆچۈرۈلسۇنمۇ؟ بۇنى ئەسلىگە كەلتۈرگىلى بولمايدۇ.",
+  "Slett alle": "ھەممىسىنى ئۆچۈر"
  }
 }

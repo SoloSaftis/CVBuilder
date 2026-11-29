@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "କେବଳ ସର୍ଭର କି ଆବଶ୍ୟକ କଲେ। Ollama ଓ LM Studio କରନ୍ତି ନାହିଁ।",
   "Kobler til serveren og henter modellene den har": "ସର୍ଭର ସହ ସଂଯୋଗ କରି ତାହାର ମଡେଲ୍ ଆଣେ",
   "Skriv en adresse som begynner med http": "http ରୁ ଆରମ୍ଭ ହେଉଥିବା ଏକ ଠିକଣା ଲେଖନ୍ତୁ",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "ଠିକଣାରେ ବ୍ୟବହାରକାରୀ ନାମ କିମ୍ବା ପାସୱାର୍ଡ ରହିପାରିବ ନାହିଁ। @ ପୂର୍ବର ନାମ ଓ ପାସୱାର୍ଡ ହଟାନ୍ତୁ, ଏବଂ ସର୍ଭରକୁ ଚାବି ଦରକାର ହେଲେ ଚାବିଟି ଚାବି ଘରେ ଲେଖନ୍ତୁ।",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder ରେ ସ୍ଥାନୀୟ ମଡେଲ୍ ବନ୍ଦ କରନ୍ତୁ",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI ସମ୍ପୂର୍ଣ୍ଣ ସିଭି ପଢ଼ି ପ୍ରତ୍ୟେକ ଅଂଶ ପୂରଣ କରେ। ଟେକ୍ସଟ୍ AI ସେବାକୁ ପଠାଯାଏ।",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "ଏହି କମ୍ପ୍ୟୁଟରରେ ପଢ଼ାଯାଏ, ଏବଂ କିଛି ପଠାଯାଏ ନାହିଁ। ଫଳାଫଳ ଯାଞ୍ଚ କରନ୍ତୁ; ଯାହା ସ୍ଥାନିତ ହୋଇପାରିଲା ନାହିଁ ତାହା ଶେଷରେ ଦେଖାଯାଏ।",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ଏହି ଚାବି ପାଇଁ କୌଣସି ମଡେଲ୍ ପାଇଲା ନାହିଁ। ଚାବିଟି ଏହି ସେବାର କି ନାହିଁ ଯାଞ୍ଚ କରନ୍ତୁ, କିମ୍ବା ଅନ୍ୟ ଏକ ସେବା ବାଛନ୍ତୁ।",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} ଉତ୍ତର ସମ୍ପୂର୍ଣ୍ଣ ହେବା ପୂର୍ବରୁ ବନ୍ଦ କରିଦେଲା। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} ରୁ ଆସିଥିବା ଉତ୍ତର ଅତ୍ୟଧିକ ଲମ୍ବା ହୋଇଯାଇଥିବାରୁ କାଟି ଦିଆଗଲା। ଛୋଟ ପାଠ୍ୟ ସହ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ, କିମ୍ବା ଅନ୍ୟ ଏକ ମଡେଲ୍ ବାଛନ୍ତୁ।",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ର ଅନୁବାଦରେ ସିଭିର କିଛି ଅଂଶ ଛାଡ଼ି ଦିଆଗଲା। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ, କିମ୍ବା ଅନ୍ୟ ଏକ ମଡେଲ୍ ବାଛନ୍ତୁ।"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ର ଅନୁବାଦରେ ସିଭିର କିଛି ଅଂଶ ଛାଡ଼ି ଦିଆଗଲା। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ, କିମ୍ବା ଅନ୍ୟ ଏକ ମଡେଲ୍ ବାଛନ୍ତୁ।",
+  "Slett alle notater …": "ସମସ୍ତ ନୋଟ୍ ଡିଲିଟ୍ କରନ୍ତୁ …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ପ୍ରତ୍ୟେକ CV ଏବଂ ଚାକିରି ପାଇଁ ନୋଟ୍ ଡିଲିଟ୍ କରିବେ? ଏହାକୁ ଫେରାଇ ହେବ ନାହିଁ।",
+  "Slett alle": "ସବୁ ଡିଲିଟ୍ କରନ୍ତୁ"
  }
 }

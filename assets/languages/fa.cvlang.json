@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "فقط اگر سرور کلید لازم دارد. Ollama و LM Studio لازم ندارند.",
   "Kobler til serveren og henter modellene den har": "به سرور وصل می‌شود و مدل‌هایش را دریافت می‌کند",
   "Skriv en adresse som begynner med http": "نشانی‌ای وارد کنید که با http شروع شود",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "نشانی نمی‌تواند نام کاربری یا گذرواژه داشته باشد. نام و گذرواژهٔ پیش از @ را پاک کنید و اگر سرور کلید می‌خواهد، کلید را در خانهٔ کلید بنویسید.",
   "Slå av den lokale modellen i CVBuilder": "خاموش کردن مدل محلی در CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "هوش مصنوعی کل رزومه را می‌خواند و همهٔ بخش‌ها را پر می‌کند. متن به سرویس هوش مصنوعی ارسال می‌شود.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "روی همین رایانه خوانده می‌شود و چیزی ارسال نمی‌شود. نتیجه را بررسی کنید؛ آنچه جای‌گذاری نشد، در پایان نشان داده می‌شود.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} هیچ مدلی برای این کلید پیدا نکرد. بررسی کنید که کلید متعلق به همین سرویس باشد، یا سرویس دیگری انتخاب کنید.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} پاسخ را پیش از تمام شدن قطع کرد. دوباره امتحان کنید.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "پاسخ {a} بیش از حد طولانی شد و قطع شد. با متنی کوتاه‌تر دوباره امتحان کنید، یا مدل دیگری انتخاب کنید.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ترجمهٔ {a} بخش‌هایی از رزومه را جا انداخت. دوباره امتحان کنید، یا مدل دیگری انتخاب کنید."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "ترجمهٔ {a} بخش‌هایی از رزومه را جا انداخت. دوباره امتحان کنید، یا مدل دیگری انتخاب کنید.",
+  "Slett alle notater …": "حذف همهٔ یادداشت‌ها …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "یادداشت‌های همهٔ رزومه‌ها و شغل‌ها حذف شود؟ این کار قابل بازگشت نیست.",
+  "Slett alle": "حذف همه"
  }
 }

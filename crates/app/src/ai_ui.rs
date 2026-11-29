@@ -40,7 +40,8 @@ impl CvApp {
             // A local server: the saved address, and a key only if one was given.
             let key = self.ai.keys.get(service).unwrap_or_else(|| cv_ai::providers::Secret::new(""));
             // Sent as the check read it, so the client cannot reach another host than the one named.
-            let saved = if self.settings.local_url.is_empty() { service.base_url().to_string() } else { self.settings.local_url.clone() };
+            // A user name or password kept by an older version is dropped, so it is never sent or shown.
+            let saved = if self.settings.local_url.is_empty() { service.base_url().to_string() } else { cv_ai::without_userinfo(&self.settings.local_url) };
             let base_url = cv_ai::normalized_address(&saved).unwrap_or(saved);
             return Some((Endpoint { service, base_url, key }, self.settings.ai_model.clone()));
         }
@@ -60,7 +61,7 @@ impl CvApp {
                         self.ai.note = i18n::tf("Tilkoblet. {service} fant {n} modeller; den anbefalte er valgt.", &[("service", &i18n::tdyn(service.name())), ("n", &self.ai.models.len().to_string())]);
                         self.settings.ai_model = self.ai.models.first().cloned().unwrap_or_default();
                         if service == Service::Local {
-                            self.settings.local_url = cv_ai::normalized_address(&self.ai.local_url).unwrap_or_else(|| self.ai.local_url.trim().trim_end_matches('/').to_string());
+                            self.settings.local_url = cv_ai::normalized_address(&self.ai.local_url).unwrap_or_else(|| cv_ai::without_userinfo(&self.ai.local_url));
                             self.settings.chat_backend = "api".into();
                             self.ai.note.push(' ');
                             self.ai.note.push_str(i18n::t("Små modeller kan streve med å bruke verktøy; modeller som qwen3 eller llama3.1 fungerer best."));
@@ -226,11 +227,32 @@ impl CvApp {
         close
     }
 
+    /// «Test og koble til» for a local server. An address with a user name or password is
+    /// refused before anything is sent, so the password never reaches a message or the settings.
+    pub(crate) fn test_local_address(&mut self) {
+        let service = Service::Local;
+        if cv_ai::has_userinfo(&self.ai.local_url) {
+            self.ai.note = i18n::t("Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.").into();
+            return;
+        }
+        let Some(base_url) = cv_ai::normalized_address(&self.ai.local_url) else {
+            self.ai.note = i18n::t("Skriv en adresse som begynner med http").into();
+            return;
+        };
+        let endpoint = Endpoint { service, base_url, key: craft_ai_core_secret(&self.ai.key_input) };
+        let (tx, rx) = channel();
+        self.ai.inbox = Some(rx);
+        self.ai.busy = Some(i18n::t("Kobler til den lokale serveren …").into());
+        std::thread::spawn(move || {
+            let _ = tx.send(Outcome::Models(service, cv_ai::test_connection(&endpoint)));
+        });
+    }
+
     /// Connecting a model on this computer (or the network) through an OpenAI-compatible server.
     fn local_steps(&mut self, ui: &mut egui::Ui) {
         let service = Service::Local;
         if self.ai.local_url.is_empty() {
-            self.ai.local_url = if self.settings.local_url.is_empty() { service.base_url().to_string() } else { self.settings.local_url.clone() };
+            self.ai.local_url = if self.settings.local_url.is_empty() { service.base_url().to_string() } else { cv_ai::without_userinfo(&self.settings.local_url) };
         }
         ui.add(egui::Label::new(i18n::t("Bruk en AI-modell som kjører på din egen maskin, for eksempel med Ollama eller LM Studio. Ingen nøkkel og ingen kostnad, og CV-en forlater ikke maskinen. Modellen endrer CV-en på samme måte som de andre tjenestene.")).wrap());
         ui.add_space(4.0);
@@ -284,13 +306,7 @@ impl CvApp {
                 .on_disabled_hover_text(i18n::t("Skriv en adresse som begynner med http"))
                 .clicked()
             {
-                let endpoint = Endpoint { service, base_url: cv_ai::normalized_address(&self.ai.local_url).unwrap_or_else(|| self.ai.local_url.trim().trim_end_matches('/').to_string()), key: craft_ai_core_secret(&self.ai.key_input) };
-                let (tx, rx) = channel();
-                self.ai.inbox = Some(rx);
-                self.ai.busy = Some(i18n::t("Kobler til den lokale serveren …").into());
-                std::thread::spawn(move || {
-                    let _ = tx.send(Outcome::Models(service, cv_ai::test_connection(&endpoint)));
-                });
+                self.test_local_address();
             }
             if self.settings.ai_service == Some(service) && ui.button(i18n::t("Koble fra")).on_hover_text(i18n::t("Slå av den lokale modellen i CVBuilder")).clicked() {
                 self.ai.keys.forget(service);

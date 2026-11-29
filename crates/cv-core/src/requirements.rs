@@ -227,6 +227,20 @@ fn heading(line: &str) -> Option<Block> {
     Some(block)
 }
 
+/// The need of a normalised sentence in `block`: a nice block ranks its lines whole, a cue ranks
+/// a line elsewhere, and a plain line in a must block is a must.
+fn need_of(norm: &str, block: Option<Block>) -> Option<Need> {
+    match (cue(norm), block) {
+        (_, Some(Block::Other)) => None,
+        // «Nice to have: minimum 2 years with Go» stays a nice-to-have: the heading
+        // ranks the whole block, and a must word inside it never lifts a point.
+        (_, Some(Block::Nice)) => Some(Need::Nice),
+        (Some(n), _) => Some(n),
+        (None, Some(Block::Must)) => Some(Need::Must),
+        _ => None,
+    }
+}
+
 /// The need a line says it has itself, if any. Nice cues and hedges win: «Erfaring med X er en
 /// fordel, men ikke et krav», «Du bør ha minst 3 års erfaring».
 fn cue(norm: &str) -> Option<Need> {
@@ -414,6 +428,8 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
     let mut seen = std::collections::HashSet::new();
     // The block has had list points: a plain line after them is back to the ad's prose.
     let mut listed = false;
+    // The requirement the last bullet made, so a wrapped second line can join it.
+    let mut last_bullet: Option<usize> = None;
     for raw in clean.lines() {
         let line = raw.trim();
         if line.is_empty() {
@@ -455,7 +471,40 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
             // the list, or a «Key: value» line. What follows counts only by its own cue.
             if !inline && matches!(block, Some(Block::Must | Block::Nice)) {
                 let norm = normal(body);
-                let prose = norm.split(' ').count() > 20 || listed;
+                // «Vi ønsker også at du har:» is a lead-in, and «og PostgreSQL» is the wrapped
+                // rest of the bullet above: neither is the ad's prose.
+                let lead_in = body.ends_with([':', '：']);
+                // A lead-in keeps the block open only when it asks something of the person;
+                // «In return, we offer:» and «Hos oss får du:» end it.
+                if lead_in {
+                    const ASKS: &[&str] = &["har", "have", "need", "bring", "kan", "should", "ønsker", "expect", "må", "skal"];
+                    if cue(&norm).is_none() && !norm.split(' ').any(|w| ASKS.contains(&w)) {
+                        block = None;
+                        listed = false;
+                    }
+                }
+                // A «Key: value» line or a link is never the wrapped rest of a bullet.
+                let wrapped = listed
+                    && !lead_in
+                    && !key_value
+                    && !body.contains("://")
+                    && !body.starts_with("www.")
+                    && norm.split(' ').count() <= 12
+                    && body.chars().next().is_some_and(char::is_lowercase);
+                if wrapped {
+                    if let Some(i) = last_bullet.take() {
+                        let joined = format!("{} {}", out[i].text, body);
+                        if seen.insert(normal(&joined)) {
+                            out[i].terms = terms(&joined);
+                            if let Some(n) = need_of(&normal(&joined), block) {
+                                out[i].need = n;
+                            }
+                            out[i].text = joined;
+                        }
+                    }
+                    continue;
+                }
+                let prose = !lead_in && (norm.split(' ').count() > 20 || listed);
                 if prose || (key_value && cue(&norm).is_none()) {
                     block = None;
                     listed = false;
@@ -464,6 +513,7 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
         } else if matches!(block, Some(Block::Must | Block::Nice)) {
             listed = true;
         }
+        last_bullet = None;
         // A lead-in such as «Vi ser etter deg som har:» opens nothing new and is no requirement.
         if rest.ends_with([':', '：']) {
             continue;
@@ -471,15 +521,7 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
         for sentence in sentences(rest) {
             let norm = normal(&sentence);
             let words = norm.split(' ').count();
-            let need = match (cue(&norm), block) {
-                (_, Some(Block::Other)) => None,
-                // «Nice to have: minimum 2 years with Go» stays a nice-to-have: the heading
-                // ranks the whole block, and a must word inside it never lifts a point.
-                (_, Some(Block::Nice)) => Some(Need::Nice),
-                (Some(n), _) => Some(n),
-                (None, Some(Block::Must)) => Some(Need::Must),
-                _ => None,
-            };
+            let need = need_of(&norm, block);
             // Outside a block, only a sentence that says «krav» or «fordel» counts; a long
             // paragraph in a block is prose, not a requirement.
             let Some(need) = need else { continue };
@@ -493,6 +535,7 @@ pub fn ad_requirements(ad: &str) -> Vec<Requirement> {
             }
             let terms = terms(&sentence);
             out.push(Requirement { text: sentence, need, terms });
+            last_bullet = if bulleted { Some(out.len() - 1) } else { None };
             if out.len() >= 40 {
                 return out;
             }
@@ -539,7 +582,7 @@ impl Backing {
 /// Whether the normalised `hay` shows `term`, or one of its «/» alternatives, as whole words:
 /// «Java» is not in «JavaScript», «Excel» not in «excellent», «C» not in «C++». The last word
 /// may take a plural or definite ending («pipeline» → «pipelines», «planer» → «plan»).
-fn shows(hay: &str, term: &str) -> bool {
+pub(crate) fn shows(hay: &str, term: &str) -> bool {
     term.split(['/', '|']).map(normal).filter(|o| !o.is_empty()).any(|o| {
         if starts_word(hay, &o, true) {
             return true;
@@ -549,6 +592,11 @@ fn shows(hay: &str, term: &str) -> bool {
         (inflects && ENDINGS.iter().any(|end| starts_word(hay, &format!("{o}{end}"), true)))
             || stems(&o).any(|s| std::iter::once("").chain(ENDINGS).any(|end| starts_word(hay, &format!("{s}{end}"), true)))
     })
+}
+
+/// Whether `term` names a spoken language: only the languages section and the skills show one.
+pub(crate) fn is_language(term: &str) -> bool {
+    language_of(&normal(term)).is_some() || LANGUAGES.iter().any(|(_, s)| *s == term)
 }
 
 /// Where the CV shows each of the requirement's terms.

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "Chỉ khi máy chủ yêu cầu khóa. Ollama và LM Studio thì không.",
   "Kobler til serveren og henter modellene den har": "Kết nối với máy chủ và lấy danh sách mô hình của máy chủ",
   "Skriv en adresse som begynner med http": "Nhập địa chỉ bắt đầu bằng http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "Địa chỉ không được chứa tên người dùng hoặc mật khẩu. Hãy xóa tên và mật khẩu trước @, và nhập khóa vào ô khóa nếu máy chủ cần.",
   "Slå av den lokale modellen i CVBuilder": "Tắt mô hình cục bộ trong CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI đọc toàn bộ CV và điền mọi phần. Văn bản được gửi đến dịch vụ AI.",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "Được đọc trên máy tính này, không gửi đi đâu. Hãy kiểm tra kết quả; phần nào không sắp xếp được sẽ hiển thị ở cuối.",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} không tìm thấy mô hình nào cho khóa này. Hãy kiểm tra xem khóa có thuộc dịch vụ này không, hoặc chọn dịch vụ khác.",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} đã ngắt câu trả lời trước khi hoàn tất. Hãy thử lại.",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "Câu trả lời từ {a} quá dài và đã bị cắt. Hãy thử lại với văn bản ngắn hơn, hoặc chọn mô hình khác.",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Bản dịch từ {a} thiếu một số phần của CV. Hãy thử lại, hoặc chọn mô hình khác."
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "Bản dịch từ {a} thiếu một số phần của CV. Hãy thử lại, hoặc chọn mô hình khác.",
+  "Slett alle notater …": "Xóa tất cả ghi chú …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "Xóa ghi chú của mọi CV và công việc? Không thể hoàn tác.",
+  "Slett alle": "Xóa tất cả"
  }
 }

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "仅当服务器需要密钥时填写。Ollama 和 LM Studio 不需要。",
   "Kobler til serveren og henter modellene den har": "连接到服务器并获取其拥有的模型",
   "Skriv en adresse som begynner med http": "请输入以 http 开头的地址",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "地址中不能包含用户名或密码。请删除 @ 前面的用户名和密码；如果服务器需要密钥，请把密钥填在密钥栏中。",
   "Slå av den lokale modellen i CVBuilder": "在 CVBuilder 中关闭本地模型",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI 会阅读整份简历并填写所有部分。文本会发送到 AI 服务。",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "在本机上读取，不会发送任何内容。请检查结果；无法归类的内容会在最后显示。",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} 未找到此密钥可用的模型。请检查此密钥是否属于该服务，或选择其他服务。",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} 的回答在完成前中断了。请重试。",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} 的回答过长，已被截断。请用更短的文本重试，或选择其他模型。",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} 的译文缺少简历的部分内容。请重试，或选择其他模型。"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} 的译文缺少简历的部分内容。请重试，或选择其他模型。",
+  "Slett alle notater …": "删除所有备注 …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "要删除每份简历和职位的备注吗？此操作无法撤销。",
+  "Slett alle": "全部删除"
  }
 }

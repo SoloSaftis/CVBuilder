@@ -221,3 +221,50 @@ fn a_long_ad_is_read_quickly() {
     assert_eq!(list.last().map(|r| r.text.as_str()), Some("Fagbrev som elektriker"), "the last line of the ad was read");
     assert!(took < std::time::Duration::from_secs(2), "a {}-line ad took {took:?}", text.lines().count());
 }
+
+#[test]
+fn a_lead_in_line_does_not_close_the_block() {
+    let list = ad_requirements("Kvalifikasjoner\n• Erfaring med SAP\nVi ønsker også at du har:\n• Fagbrev som elektriker\n• Førerkort klasse B\n");
+    let texts: Vec<&str> = list.iter().map(|r| r.text.as_str()).collect();
+    assert_eq!(texts, ["Erfaring med SAP", "Fagbrev som elektriker", "Førerkort klasse B"], "{list:#?}");
+    assert!(list.iter().all(|r| r.need == Need::Must));
+    let en = ad_requirements("Requirements\n• Python\nYou'll also need:\n• Experience with Kubernetes\n");
+    assert!(en.iter().any(|r| r.text.starts_with("Experience with Kubernetes")), "{en:#?}");
+}
+
+#[test]
+fn a_wrapped_bullet_line_does_not_close_the_block() {
+    let list = ad_requirements("Krav:\n• Erfaring med Python, Django\nog PostgreSQL\n• Fagbrev\n");
+    assert_eq!(list.len(), 2, "{list:#?}");
+    assert!(list[0].text.contains("og PostgreSQL"), "{list:#?}");
+    assert!(list[0].terms.iter().any(|t| t.contains("PostgreSQL")), "{list:#?}");
+    assert_eq!(list[1].text, "Fagbrev");
+}
+
+#[test]
+fn a_lead_in_that_offers_something_closes_the_block() {
+    for ad in ["Requirements\n• Python\nIn return, we offer:\n• Competitive salary\n", "Krav\n• Python\nHos oss får du:\n• Konkurransedyktig lønn\n", "Requirements\n• Python\nPlease send us:\n• Your CV\n"] {
+        let list = ad_requirements(ad);
+        let texts: Vec<&str> = list.iter().map(|r| r.text.as_str()).collect();
+        assert_eq!(texts, ["Python"], "{list:#?}");
+    }
+}
+
+#[test]
+fn a_wrapped_line_is_not_a_key_value_line_or_a_link_and_joins_once() {
+    let list = ad_requirements("Krav:\n• Erfaring med Python\nSted: Oslo\n• Fagbrev\n");
+    assert!(list.iter().all(|r| !r.text.contains("Oslo")), "{list:#?}");
+    let list = ad_requirements("Requirements\n• Python\nwww.example.com/jobs\n");
+    assert!(list.iter().all(|r| !r.text.contains("www.")), "{list:#?}");
+    let list = ad_requirements("Requirements\n• Python\nsee https://example.com/jobs\n");
+    assert!(list.iter().all(|r| !r.text.contains("://")), "{list:#?}");
+    let list = ad_requirements("Krav:\n• Erfaring med Python\nog Django\nog Rust\n");
+    assert!(list[0].text.contains("Django") && !list[0].text.contains("Rust"), "{list:#?}");
+}
+
+#[test]
+fn a_joined_line_gets_its_need_again() {
+    let list = ad_requirements("Krav:\n• Erfaring med Python\nog Django er en fordel\n• Fagbrev\n");
+    assert_eq!(list[0].need, Need::Nice, "{list:#?}");
+    assert_eq!(list[1].need, Need::Must);
+}

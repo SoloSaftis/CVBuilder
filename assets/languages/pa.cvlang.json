@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "ਸਿਰਫ਼ ਜੇ ਸਰਵਰ ਕੁੰਜੀ ਮੰਗਦਾ ਹੈ। Ollama ਅਤੇ LM Studio ਨਹੀਂ ਮੰਗਦੇ।",
   "Kobler til serveren og henter modellene den har": "ਸਰਵਰ ਨਾਲ ਜੁੜਦਾ ਹੈ ਅਤੇ ਉਸਦੇ ਮਾਡਲ ਲਿਆਉਂਦਾ ਹੈ",
   "Skriv en adresse som begynner med http": "http ਨਾਲ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲਾ ਪਤਾ ਲਿਖੋ",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "ਪਤੇ ਵਿੱਚ ਵਰਤੋਂਕਾਰ ਨਾਮ ਜਾਂ ਪਾਸਵਰਡ ਨਹੀਂ ਹੋ ਸਕਦਾ। @ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲਾ ਨਾਮ ਅਤੇ ਪਾਸਵਰਡ ਹਟਾਓ, ਅਤੇ ਜੇ ਸਰਵਰ ਨੂੰ ਕੁੰਜੀ ਚਾਹੀਦੀ ਹੈ ਤਾਂ ਕੁੰਜੀ ਨੂੰ ਕੁੰਜੀ ਵਾਲੇ ਖਾਨੇ ਵਿੱਚ ਲਿਖੋ।",
   "Slå av den lokale modellen i CVBuilder": "CVBuilder ਵਿੱਚ ਲੋਕਲ ਮਾਡਲ ਬੰਦ ਕਰੋ",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI ਪੂਰਾ CV ਪੜ੍ਹਦੀ ਹੈ ਅਤੇ ਹਰ ਹਿੱਸਾ ਭਰਦੀ ਹੈ। ਟੈਕਸਟ AI ਸੇਵਾ ਨੂੰ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ।",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "ਇਸ ਕੰਪਿਊਟਰ 'ਤੇ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ, ਅਤੇ ਕੁਝ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ। ਨਤੀਜਾ ਜਾਂਚੋ; ਜਿਸਨੂੰ ਥਾਂ ਨਹੀਂ ਮਿਲੀ, ਉਹ ਅੰਤ ਵਿੱਚ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ।",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ਨੂੰ ਇਸ ਕੁੰਜੀ ਲਈ ਕੋਈ ਮਾਡਲ ਨਹੀਂ ਮਿਲਿਆ। ਜਾਂਚ ਕਰੋ ਕਿ ਕੁੰਜੀ ਇਸੇ ਸੇਵਾ ਦੀ ਹੈ, ਜਾਂ ਕੋਈ ਹੋਰ ਸੇਵਾ ਚੁਣੋ।",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} ਨੇ ਜਵਾਬ ਪੂਰਾ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਰੋਕ ਦਿੱਤਾ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "{a} ਦਾ ਜਵਾਬ ਬਹੁਤ ਲੰਮਾ ਹੋ ਗਿਆ ਅਤੇ ਕੱਟ ਦਿੱਤਾ ਗਿਆ। ਛੋਟੇ ਟੈਕਸਟ ਨਾਲ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਮਾਡਲ ਚੁਣੋ।",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ਦੇ ਅਨੁਵਾਦ ਵਿੱਚ CV ਦੇ ਕੁਝ ਹਿੱਸੇ ਰਹਿ ਗਏ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਮਾਡਲ ਚੁਣੋ।"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "{a} ਦੇ ਅਨੁਵਾਦ ਵਿੱਚ CV ਦੇ ਕੁਝ ਹਿੱਸੇ ਰਹਿ ਗਏ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਕੋਈ ਹੋਰ ਮਾਡਲ ਚੁਣੋ।",
+  "Slett alle notater …": "ਸਾਰੇ ਨੋਟ ਮਿਟਾਓ …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ਹਰ CV ਅਤੇ ਨੌਕਰੀ ਦੇ ਨੋਟ ਮਿਟਾਉਣੇ ਹਨ? ਇਸ ਨੂੰ ਵਾਪਸ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।",
+  "Slett alle": "ਸਭ ਮਿਟਾਓ"
  }
 }

@@ -978,6 +978,7 @@
   "Bare hvis serveren krever nøkkel. Ollama og LM Studio gjør det ikke.": "เฉพาะเมื่อเซิร์ฟเวอร์ต้องใช้คีย์ Ollama และ LM Studio ไม่ต้องใช้",
   "Kobler til serveren og henter modellene den har": "เชื่อมต่อเซิร์ฟเวอร์และดึงรายชื่อโมเดลที่มี",
   "Skriv en adresse som begynner med http": "พิมพ์ที่อยู่ที่ขึ้นต้นด้วย http",
+  "Adressen kan ikke ha brukernavn eller passord i seg. Ta bort navnet og passordet foran @, og skriv nøkkelen i feltet for nøkkel hvis serveren krever en.": "ที่อยู่ต้องไม่มีชื่อผู้ใช้หรือรหัสผ่าน ลบชื่อและรหัสผ่านที่อยู่หน้า @ ออก แล้วใส่คีย์ในช่องคีย์หากเซิร์ฟเวอร์ต้องการ",
   "Slå av den lokale modellen i CVBuilder": "ปิดโมเดลในเครื่องใน CVBuilder",
   "AI-en leser hele CV-en og fyller ut alle delene. Teksten sendes til AI-tjenesten.": "AI จะอ่าน CV ทั้งหมดและกรอกทุกส่วน ข้อความจะถูกส่งไปยังบริการ AI",
   "Leses på denne maskinen, og ingenting sendes. Sjekk resultatet; det som ikke kunne plasseres, vises til slutt.": "อ่านบนคอมพิวเตอร์เครื่องนี้ และไม่มีการส่งข้อมูลใด ตรวจผลลัพธ์ สิ่งที่จัดวางไม่ได้จะแสดงไว้ท้ายสุด",
@@ -1514,6 +1515,9 @@
   "{a} fant ingen modeller for denne nøkkelen. Sjekk at nøkkelen hører til denne tjenesten, eller velg en annen tjeneste.": "{a} ไม่พบโมเดลสำหรับคีย์นี้ ตรวจสอบว่าคีย์เป็นของบริการนี้ หรือเลือกบริการอื่น",
   "{a} avbrøt svaret før det var ferdig. Prøv igjen.": "{a} หยุดคำตอบก่อนที่จะเสร็จ ลองอีกครั้ง",
   "Svaret fra {a} ble for langt og ble kuttet. Prøv igjen med kortere tekst, eller velg en annen modell.": "คำตอบจาก {a} ยาวเกินไปจึงถูกตัด ลองอีกครั้งด้วยข้อความที่สั้นลง หรือเลือกโมเดลอื่น",
-  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "คำแปลจาก {a} ขาดบางส่วนของ CV ลองอีกครั้ง หรือเลือกโมเดลอื่น"
+  "Oversettelsen fra {a} manglet deler av CV-en. Prøv igjen, eller velg en annen modell.": "คำแปลจาก {a} ขาดบางส่วนของ CV ลองอีกครั้ง หรือเลือกโมเดลอื่น",
+  "Slett alle notater …": "ลบบันทึกทั้งหมด …",
+  "Slette notatene for alle CV-er og jobber? Dette kan ikke angres.": "ลบบันทึกของทุกเรซูเม่และงานหรือไม่ การดำเนินการนี้ย้อนกลับไม่ได้",
+  "Slett alle": "ลบทั้งหมด"
  }
 }
