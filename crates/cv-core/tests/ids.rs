@@ -1,6 +1,6 @@
 //! Schema version 3: stable ids for every item, the move from older files and back, and hiding
 //! items in a tailored copy (041). Fictional data only.
-use cv_core::ids::{self, Pairing, carry};
+use cv_core::ids::{self, Pairing, carry, carry_hiding};
 use cv_core::model::{CustomItem, CustomSection, Job, Skill};
 use cv_core::{Project, checks, document};
 
@@ -133,6 +133,13 @@ fn edits_keep_ids() {
     assert_eq!(carry(&two, &ids, &["Excel makroer og pivot".to_string(), "Word".to_string()], Pairing::SameCount), [None, Some("c".into())]);
     // A line deleted, one edited and one added: the edited one keeps its own id, not the deleted one's.
     assert_eq!(same(&["Planla drift", "Skrev rapporter hver uke", "Ny linje"], Pairing::SameCount), [Some("a".into()), Some("c".into()), Some("b".into())]);
+    // A hidden id is handed on in order only when no line kept its exact text: here «Planla drift»
+    // did, so the hidden «b» is gone and the new line stays unhidden.
+    let hid = |id: &str| id == "b";
+    let strs = |v: &[&str]| v.iter().map(|s| s.to_string()).collect::<Vec<_>>();
+    assert_eq!(carry_hiding(&old, &ids, &strs(&["Planla drift", "Skrev rapporter hver uke", "Ny linje"]), Pairing::SameCount, &hid), [Some("a".into()), Some("c".into()), None]);
+    // Nothing kept its text (a translation): the hidden one follows its line.
+    assert_eq!(carry_hiding(&old, &ids, &strs(&["X", "Y", "Z"]), Pairing::SameCount, &hid), [Some("a".into()), Some("b".into()), Some("c".into())]);
     // One word matches only at the start: «C» is not «Objective-C».
     let langs = ["C", "Rust"].map(String::from).to_vec();
     assert_eq!(carry(&langs, &ids, &["Objective-C".to_string()], Pairing::SameCount), [None]);

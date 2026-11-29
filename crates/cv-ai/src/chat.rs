@@ -282,9 +282,16 @@ fn short_tool(name: &str) -> String {
     name.strip_prefix("mcp__cvbuilder__").unwrap_or(name).to_string()
 }
 
-/// Turns Claude Code's own failure text into a next step the person can take.
 /// Claude Code could not be started at all.
 pub const NOT_STARTED: &str = "Claude Code kunne ikke startes. Sjekk at Claude Code er installert og virker i en terminal, eller velg en annen AI-tjeneste.";
+
+/// Claude Code said nothing for ten minutes during an agent run.
+pub const IDLE_TIMEOUT: &str = "Claude Code svarte ikke på ti minutter og ble stoppet. Prøv igjen, gjerne med en kortere melding. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.";
+
+/// A one-shot Claude Code answer took more than five minutes.
+pub const ANSWER_TIMEOUT: &str = "Claude Code svarte ikke på fem minutter og ble stoppet. Prøv igjen, gjerne med en kortere tekst. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.";
+
+/// Turns Claude Code's own failure text into a next step the person can take.
 
 fn claude_code_failure(text: &str) -> String {
     let lower = text.to_lowercase();
@@ -401,7 +408,7 @@ fn claude_code_turn(program: &Path, mcp_config: &Path, model: Option<&str>, hist
                 idle += Duration::from_millis(200);
                 if idle > Duration::from_secs(600) {
                     let _ = child.kill();
-                    result = Some(Err("Claude Code svarte ikke på ti minutter og ble stoppet. Prøv igjen, gjerne med en kortere melding. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.".into()));
+                    result = Some(Err(IDLE_TIMEOUT.into()));
                     break;
                 }
             }
@@ -452,7 +459,7 @@ pub fn claude_code_once(program: &Path, system: &str, user: &str) -> Result<Stri
             Ok(None) if started.elapsed() > Duration::from_secs(300) => {
                 let _ = child.kill();
                 let _ = child.wait();
-                return Err("Claude Code svarte ikke på fem minutter og ble stoppet. Prøv igjen, gjerne med en kortere tekst. Hjelper det ikke, åpne en terminal og kjør «claude» for å se om det virker.".into());
+                return Err(ANSWER_TIMEOUT.into());
             }
             Ok(None) => std::thread::sleep(Duration::from_millis(100)),
             Err(e) => return Err(claude_code_failure(&e.to_string())),
